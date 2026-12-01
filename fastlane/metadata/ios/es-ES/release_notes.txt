@@ -1,19 +1,16 @@
-* Corrección: Si un anuncio con recompensa falla antes de que la VPN se conecte, se vuelve a intentar cuando la VPN está activa; antes la conexión se detenía al primer fallo
-* Corrección: Si el servidor no acepta el anuncio que viste, la app te lo dice y no te pide otro
-* Corrección: Si la VPN deja de responder a la app, la app muestra en segundos que se ha detenido; antes el estado se congelaba y Desconectar no hacía nada
-* Corrección: Cambiar de servidor mientras la VPN aún se conecta ya no detiene ni sustituye la nueva conexión; antes el intento anterior podía cortarla al fallar o al terminar tarde
-* Actualización: La app solo acepta actualizaciones de una clave de acceso desde un enlace seguro (https); con un enlace http cualquiera en el camino podía colar una actualización y llevarte a su servidor
-* Corrección: En dispositivos en turco, las ubicaciones de servidor cuyo código lleva una «i», como Irán o Italia, se muestran y conectan bien
-* Corrección: Si una conexión falla antes de abrirse la VPN, el iPhone y el Apple TV lo saben al instante; antes seguían esperando
-* Corrección: Detener la VPN mientras arranca la detiene de verdad; antes podía activarse después o dejar esperando al iPhone y al Apple TV
-* Mejora: Con una lista de proxies, la app se conecta en cuanto uno llega a tu servidor y comprueba el resto en segundo plano; antes comprobaba primero toda la lista
-* Corrección: Si ninguno de tus proxies funciona, la app lo dice; antes culpaba al servidor si un proxy estaba desactivado, sin probar o rechazaba su usuario y contraseña. Si tu servidor cae tras proxies que funcionan, la app dice que no se puede llegar al servidor
-* Corrección: Con Dividir dominios activado, las consultas DNS ya no se atascan: casi la mitad se retenían y las apps esperaban a su propio reintento
-* Corrección: Con Dividir dominios activado, una app cuyo servidor habla primero, como con SMTP, FTP o MySQL, se conecta en un segundo; antes esperaba hasta rendirse
-* Actualización: Dividir dominios ya no admite `*`: `example.com` cubre el dominio y todos sus subdominios, como hacía `*.example.com`, y un `*` en otro lugar, como `*ads.example.com`, nunca coincidía con nada. Una lista con `*` se rechaza al guardarla y la app indica la entrada. Las listas guardadas antes pierden el `*.` inicial de sus entradas, sin ningún cambio
-* Actualización: En Dividir dominios gana el dominio más específico, así puedes hacer excepciones: con `google.com` excluido y `mail.google.com` incluido, el correo va por la VPN y el resto de Google por fuera; también puedes excluir o incluir un sitio bajo un dominio bloqueado. Bloquear > Excluir > Incluir solo decide para el mismo dominio
-* Mejora: Cuando una lista de división rechaza una entrada, la app explica el motivo en tu idioma y nombra la entrada; las listas de IP ya no rechazan comentarios que empiezan con espacios
-* Mejora: Si falla un anuncio o no se encuentra la dirección del servidor, la app lo dice en tu idioma, en vez de con un mensaje técnico en inglés
-* Actualización: La app tiene un icono nuevo, con su nombre en una cinta en la parte superior
-* Mejora: En Acceso remoto puedes pegar en cualquier campo, incluidas las listas de IP y de proxies, un gestor de contraseñas puede rellenar tu inicio de sesión y se ve cada carácter que escribes
-* Corrección: La VPN ya no se queda en Esperando cuando tu dispositivo pasa a una red que no alcanza la dirección del servidor, como una wifi sin IPv6 tras los datos móviles: se reconecta sola en un minuto más o menos
+* Actualización: La configuración de proxy ya no ofrece Sistema. Si lo elegiste, la app intentará conectar directamente; si tu red necesita un proxy, agrégalo en Manual
+* Corrección: Una solicitud que agota su tiempo, como iniciar sesión en una red lenta, lo indica claramente en lugar de finalizar sin avisar
+* Corrección: La oferta para ampliar una sesión viendo un anuncio indica correctamente lo que otorga según el servidor: más tiempo gratuito o prémium
+* Corrección: Una promoción se muestra desde su inicio hasta su finalización, en lugar de mostrarse solo antes de comenzar
+* Corrección: Un teléfono vinculado ya no puede activar el acceso remoto de desarrollador sin restricciones de emparejamiento
+* Corrección: Un teléfono vinculado ya no puede desactivar el ocultamiento de tus direcciones de red en el registro
+* Novedad: Para soporte, el comando de depuración /log:show-ips mantiene las direcciones de red visibles en el registro de la app
+* Corrección: Si falla la desconexión o el sistema rechaza el cambio del interruptor de corte (Kill Switch), la app ahora lo notifica
+* Corrección: En servidores prémium con ubicaciones gratuitas, la app se conecta a la ubicación elegida en lugar de asignar una propia
+* Corrección: La pantalla de vinculación del teléfono muestra su dirección una vez establecida la red, solucionando errores previos
+* Corrección: Salir de la pantalla de vinculación desactiva el acceso remoto, evitando que una comprobación posterior lo reactive
+* Corrección: Desconectarse mientras la VPN está iniciándose la detiene por completo, evitando que se conecte después
+* Corrección: Se mejoró la gestión de códigos y cuentas para evitar reemplazos accidentales de datos al iniciar sesión
+* Corrección: Al cancelar una conexión mientras se muestra un anuncio de la app, este se cierra correctamente
+* Corrección: Salir de un anuncio finalizado con el botón Atrás cierra la ventana publicitaria y evita bloqueos de conexión
+* Corrección: Una nueva promoción muestra exclusivamente su propia imagen en lugar de retener la de la campaña anterior

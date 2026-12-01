@@ -1,3 +1,3 @@
-* Correção: Quando a VPN para de responder ao app, o app mostra em segundos que ela parou; antes o status congelava e Desconectar não fazia nada
-* Correção: Com Dividir Domínios ativado, as consultas DNS não travam mais: cerca de metade ficava retida e os apps esperavam a própria nova tentativa
-* Atualização: O app tem um novo ícone, com o nome em uma faixa no topo
+* Correção: No Android, reconectar bem quando uma conexão termina tem muito menos chance de encerrar a nova conexão junto
+* Correção: Uma promoção agora é exibida do início ao fim, em vez de aparecer apenas antes de começar
+* Correção: Desconectar enquanto a VPN está iniciando agora a interrompe de vez, evitando conexões fantasmas posteriores

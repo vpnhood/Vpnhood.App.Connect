@@ -1,19 +1,16 @@
-* Fix: A rewarded ad that fails before the VPN connects is tried again once the VPN is up, where the connect stopped at the first failure
-* Fix: When the server does not accept the ad you watched, the app tells you so and asks for no second one
-* Fix: When the VPN stops answering the app, the app shows it stopped within seconds, where its status froze and Disconnect did nothing
-* Fix: Switching servers while the VPN is still connecting no longer stops or replaces the new connection, where the old connect could end it, by failing or by finishing late
-* Update: The app takes an access key's updates only from a secure (https) link, where a plain http link could bring an update from anyone on the way, which could send you to their server
-* Fix: On a device set to Turkish, server locations whose code has an "i", as Iran or Italy, show and connect right
-* Fix: When a connect fails before the VPN opens, iPhone and Apple TV hear of it at once, where they kept waiting
-* Fix: Stopping the VPN as it starts stops it, where it could come up after, or keep iPhone and Apple TV waiting
-* Improve: With a list of proxies, the app connects as soon as one of them reaches your server, and checks the rest in the background, where it checked the whole list first
-* Fix: When none of your proxies works, the app says so, where a proxy that was turned off or never tried, or one that refused its user name and password, made it blame the server; when your server is down behind proxies that work, the app says the server cannot be reached
-* Fix: With Split Domains on, DNS lookups no longer stall: about half of them were held back, and an app waited for its own retry
-* Fix: With Split Domains on, an app whose server speaks first, as with SMTP, FTP or MySQL, connects after a second, where it waited until it gave up
-* Update: Split Domains takes no `*`: `example.com` covers the domain and all its subdomains, as `*.example.com` did, and a `*` anywhere else, as `*ads.example.com`, never matched anything. A list with one is refused when you save it, and the app says which entry. A list saved before loses the `*.` at the start of its entries, which changes nothing
-* Update: In Split Domains, the most specific domain wins, so you can make exceptions: with `google.com` excluded and `mail.google.com` included, mail goes through the VPN and the rest of Google around it, and a site under a blocked domain can be excluded or included. Block > Exclude > Include decides only for the same domain
-* Improve: When a split list refuses an entry, the app says why in your language and names the entry; an IP list no longer refuses a comment line that starts with spaces
-* Improve: When an ad fails, or the server's address cannot be found, the app says so in your language, where it showed a technical message in English
-* Update: The app has a new icon, its name on a ribbon across the top
-* Improve: On Remote Access, you can paste into every box, IP and proxy lists included, a password manager can fill in your sign-in, and any character you type shows
-* Fix: The VPN no longer stays on Waiting after your device moves to a network that cannot reach the server's address, such as a Wi-Fi without IPv6 after mobile data: it connects again by itself within about a minute
+* Update: The proxy settings no longer offer System. If you chose it, the app now tries to connect directly; if your network needs a proxy, add it under Manual
+* Fix: A request that runs out of time, as a sign-in on a slow network, says so, where it ended with no word
+* Fix: The offer to extend a session by an ad says what the ad gives, as the server tells it: more free time in a free session, more premium in a premium one, with its minutes, where it always offered premium, with premium's minutes, and offered 0 minutes for no limit
+* Fix: A promotion shows from its start until its end, where it showed only before it started
+* Fix: A phone paired with the app can no longer turn on the developer's always-open remote access, which asks for no pairing
+* Fix: A phone paired with the app can no longer turn off the log's hiding of your network addresses
+* Feature: For a support case, the /log:show-ips debug command keeps the network addresses in the app's log, which it otherwise hides
+* Fix: When a disconnect fails, as where the VPN does not stop or the system refuses the kill switch's change, the app says so, where it looked done
+* Fix: On a premium server whose locations are all free, the app connects to the location you chose, where it took one itself and forgot yours
+* Fix: The phone pairing screen shows its address once the network is there, also where it opened without one or lost it, where it kept an error or an address nothing answered
+* Fix: Leaving the phone pairing screen turns the remote access off, where a check the screen made at that moment could turn it on again
+* Fix: Disconnecting while the VPN is still starting stops it, where it could come up and connect after you disconnected
+* Fix: With an account, a code you type while the app hands another to your account still goes to your account, also where the account's answer comes meanwhile, where it could be replaced, or taken for the account's and leave at a sign-out
+* Fix: When a connect is canceled while the app's own ad shows, the ad closes, where its page stayed
+* Fix: Leaving the app's own ad with Back once its time has run closes the ad, where the connection kept waiting for it with no page
+* Fix: A new promotion shows its own image only, where it could show the last promotion's until its own came

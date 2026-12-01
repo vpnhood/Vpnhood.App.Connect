@@ -1,19 +1,16 @@
-* Correction : Une publicité avec récompense qui échoue avant la connexion du VPN est relancée une fois le VPN actif ; avant, la connexion s'arrêtait au premier échec
-* Correction : Quand le serveur n'accepte pas la publicité regardée, l'application vous le dit et n'en demande pas une deuxième
-* Correction : Quand le VPN ne répond plus à l'application, celle-ci affiche son arrêt en quelques secondes ; avant, l'état se figeait et Déconnecter ne faisait rien
-* Correction : Changer de serveur pendant que le VPN se connecte n'arrête et ne remplace plus la nouvelle connexion ; avant, l'ancienne tentative pouvait la couper en échouant ou en finissant en retard
-* Mise à jour : L'application n'accepte les mises à jour d'une clé d'accès que par un lien sécurisé (https) ; un simple lien http permettait à quiconque sur le trajet d'envoyer une mise à jour menant à son propre serveur
-* Correction : Sur un appareil en turc, les serveurs dont le code contient un « i », comme l'Iran ou l'Italie, s'affichent et se connectent correctement
-* Correction : Quand une connexion échoue avant l'ouverture du VPN, l'iPhone et l'Apple TV le savent aussitôt ; avant, ils attendaient
-* Correction : Arrêter le VPN pendant son démarrage l'arrête bien ; avant, il pouvait démarrer quand même ou laisser l'iPhone et l'Apple TV en attente
-* Amélioration : Avec une liste de proxys, l'application se connecte dès que l'un d'eux atteint votre serveur et vérifie les autres en arrière-plan ; avant, elle vérifiait d'abord toute la liste
-* Correction : Quand aucun de vos proxys ne fonctionne, l'application le dit ; avant, un proxy désactivé, jamais testé ou refusant identifiant et mot de passe lui faisait accuser le serveur. Si votre serveur est en panne derrière des proxys qui marchent, elle indique que le serveur est injoignable
-* Correction : Avec Domaines personnalisés activé, les requêtes DNS ne bloquent plus : près de la moitié étaient retenues et les applications attendaient leur propre nouvel essai
-* Correction : Avec Domaines personnalisés activé, une application dont le serveur parle en premier, comme SMTP, FTP ou MySQL, se connecte en une seconde ; avant, elle attendait jusqu'à abandonner
-* Mise à jour : Domaines personnalisés n'accepte plus `*` : `example.com` couvre le domaine et tous ses sous-domaines, comme `*.example.com`, et un `*` ailleurs, comme `*ads.example.com`, ne correspondait à rien. Une liste avec `*` est refusée à l'enregistrement et l'application indique l'entrée. Les listes déjà enregistrées perdent le `*.` en début d'entrée, sans rien changer
-* Mise à jour : Dans Domaines personnalisés, le domaine le plus précis l'emporte, pour créer des exceptions : avec `google.com` exclu et `mail.google.com` inclus, le courrier passe par le VPN et le reste de Google en dehors ; un site sous un domaine bloqué peut aussi être exclu ou inclus. Bloquer > Exclure > Inclure ne tranche que pour un même domaine
-* Amélioration : Quand une liste de répartition refuse une entrée, l'application explique pourquoi dans votre langue et nomme l'entrée ; une liste d'IP accepte désormais un commentaire commençant par des espaces
-* Amélioration : Quand une publicité échoue ou que l'adresse du serveur est introuvable, l'application le dit dans votre langue, au lieu d'un message technique en anglais
-* Mise à jour : L'application a une nouvelle icône, avec son nom sur un ruban en haut
-* Amélioration : Dans Accès distant, vous pouvez coller dans chaque champ, listes d'IP et de proxys comprises, un gestionnaire de mots de passe peut remplir votre connexion, et chaque caractère saisi s'affiche
-* Correction : Le VPN ne reste plus En attente quand votre appareil passe sur un réseau qui n'atteint pas l'adresse du serveur, comme un Wi-Fi sans IPv6 après les données mobiles : il se reconnecte seul en une minute environ
+* Mise à jour : Les paramètres de proxy ne proposent plus l'option Système. Si vous l'aviez choisie, l'application tente désormais de se connecter directement ; si votre réseau nécessite un proxy, ajoutez-le dans Manuel
+* Correctif : Une requête dont le délai est dépassé, comme une connexion sur un réseau lent, l'indique clairement au lieu de se terminer sans message
+* Correctif : L'offre d'extension de session via une publicité indique précisément ce qu'elle apporte, selon le serveur : plus de temps gratuit ou premium avec ses minutes, évitant d'afficher par erreur du contenu premium ou 0 minute pour un accès illimité
+* Correctif : Une promotion s'affiche correctement du début à la fin de sa période, au lieu de n'apparaître qu'avant son lancement
+* Correctif : Un téléphone appairé à l'application ne peut plus activer l'accès distant permanent pour développeurs, qui ne requiert aucun appairage
+* Correctif : Un téléphone appairé à l'application ne peut plus désactiver la mascarade des adresses réseau dans les journaux
+* Fonctionnalité : Pour le support, la commande de débogage /log:show-ips conserve les adresses réseau dans les journaux de l'application, qui sont normalement masquées
+* Correctif : En cas d'échec de la déconnexion, si le VPN ne s'arrête pas ou si le système refuse le changement du Kill Switch, l'application le signale au lieu de simuler un succès
+* Correctif : Sur un serveur premium dont tous les emplacements sont gratuits, l'application se connecte bien à l'emplacement choisi au lieu d'en sélectionner un autre d'elle-même
+* Correctif : L'écran d'appairage du téléphone affiche son adresse dès que le réseau est disponible, même s'il s'est ouvert sans adresse ou l'a perdue
+* Correctif : Quitter l'écran d'appairage désactive l'accès distant, évitant qu'une vérification de l'écran n'intervienne pour le réactiver
+* Correctif : Se déconnecter pendant le démarrage du VPN l'arrête correctement, évitant qu'il ne finisse par s'activer et se connecter après coup
+* Correctif : Avec un compte, un code saisi alors que l'application en attribue un autre est correctement pris en compte sans risque de remplacement ou de déconnexion imprévue
+* Correctif : Lorsqu'une connexion est annulée pendant l'affichage d'une publicité de l'application, celle-ci se ferme au lieu de laisser sa page ouverte
+* Correctif : Quitter la publicité avec Retour une fois son délai écoulé la ferme correctement, évitant que la connexion ne reste en attente sans page
+* Correctif : Une nouvelle promotion n'affiche que sa propre image, au lieu de conserver celle de la promotion précédente en attendant

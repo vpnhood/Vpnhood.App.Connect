@@ -1,3 +1,3 @@
-* Correção: Quando a VPN deixa de responder à aplicação, esta mostra em segundos que parou; antes o estado ficava congelado e Desligar não fazia nada
-* Correção: Com Dividir domínios ativo, as consultas DNS já não encravam: cerca de metade ficava retida e as aplicações esperavam pela sua própria nova tentativa
-* Atualização: A aplicação tem um novo ícone, com o nome numa fita no topo
+* Correção: No Android, voltar a ligar logo após o término de uma ligação tem muito menos probabilidade de fechar também a nova ligação
+* Correção: Uma promoção é exibida desde o início até ao fim, em vez de aparecer apenas antes de começar
+* Correção: Desligar enquanto a VPN ainda está a iniciar interrompe o processo, evitando que esta continuasse a iniciar e ligasse após ter desligado

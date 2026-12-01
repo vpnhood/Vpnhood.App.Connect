@@ -1,3 +1,3 @@
-* Correction : Quand le VPN ne répond plus à l'application, celle-ci affiche son arrêt en quelques secondes ; avant, l'état se figeait et Déconnecter ne faisait rien
-* Correction : Avec Domaines personnalisés activé, les requêtes DNS ne bloquent plus : près de la moitié étaient retenues et les applications attendaient leur propre nouvel essai
-* Mise à jour : L'application a une nouvelle icône, avec son nom sur un ruban en haut
+* Correctif : Sur Android, se reconnecter juste au moment où une connexion se termine a beaucoup moins de risques de stopper la nouvelle connexion par la même occasion
+* Correctif : Une promotion s'affiche correctement du début à la fin de sa période, au lieu de n'apparaître qu'avant son lancement
+* Correctif : Se déconnecter pendant le démarrage du VPN l'arrête correctement, évitant qu'il ne finisse par s'activer et se connecter après coup
