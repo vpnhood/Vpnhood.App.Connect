@@ -6,6 +6,7 @@ shipped app reads at runtime. It contains **no source code** — that lives in
 
 Looking for the app? [Releases](https://github.com/vpnhood/Vpnhood.App.Connect/releases) ·
 [Google Play](https://play.google.com/store/apps/details?id=com.vpnhood.connect.android) ·
+[Galaxy Store](https://galaxystore.samsung.com/detail/com.vpnhood.connect.android.samsung) ·
 [App Store](https://apps.apple.com/app/id6788259880)
 
 ## What is in here
