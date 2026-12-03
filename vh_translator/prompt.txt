@@ -17,7 +17,7 @@ These strings are an app-store LISTING (Google Play / App Store / Microsoft Stor
   - "android.short_description": 80 characters maximum
   - "android.full_description": 4000 characters maximum — translations run longer than English, so condense freely (merge or shorten bullets) and aim under 3,600
   - "ios.subtitle": 30 characters maximum
-  - "ios.keywords": 100 characters maximum — a comma-separated keyword list with no space after commas, not a sentence
+  - "ios.keywords": 100 characters maximum — aim for 85 or fewer, and drop the least important keywords rather than exceed; a comma-separated keyword list with no space after commas, not a sentence
   - "ios.promotional_text": 170 characters maximum
   - "ios.description": 4000 characters maximum — translations run longer than English, so condense freely (merge or shorten bullets) and aim under 3,600
 
