@@ -42,7 +42,9 @@
   // a listing cannot show those - another company's icon is its artwork and its trademark - so the
   // tool draws a tile per app in the colour it is known by, with its initial.
   "installedApps": [
-    { "appId": "com.android.vending", "appName": "Play Store", "background": ["#ffffff"], "foreground": ["#00c4ff", "#00e59d"] },
+    // No tile names a store: the phone set is Galaxy Store's listing too, whose review refuses a picture showing
+    // another store (its rule 1.3.7). A bank is what people keep out of a VPN most.
+    { "appId": "com.example.bank", "appName": "Bank", "background": ["#0D47A1"], "foreground": ["#ffffff"] },
     { "appId": "com.whatsapp", "appName": "WhatsApp", "background": ["#25D366"], "foreground": ["#ffffff"] },
     { "appId": "com.android.calculator", "appName": "Calculator", "background": ["#43A047"], "foreground": ["#ffffff"] },
     { "appId": "com.android.calendar", "appName": "Calendar", "background": ["#1E88E5"], "foreground": ["#ffffff"] },
@@ -183,7 +185,7 @@
         { "route": "/servers", "label": "Servers (bundled locations)" },
         { "route": "/protocols/cloak-mode", "label": "Cloak Mode" },
         { "route": "/protocols", "label": "Protocols", "patch": { "userSettings": { "useTcpForwarding": false } } },
-        { "route": "/split-tunneling/split-apps", "label": "Apps Filter", "patch": { "userSettings": { "splitTunneling": { "appMode": "Exclude", "apps": ["com.android.vending", "com.whatsapp"] } } } },
+        { "route": "/split-tunneling/split-apps", "label": "Apps Filter", "patch": { "userSettings": { "splitTunneling": { "appMode": "Exclude", "apps": ["com.example.bank", "com.whatsapp"] } } } },
         { "route": "/split-tunneling", "label": "Split Tunneling", "hide": ["EnabledItem/WarningChip"] },
         { "route": "/settings/kill-switch", "label": "Kill Switch" },
         { "route": "/settings/proxies", "label": "Proxies" },
