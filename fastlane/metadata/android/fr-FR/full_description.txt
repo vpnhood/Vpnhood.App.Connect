@@ -1,38 +1,38 @@
-VpnHood! CONNECT est une solution réseau rapide et sécurisée pour protéger votre vie privée. Propulsé par VpnHood ENGINE, il offre une connexion illimitée.
+VpnHood! CONNECT est une solution de réseau rapide et sécurisée, conçue pour protéger votre vie privée. Propulsé par le moteur open-source VpnHood ENGINE, il offre une connexion fiable avec une bande passante illimitée.
 
 🛡️ Fonctionnalités clés
-Gratuit : Accès ouvert. Nos serveurs gratuits ne sont pas disponibles en Chine ni en Russie.
+Gratuit : Accès ouvert à un réseau sécurisé. Nos serveurs gratuits ne sont pas disponibles en Chine ni en Russie.
 
-Simple : Connexion en un seul geste.
+Gratuit avec publicités. Version Premium (en option) : sans pub, accès à tous les serveurs et fonctionnalités.
 
-Haute performance : Vitesse optimisée avec données illimitées.
+Simplicité : Connectez-vous en un seul geste.
 
-Open source : Basé sur le moteur VpnHood (sur GitHub).
+Haute performance : Vitesse optimisée et données illimitées.
+
+Open-source : Basé sur le moteur VpnHood (sur GitHub).
 
 Compatibilité : Android 7+, Android TV et Windows.
 
 Double pile : Compatible IPv4 et IPv6.
 
 ⚙️ Personnalisation avancée
-Split Tunneling : Choisissez les applications à router ou à exclure.
+Split Tunneling : Choisissez quelles applications utiliseront le tunnel sécurisé.
 
-Filtrage géographique : Excluez le trafic local pour garder l'accès aux services régionaux.
+Filtrage géographique : Excluez le trafic local pour garder un accès rapide aux services régionaux.
 
-Exclusion LAN : Gardez l'accès aux ressources locales (imprimantes).
+Exclusion LAN : Gardez l'accès à vos ressources locales.
 
 Contrôle des protocoles : Basculez entre UDP et TCP.
 
 💡 Pourquoi choisir VpnHood !?
-Protocole anti-empreinte : Imite le trafic HTTPS pour contrer l'inspection approfondie.
+Protocole axé sur la confidentialité : Imite le trafic HTTPS standard pour échapper à l'inspection approfondie.
 
 Cœur novateur : Architecture moderne basée sur .NET.
 
-Sécurité auditée : Audité par l'Open Tech Fund.
+Sécurité audité : Vérifié par l'Open Tech Fund.
 
-Communauté : Amélioration continue.
-
-🌍 Disponibilité des serveurs
-Nos serveurs gratuits sont indisponibles en Chine et en Russie.
+🌐 Disponibilité
+Nos serveurs gratuits ne sont pas disponibles en Chine ou en Russie.
 
 📞 Support 24/7
 📧 Email : support@vpnhood.com

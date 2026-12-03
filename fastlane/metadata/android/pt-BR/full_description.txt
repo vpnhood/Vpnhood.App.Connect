@@ -1,39 +1,41 @@
-VpnHood! CONNECT é uma solução de rede rápida, de alta velocidade e segura para proteger sua privacidade digital. Baseado no VpnHood ENGINE de código aberto, oferece conexão confiável com largura de banda ilimitada e sem limites de tempo.
+VpnHood! CONNECT é uma solução de rede rápida e segura para priorizar sua privacidade digital. Impulsionado pelo VpnHood ENGINE de código aberto, oferece conexão confiável com largura de banda ilimitada e sem limites de tempo.
 
 🛡️ Principais Recursos
-Gratuito: Acesso aberto a redes seguras. Observação: nossos servidores gratuitos não estão disponíveis na China ou na Rússia.
+Grátis para usar: Acesso aberto a redes seguras. Nossos servidores gratuitos não estão disponíveis na China ou Rússia.
 
-Fácil de Usar: Conecte-se com um único toque.
+Grátis com anúncios. Premium (opcional): sem anúncios e acesso a todos os servidores e recursos premium, mensal ou anual.
 
-Alto Desempenho: Otimizado para velocidade com dados ilimitados.
+Fácil de usar: Conecte-se com um toque.
 
-Código Aberto e Transparente: Criado com o motor VpnHood (disponível no GitHub), garantindo um código confiável e verificável.
+Alta Performance: Otimizado para velocidade com dados ilimitados.
 
-Ampla Compatibilidade: Suporta Android 7+, Android TV e Windows.
+Código Aberto e Transparente: Construído no motor VpnHood (no GitHub), garantindo um código confiável.
+
+Ampla Compatibilidad: Compatível com Android 7+, Android TV e Windows.
 
 Suporte Dual-Stack: Compatibilidade total com IPv4 e IPv6.
 
 ⚙️ Personalização Avançada
-Split Tunneling por App: Selecione apps específicos para passar pela rede segura ou exclua-os para otimizar o desempenho.
+Divisão de Túnel por App (Split Tunneling): Escolha quais apps passam pelo túnel seguro ou exclua-os para otimizar o desempenho.
 
 Filtro Geográfico: Exclua o tráfego do país local para manter acesso rápido a serviços regionais e apps de bancos.
 
-Exclusão de LAN: Mantenha o acesso a recursos locais (como impressoras) enquanto continua protegido.
+Exclusão de LAN: Mantenha o acesso a recursos locais (como impressoras) protegido online.
 
-Controle de Protocolo: Alterne entre UDP e TCP conforme o seu ambiente de rede.
+Controle de Protocolo: Alterne entre UDP e TCP conforme sua rede.
 
 💡 Por que escolher o VpnHood!?
-Protocolo com Foco em Privacidade: O VpnHood usa um protocolo sofisticado resistente a impressões digitais, imitando o tráfego HTTPS padrão para evitar inspeção profunda de pacotes.
+Protocolo com Foco em Privacidade: Usa um protocolo avançado e resistente a impressões digitais, simulando o tráfego HTTPS padrão.
 
-Núcleo Inovador: Pioneiro em desenvolvimento VPN baseado em .NET, o VpnHood oferece arquitetura moderna.
+Núcleo Inovador: Pioneiro em VPN baseada em .NET, o VpnHood oferece arquitetura moderna.
 
-Auditoria de Segurança: Para sua tranquilidade, o VpnHood passou por uma auditoria completa da Open Tech Fund.
+Auditoria de Segurança: Passou por auditoria completa do Open Tech Fund.
 
-Feito pela Comunidade: Evoluímos constantemente nossa tecnologia para garantir uma internet sem restrições.
+Movido pela Comunidade: Evoluímos nossa tecnologia para garantir uma internet sem restrições.
 
 🌍 Disponibilidade de Servidores
-Nossos servidores gratuitos estão disponíveis na maioria dos países, exceto na China e na Rússia.
+Nossos servidores gratuitos estão disponíveis na maioria dos países, exceto China e Rússia.
 
 📞 Suporte 24/7
-Nossa equipe dedicada está sempre pronta para ajudar. Para dúvidas ou suporte técnico:
+Estamos aqui para ajudar a qualquer momento. Para dúvidas ou assistência técnica:
 📧 E-mail: support@vpnhood.com

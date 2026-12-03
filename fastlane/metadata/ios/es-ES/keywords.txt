@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,privacidad,seguro,túnel,código abierto,cortafuegos,censura,indetectable
+vpn,vpnhood,proxy,privacidad,seguro,túnel,código abierto,dpi,cifrado,indetectable

@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,gizlilik,güvenli,tünel,açık kaynak,güvenlik duvarı,tespit edilemez
+vpn,vpnhood,proxy,gizlilik,güvenli,tünel,açık kaynak,dpi,şifreleme,tespit edilemez

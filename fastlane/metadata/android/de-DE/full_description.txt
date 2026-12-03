@@ -1,39 +1,41 @@
-VpnHood! CONNECT ist eine schnelle und sichere VPN-Lösung für Ihre Privatsphäre. Angetrieben von der Open-Source VpnHood ENGINE bietet sie eine stabile Verbindung mit unbegrenztem Datenvolumen ohne Zeitlimits.
+VpnHood! CONNECT ist eine schnelle, sichere VPN-Lösung für deine Privatsphäre. Angetrieben von der Open-Source VpnHood ENGINE bietet sie unbegrenztes Datenvolumen ohne Zeitlimit.
 
 🛡️ Hauptfunktionen
-Kostenlos: Sicheres Netzwerk frei nutzen. Hinweis: Unsere kostenlosen Server sind in China und Russland nicht verfügbar.
+Kostenlos: Freier Zugang zu sicherem Networking. Unsere kostenlosen Server sind in China und Russland nicht verfügbar.
 
-Benutzerfreundlich: Verbindung mit nur einem Tippen.
+Kostenlos mit Werbung. Optional Premium: werbefrei, Zugang zu allen Premium-Servern (monatlich/jährlich).
 
-Hohe Leistung: Auf Geschwindigkeit optimiert mit unbegrenztem Datenvolumen.
+Benutzerfreundlich: Mit nur einem Tipp verbinden.
 
-Open Source & Transparent: Basiert auf der VpnHood Engine (auf GitHub) für einen verifizierbaren Code.
+Hohe Leistung: Optimiert für Geschwindigkeit mit unbegrenztem Datenvolumen.
+
+Open Source: Basiert auf der VpnHood Engine auf GitHub für maximale Transparenz.
 
 Kompatibilität: Unterstützt Android 7+, Android TV und Windows.
 
 Dual-Stack: Volle Unterstützung für IPv4 und IPv6.
 
 ⚙️ Erweiterte Anpassung
-Split Tunneling: Bestimmte Apps über den Tunnel leiten oder ausschließen, um die Leistung zu optimieren.
+Split Tunneling: Bestimme, welche Apps das VPN nutzen oder umgehen.
 
-Geografische Filterung: Lokalen Datenverkehr ausschließen, um schnellen Zugriff auf regionale Dienste und Banking-Apps zu behalten.
+Länderfilter: Lokalen Datenverkehr ausschließen, um schnellen Zugriff auf regionale Dienste zu behalten.
 
-LAN-Ausschluss: Zugriff auf lokale Netzwerkressourcen behalten und gleichzeitig geschützt surfen.
+LAN-Ausschluss: Zugriff auf lokale Netzwerkressourcen behalten und sicher surfen.
 
-Protokoll-Steuerung: Zwischen UDP- und TCP-Protokollen wechseln.
+Protokollsteuerung: Zwischen UDP- und TCP-Protokollen wechseln.
 
 💡 Warum VpnHood!?
-Datenschutz-Protokoll: VpnHood nutzt ein fortschrittliches, fingerabdruckresistentes Protokoll im HTTPS-Stil gegen Deep Packet Inspection.
+Datenschutz: Nutzt ein fortschrittliches, gegen Deep Packet Inspection resistentes Protokoll durch Nachahmung von HTTPS-Verkehr.
 
-Innovativer Kern: Als Pionier der .NET-basierten VPN-Entwicklung bietet VpnHood eine robuste Architektur.
+Innovativer Kern: Moderne .NET-basierte VPN-Architektur.
 
-Sicherheitsgeprüft: Umfassenden Sicherheitsaudits durch den Open Tech Fund unterzogen.
+Sicherheitsgeprüft: Umfassender Audit durch den Open Tech Fund.
 
-Community-getrieben: Wir entwickeln unsere Technologie kontinuierlich für ein freies Internet weiter.
+Community-getrieben: Ständige Weiterentwicklung für uneingeschränktes Internet.
 
 🌍 Server-Verfügbarkeit
-Unsere kostenlosen Server sind in den meisten Ländern verfügbar. In China oder Russland sind sie derzeit nicht verfügbar.
+Unsere kostenlosen Server sind in den meisten Ländern verfügbar, außer in China und Russland.
 
 📞 24/7 Support
-Unser Team hilft Ihnen jederzeit gerne weiter:
+Wir helfen dir jederzeit. Kontaktiere uns bei Fragen:
 📧 E-Mail: support@vpnhood.com

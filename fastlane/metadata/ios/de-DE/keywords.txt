@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,datenschutz,sicher,tunnel,open source,firewall,unerkennbar
+vpn,vpnhood,proxy,datenschutz,sicher,tunnel,open source,dpi,verschlüsselung,unsichtbar

@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,privacy,sicuro,tunnel,open source,firewall,censura,non rilevabile
+vpn,vpnhood,proxy,privacy,sicuro,tunnel,open source,dpi,crittografia,non rilevabile

@@ -1,39 +1,41 @@
-VpnHood! CONNECT, dijital gizliliğinizi ön planda tutan hızlı, yüksek hızlı ve güvenli bir ağ çözümüdür. Açık kaynaklı VpnHood ENGINE tarafından desteklenir; sınırsız bant genişliği ve süre kısıtlaması olmaksızın güvenilir bağlantı sunar.
+VpnHood! CONNECT, dijital gizliliğinizi ön planda tutan hızlı ve güvenli bir ağ çözümüdür. Açık kaynaklı VpnHood ENGINE ile güçlendirilmiş olup, sınırsız bant genişliği ve zaman kısıtlaması olmadan güvenilir bağlantı sunar.
 
 🛡️ Temel Özellikler
-Ücretsiz Kullanım: Güvenli ağa açık erişim. Ücretsiz sunucularımızın Çin veya Rusya'da kullanılamadığını lütfen unutmayın.
+Ücretsiz Kullanım: Güvenli ağa açık erişim. Ücretsiz sunucularımızın Çin ve Rusya'da kullanılamadığını lütfen unutmayın.
+
+Reklamlı ücretsiz sürüm. İsteğe bağlı Premium: Reklamsız deneyim ve tüm premium sunucular ile özelliklere aylık veya yıllık erişim.
 
 Kullanıcı Dostu: Tek dokunuşla bağlanın.
 
 Yüksek Performans: Sınırsız veri ile hız için optimize edilmiştir.
 
-Açık Kaynak ve Şeffaf: Güvenilir ve doğrulanabilir bir kod tabanı sağlayan VpnHood motoruyla (GitHub'da mevcut) geliştirilmiştir.
+Açık Kaynak ve Şeffaf: Güvenilir ve doğrulanabilir bir kod tabanı için VpnHood motoruyla (GitHub'da mevcut) geliştirilmiştir.
 
 Geniş Uyumluluk: Android 7+, Android TV ve Windows'u destekler.
 
 Çift Yığın Desteği: Hem IPv4 hem de IPv6 ile tam uyumluluk.
 
 ⚙️ Gelişmiş Özelleştirme
-Uygulama Düzeyinde Bölünmüş Tünelleme: Güvenli tünelden yönlendirilecek veya performansı artırmak için hariç tutulacak belirli uygulamaları seçin.
+Uygulama Tabanlı Bölünmüş Tünelleme: Güvenli tünelden yönlendirilecek veya performansı artırmak için hariç tutulacak belirli uygulamaları seçin.
 
-Coğrafi Filtreleme: Yerel IP gerektiren bölgesel hizmetlere ve bankacılık uygulamalarına yüksek hızda erişimi korumak için yerel ülke trafiğini hariç tutun.
+Coğrafi Filtreleme: Yerel IP gerektiren yerel hizmetlere ve bankacılık uygulamalarına yüksek hızda erişimi korumak için yerel ülke trafiğini hariç tutun.
 
 LAN Hariç Tutma: Çevrimiçi korunmaya devam ederken yerel ağ kaynaklarına (yazıcılar veya yerel sunucular gibi) erişimi koruyun.
 
 Protokol Kontrolü: Belirli ağ ortamınıza göre UDP ve TCP protokolleri arasında geçiş yapın.
 
 💡 Neden VpnHood!?
-Gizlilik Öncelikli Protokol: VpnHood, parmak izine dayanıklı sofistike bir protokol kullanır. Standart HTTPS trafik kalıplarını taklit ederek bağlantınızın derin paket incelemesine karşı gizli ve güvenli kalmasını sağlar.
+Gizlilik Odaklı Protokol: VpnHood, parmak izine dayanıklı gelişmiş bir protokol kullanır. Standart HTTPS trafik kalıplarını taklit ederek bağlantınızın derin paket incelemesine karşı gizli ve güvenli kalmasını sağlar.
 
-Yenilikçi Çekirdek: .NET tabanlı VPN geliştirmede öncü olan VpnHood, modern ve güçlü bir mimari sunar.
+Yenilikçi Çekirdek: .NET tabanlı VPN geliştirmede öncü olan VpnHood, modern ve sağlam bir mimari sunar.
 
 Güvenlik Denetiminden Geçti: İçinizin rahat etmesi için VpnHood, Open Tech Fund tarafından kapsamlı bir güvenlik denetiminden geçirilmiştir.
 
-Topluluk Odaklı: Kesintisiz bir internet deneyimi sunmak amacıyla teknolojimizin modern ağ standartlarıyla birlikte gelişmesini sağlayarak sürekli iyileştirmeye kendini adadık.
+Topluluk Odaklı: Kesintisiz bir internet deneyimi sunmak için teknolojimizin modern ağ standartlarıyla birlikte gelişmesini sağlayarak sürekli iyileştirmeye adadık kendimizi.
 
 🌍 Sunucu Kullanılabilirliği
 Ücretsiz sunucularımız çoğu ülkede mevcuttur. Şu anda Çin veya Rusya'da kullanılamamaktadır.
 
 📞 7/24 Destek
-Özverili ekibimiz her zaman size yardım etmeye hazırdır. Soru veya teknik destek için bize ulaşın:
+Özverili ekibimiz her zaman size yardımcı olmaya hazırdır. Soru veya teknik destek için bize ulaşın:
 📧 E-posta: support@vpnhood.com
