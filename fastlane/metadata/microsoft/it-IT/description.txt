@@ -1,0 +1,57 @@
+VpnHood! CONNECT è una VPN veloce e sicura, progettata per proteggere la tua privacy. Basata sul motore open source VpnHood! ENGINE, ti offre una connessione affidabile con dati illimitati e senza limiti di tempo.
+
+
+Funzioni principali:
+
+• Premium: Su Windows, VpnHood! CONNECT si connette con Premium, i nostri server in molti paesi. Si ottiene con un abbonamento acquistato sul nostro sito web dopo aver effettuato l'accesso, oppure con un codice premium, e puoi provarlo prima di acquistare.
+
+• Facile da usare: Connettiti con un solo clic, senza nulla da configurare.
+
+• Alte prestazioni: Ottimizzata per la velocità, con dati illimitati.
+
+• Open source e trasparente: Basata sul motore VpnHood! (disponibile su GitHub), un codice che chiunque può verificare.
+
+• Supporto IPv4 e IPv6: Piena compatibilità con entrambi.
+
+
+Personalizzazione avanzata:
+
+• Modalità camuffamento: Maschera il tuo traffico VPN da normale traffico web, rendendolo resistente all'ispezione profonda dei pacchetti, così la connessione resta affidabile sulle reti con restrizioni.
+
+• Split Tunneling per paese: Escludi il traffico del tuo paese dal tunnel, così i servizi regionali e i siti bancari che richiedono un IP locale continuano a funzionare.
+
+• Split Tunneling per domini e indirizzi IP: Scegli quali siti web e indirizzi passano attraverso la VPN e quali restano fuori.
+
+• Esclusione della rete locale: Mantieni l'accesso a stampanti e altri dispositivi della tua rete locale mentre resti protetto online.
+
+• DNS personalizzato: Usa il tuo server DNS.
+
+• Controllo del protocollo: Scegli il protocollo di trasporto che funziona meglio sulla tua rete.
+
+• Supporto proxy: Instrada la connessione tramite proxy SOCKS o HTTP, inseriti manualmente o presi dalle impostazioni del dispositivo.
+
+
+Perché scegliere VpnHood!?
+
+• Protocollo orientato alla privacy: VpnHood! usa un protocollo resistente alle impronte digitali. Il suo traffico sembra normale HTTPS, così la tua connessione resta privata e protetta dall'ispezione profonda dei pacchetti.
+
+• Audit di sicurezza: VpnHood! è stato sottoposto a un audit di sicurezza completo da parte dell'Open Tech Fund.
+
+• In costante evoluzione: Continuiamo a migliorare VpnHood! per offrirti un Internet senza restrizioni.
+
+
+La tua privacy:
+
+Non registriamo la tua navigazione: i nostri server non ispezionano mai il tuo traffico per vedere i siti web che visiti. L'accesso è facoltativo; serve solo per acquistare un abbonamento.
+
+Con il tuo consenso, l'app invia a Google Analytics dati pseudonimi di utilizzo e diagnostica (come versione dell'app, lingua, risultati di connessione e messaggi di errore), per aiutarci a trovare e risolvere i problemi. Te lo chiede al primo avvio e puoi disattivarlo in qualsiasi momento in Impostazioni > Privacy. Non vendiamo mai i tuoi dati.
+
+Informativa sulla privacy: https://www.vpnhood.com/legal/vpnhood-connect/privacy-policy/
+Termini d'uso: https://www.vpnhood.com/legal/vpnhood-connect/terms-of-use/
+
+
+Supporto 24/7:
+
+Il nostro team è qui per aiutarti in qualsiasi momento: support@vpnhood.com
+
+Contribuisci: https://github.com/vpnhood/VpnHood

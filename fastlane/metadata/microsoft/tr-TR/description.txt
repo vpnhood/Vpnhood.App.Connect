@@ -1,0 +1,57 @@
+VpnHood! CONNECT, gizliliğinizi korumak için tasarlanmış hızlı ve güvenli bir VPN'dir. Açık kaynaklı VpnHood! ENGINE altyapısıyla güçlendirilmiş olup sınırsız veri ve süre kısıtlaması olmadan güvenilir bir bağlantı sunar.
+
+
+Temel Özellikler:
+
+• Premium: Windows'ta VpnHood! CONNECT, birçok ülkedeki sunucularımızdan oluşan Premium ile bağlanır. Premium, oturum açtıktan sonra web sitemizden satın alınan bir abonelik ya da bir premium koddur; satın almadan önce deneyebilirsiniz.
+
+• Kullanımı Kolay: Hiçbir ayar yapmadan tek tıklamayla bağlanın.
+
+• Yüksek Performans: Sınırsız veri ile hız için optimize edilmiştir.
+
+• Açık Kaynak ve Şeffaf: Herkesin doğrulayabileceği bir kod tabanına sahip VpnHood! motoru (GitHub'da mevcut) üzerine kurulmuştur.
+
+• IPv4 ve IPv6 Desteği: Her ikisiyle de tam uyumluluk.
+
+
+Gelişmiş Özelleştirme:
+
+• Kamufle Modu: VPN trafiğinizi normal web trafiği gibi gösterir; bu sayede derin paket incelemesine (DPI) karşı dirençli olur ve bağlantı kısıtlamalı ağlarda güvenilir kalır.
+
+• Ülke için Bölünmüş Tünelleme: Kendi ülkenize giden trafiği tünelin dışında tutun; böylece yerel IP gerektiren bölgesel hizmetler ve bankacılık siteleri çalışmaya devam eder.
+
+• Alan Adları ve IP Adresleri için Bölünmüş Tünelleme: Hangi web sitelerinin ve adreslerin VPN'den geçeceğini, hangilerinin dışında kalacağını seçin.
+
+• Yerel Ağ Hariç Tutma: Çevrimiçi korunmaya devam ederken yerel ağınızdaki yazıcılara ve diğer cihazlara erişiminizi koruyun.
+
+• Özel DNS: Kendi DNS sunucunuzu kullanın.
+
+• Protokol Kontrolü: Ağınızda en iyi çalışan aktarım protokolünü seçin.
+
+• Proxy Desteği: Bağlantınızı manuel olarak girilen veya cihaz ayarlarınızdan alınan SOCKS ya da HTTP proxy'leri üzerinden yönlendirin.
+
+
+Neden VpnHood!?
+
+• Gizlilik Odaklı Protokol: VpnHood!, parmak izine dayanıklı bir protokol kullanır. Trafiği sıradan HTTPS trafiği gibi görünür; böylece bağlantınız gizli kalır ve derin paket incelemesine karşı güvende olur.
+
+• Güvenlik Denetiminden Geçti: VpnHood!, Open Tech Fund tarafından kapsamlı bir güvenlik denetiminden geçirilmiştir.
+
+• Sürekli Gelişiyor: Kısıtlamasız bir internetin keyfini çıkarabilmeniz için VpnHood! uygulamasını sürekli geliştiriyoruz.
+
+
+Gizliliğiniz:
+
+Gezinmenizi kaydetmiyoruz: sunucularımız, ziyaret ettiğiniz web sitelerini görmek için trafiğinizi asla incelemez. Oturum açmak isteğe bağlıdır; yalnızca abonelik satın almak için gereklidir.
+
+İzin vermeniz halinde uygulama, sorunları bulup düzeltebilmemiz için uygulama sürümü, dil, bağlantı sonuçları ve hata mesajları gibi takma adlı kullanım ve tanılama verilerini Google Analytics'e gönderir. İzni ilk çalıştırmada ister ve bunu istediğiniz zaman Ayarlar > Gizlilik bölümünden kapatabilirsiniz. Verilerinizi asla satmayız.
+
+Gizlilik Politikası: https://www.vpnhood.com/legal/vpnhood-connect/privacy-policy/
+Kullanım Koşulları: https://www.vpnhood.com/legal/vpnhood-connect/terms-of-use/
+
+
+7/24 Destek:
+
+Ekibimiz her zaman yardıma hazırdır: support@vpnhood.com
+
+Katkıda Bulun: https://github.com/vpnhood/VpnHood

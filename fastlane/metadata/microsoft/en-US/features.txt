@@ -1,0 +1,10 @@
+One click to connect to our VPN servers in many countries, with nothing to set up.
+Runs without administrator rights: fully sandboxed, with no driver and no full-trust process.
+Premium by a subscription on our website or a premium code; try it before you buy.
+Unlimited data and no time limits.
+No logs of your browsing activity, the websites you visit or your traffic.
+Cloak Mode: your traffic looks like ordinary web browsing, so networks can hardly tell you use a VPN.
+Split tunneling by country, domain, IP address and local network.
+TCP, UDP and QUIC transports, with IPv4 and IPv6.
+Custom DNS, and SOCKS or HTTP proxies.
+Built on the open-source VpnHood! engine, security-audited by the Open Technology Fund.

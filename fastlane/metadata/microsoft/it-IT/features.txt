@@ -1,0 +1,10 @@
+Un clic per connetterti ai nostri server VPN in molti paesi, senza nulla da configurare.
+Funziona senza privilegi di amministratore: completamente in sandbox, senza driver e senza processi con attendibilità totale.
+Premium con un abbonamento sul nostro sito web o con un codice premium; provalo prima di acquistare.
+Dati illimitati e nessun limite di tempo.
+Nessun registro della tua attività di navigazione, dei siti web che visiti o del tuo traffico.
+Modalità camuffamento: il tuo traffico sembra una normale navigazione web, quindi le reti difficilmente capiscono che usi una VPN.
+Split tunneling per paese, dominio, indirizzo IP e rete locale.
+Protocolli di trasporto TCP, UDP e QUIC, con IPv4 e IPv6.
+DNS personalizzato e proxy SOCKS o HTTP.
+Basata sul motore open source VpnHood!, con audit di sicurezza dell'Open Technology Fund.

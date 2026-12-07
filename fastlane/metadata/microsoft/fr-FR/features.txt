@@ -1,0 +1,10 @@
+Un clic pour vous connecter à nos serveurs VPN dans de nombreux pays, sans rien à configurer.
+Fonctionne sans droits d'administrateur : entièrement en bac à sable, sans pilote ni processus de confiance totale.
+Premium par un abonnement sur notre site web ou un code Premium ; essayez-le avant d'acheter.
+Données illimitées et aucune limite de temps.
+Aucun journal de votre activité de navigation, des sites que vous visitez ou de votre trafic.
+Mode furtif : votre trafic ressemble à une navigation web ordinaire, si bien que les réseaux peuvent difficilement savoir que vous utilisez un VPN.
+Split tunneling par pays, domaine, adresse IP et réseau local.
+Transports TCP, UDP et QUIC, avec IPv4 et IPv6.
+DNS personnalisé, et proxys SOCKS ou HTTP.
+Basé sur le moteur open source VpnHood!, audité pour sa sécurité par l'Open Technology Fund.

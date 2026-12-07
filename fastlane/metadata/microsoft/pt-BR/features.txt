@@ -1,0 +1,10 @@
+Um clique para se conectar aos nossos servidores VPN em muitos países, sem nada para configurar.
+Funciona sem direitos de administrador: totalmente isolado em sandbox, sem driver e sem processo de confiança total.
+Premium com uma assinatura em nosso site ou um código premium; experimente antes de comprar.
+Dados ilimitados e sem limite de tempo.
+Sem registros da sua atividade de navegação, dos sites que você visita ou do seu tráfego.
+Modo invisível: seu tráfego parece navegação web comum, então as redes dificilmente percebem que você usa uma VPN.
+Túnel dividido por país, domínio, endereço IP e rede local.
+Transportes TCP, UDP e QUIC, com IPv4 e IPv6.
+DNS personalizado e proxies SOCKS ou HTTP.
+Construído sobre o motor VpnHood! de código aberto, com auditoria de segurança do Open Technology Fund.

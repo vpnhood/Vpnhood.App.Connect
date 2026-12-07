@@ -1,0 +1,10 @@
+Un clic para conectarte a nuestros servidores VPN en muchos países, sin nada que configurar.
+Funciona sin permisos de administrador: totalmente en un espacio aislado, sin controlador y sin procesos de plena confianza.
+Premium con una suscripción en nuestro sitio web o un código premium; pruébalo antes de comprar.
+Datos ilimitados y sin límites de tiempo.
+Sin registros de tu actividad de navegación, de los sitios web que visitas ni de tu tráfico.
+Modo Camuflaje: tu tráfico parece navegación web normal, por lo que las redes apenas notan que usas una VPN.
+Túnel dividido por país, dominio, dirección IP y red local.
+Protocolos de transporte TCP, UDP y QUIC, con IPv4 e IPv6.
+DNS personalizado y proxys SOCKS o HTTP.
+Basada en el motor de código abierto VpnHood!, con auditoría de seguridad del Open Technology Fund.

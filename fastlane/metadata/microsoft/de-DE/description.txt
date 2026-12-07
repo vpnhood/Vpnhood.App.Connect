@@ -1,0 +1,57 @@
+VpnHood! CONNECT ist ein schnelles und sicheres VPN, das entwickelt wurde, um Ihre Privatsphäre zu schützen. Angetrieben von der Open-Source-VpnHood! ENGINE bietet es Ihnen eine zuverlässige Verbindung mit unbegrenztem Datenvolumen und ohne Zeitlimit.
+
+
+Hauptfunktionen:
+
+• Premium: Unter Windows verbindet sich VpnHood! CONNECT über Premium, unsere Server in vielen Ländern. Premium ist ein Abonnement, das Sie nach der Anmeldung auf unserer Website kaufen, oder ein Premium-Code, und Sie können es vor dem Kauf testen.
+
+• Einfach zu bedienen: Verbinden Sie sich mit einem einzigen Klick, ganz ohne Einrichtung.
+
+• Hohe Leistung: Optimiert für Geschwindigkeit, mit unbegrenztem Datenvolumen.
+
+• Open Source & transparent: Basiert auf der VpnHood! Engine (auf GitHub verfügbar), einer Codebasis, die jeder überprüfen kann.
+
+• IPv4- & IPv6-Unterstützung: Volle Kompatibilität mit beiden.
+
+
+Erweiterte Anpassung:
+
+• Tarnmodus: Tarnt Ihren VPN-Datenverkehr als normalen Web-Datenverkehr und macht ihn so widerstandsfähig gegen Deep Packet Inspection, damit die Verbindung auch in restriktiven Netzwerken zuverlässig bleibt.
+
+• Länder-Split-Tunneling: Halten Sie den Datenverkehr in Ihr eigenes Land außerhalb des Tunnels, damit regionale Dienste und Banking-Websites, die eine lokale IP benötigen, weiter funktionieren.
+
+• Split-Tunneling für Domains und IP-Adressen: Bestimmen Sie, welche Websites und Adressen über das VPN laufen und welche außerhalb bleiben.
+
+• Lokales Netzwerk ausschließen: Behalten Sie den Zugriff auf Drucker und andere Geräte in Ihrem lokalen Netzwerk, während Sie online geschützt bleiben.
+
+• Benutzerdefinierter DNS: Nutzen Sie Ihren eigenen DNS-Server.
+
+• Protokollsteuerung: Wählen Sie das Transportprotokoll, das in Ihrem Netzwerk am besten funktioniert.
+
+• Proxy-Unterstützung: Leiten Sie Ihre Verbindung über SOCKS- oder HTTP-Proxys, manuell eingegeben oder aus den Einstellungen Ihres Geräts übernommen.
+
+
+Warum VpnHood!?
+
+• Datenschutz-Protokoll: VpnHood! nutzt ein Protokoll, das gegen Fingerprinting resistent ist. Sein Datenverkehr sieht aus wie normales HTTPS, sodass Ihre Verbindung privat und vor Deep Packet Inspection geschützt bleibt.
+
+• Sicherheitsgeprüft: VpnHood! wurde einem umfassenden Sicherheitsaudit durch den Open Tech Fund unterzogen.
+
+• Ständig in Entwicklung: Wir verbessern VpnHood! laufend, damit Sie ein uneingeschränktes Internet genießen können.
+
+
+Ihre Privatsphäre:
+
+Wir zeichnen Ihr Surfen nicht auf: Unsere Server untersuchen Ihren Datenverkehr nie auf die von Ihnen besuchten Websites. Die Anmeldung ist optional; nur der Kauf eines Abonnements erfordert sie.
+
+Mit Ihrer Erlaubnis sendet die App pseudonyme Nutzungs- und Diagnosedaten – etwa App-Version, Sprache, Verbindungsergebnisse und Fehlermeldungen – an Google Analytics, damit wir Probleme finden und beheben können. Die App fragt beim ersten Start danach, und Sie können das Senden jederzeit unter Einstellungen > Privatsphäre ausschalten. Wir verkaufen Ihre Daten niemals.
+
+Datenschutzrichtlinie: https://www.vpnhood.com/legal/vpnhood-connect/privacy-policy/
+Nutzungsbedingungen: https://www.vpnhood.com/legal/vpnhood-connect/terms-of-use/
+
+
+24/7-Support:
+
+Unser Team hilft Ihnen jederzeit: support@vpnhood.com
+
+Mitwirken: https://github.com/vpnhood/VpnHood

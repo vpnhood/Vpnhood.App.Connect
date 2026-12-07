@@ -1,0 +1,10 @@
+Birçok ülkedeki VPN sunucularımıza hiçbir ayar yapmadan tek tıkla bağlanın.
+Yönetici hakları olmadan çalışır: tamamen korumalı alanda, sürücü ve tam güven işlemi olmadan.
+Web sitemizden alınan abonelik veya premium kod ile Premium; satın almadan önce deneyin.
+Sınırsız veri, süre sınırı yok.
+Gezinme etkinliğiniz, ziyaret ettiğiniz web siteleri veya trafiğiniz için kayıt tutulmaz.
+Kamufle Modu: trafiğiniz sıradan web gezintisi gibi görünür, böylece ağlar VPN kullandığınızı neredeyse hiç anlamaz.
+Ülkeye, alan adına, IP adresine ve yerel ağa göre bölünmüş tünelleme.
+IPv4 ve IPv6 ile TCP, UDP ve QUIC aktarımları.
+Özel DNS ve SOCKS ya da HTTP proxy'leri.
+Açık kaynaklı VpnHood! motoru üzerine kurulu; Open Technology Fund tarafından güvenlik denetiminden geçirildi.

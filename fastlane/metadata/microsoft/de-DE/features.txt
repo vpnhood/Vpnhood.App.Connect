@@ -1,0 +1,10 @@
+Ein Klick verbindet Sie mit unseren VPN-Servern in vielen Ländern, ganz ohne Einrichtung.
+Läuft ohne Administratorrechte: vollständig in einer Sandbox, ohne Treiber und ohne Full-Trust-Prozess.
+Premium über ein Abonnement auf unserer Website oder einen Premium-Code; testen Sie es vor dem Kauf.
+Unbegrenztes Datenvolumen und kein Zeitlimit.
+Keine Protokolle Ihrer Browseraktivitäten, der besuchten Websites oder Ihres Datenverkehrs.
+Tarnmodus: Ihr Datenverkehr sieht aus wie normales Surfen, sodass Netzwerke kaum erkennen, dass Sie ein VPN nutzen.
+Split-Tunneling nach Land, Domain, IP-Adresse und lokalem Netzwerk.
+Transportprotokolle TCP, UDP und QUIC, mit IPv4 und IPv6.
+Benutzerdefinierter DNS sowie SOCKS- oder HTTP-Proxys.
+Basiert auf der Open-Source-VpnHood! Engine, sicherheitsgeprüft durch den Open Technology Fund.
