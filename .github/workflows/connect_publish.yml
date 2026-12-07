@@ -85,6 +85,21 @@ on:
         type: boolean
         required: false
         default: true
+      build_winstore:
+        description: "Build the Microsoft Store edition (MSIX), when this repo names its Store product in MSSTORE_PRODUCT_ID"
+        type: boolean
+        required: false
+        default: true
+      publish_msstore:
+        description: "A stable release: hand the Microsoft Store edition to Partner Center (only applies when build_winstore is on)"
+        type: boolean
+        required: false
+        default: true
+      publish_galaxystore:
+        description: "A stable release: send the Galaxy Store APK to Seller Portal as the app's update (only applies when build_android is on)"
+        type: boolean
+        required: false
+        default: true
 
 # A stable release in one dispatch: Play's listing first (an upload during Play's review of the listing would
 # restart it), the app to every store, then the App Store's listing on the version the upload made, then that
@@ -116,6 +131,9 @@ jobs:
       publish_appstore: ${{ inputs.publish_appstore }}
       publish_appletv: ${{ inputs.publish_appletv }}
       rollout: ${{ inputs.rollout }}
+      build_winstore: ${{ inputs.build_winstore }}
+      publish_msstore: ${{ inputs.publish_msstore }}
+      publish_galaxystore: ${{ inputs.publish_galaxystore }}
     secrets: inherit
 
   # These follow the App Store upload itself (publish_app.yml's outputs), so another store's failure does not hold
