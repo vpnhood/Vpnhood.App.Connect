@@ -1,3 +1,2 @@
-* Correção: No Android, reconectar bem quando uma conexão termina tem muito menos chance de encerrar a nova conexão junto
-* Correção: Uma promoção agora é exibida do início ao fim, em vez de aparecer apenas antes de começar
-* Correção: Desconectar enquanto a VPN está iniciando agora a interrompe de vez, evitando conexões fantasmas posteriores
+* Recurso: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto do app, e a IP2Location, pelos dados de países usados no app
+* Correção: Desconectado, uma mudança que faz o app preparar o Túnel dividido de novo não mostra mais o app iniciando, o que escondia por que a última conexão falhou

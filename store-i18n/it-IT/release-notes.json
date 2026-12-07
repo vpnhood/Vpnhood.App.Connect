@@ -1,20 +1,6 @@
 {
-  "n_35fd1bb50f": "Aggiornamento: Le impostazioni proxy non offrono più Sistema. Se era selezionato, l'app si connette direttamente; se la rete richiede un proxy, aggiungilo in Manuale",
-  "n_35dfb6bf03": "Correzione: Una richiesta scaduta per timeout, come l'accesso su rete lenta, ora lo segnala chiaramente invece di chiudersi senza avviso",
-  "n_15c506d007": "Correzione: Su Android, riconnettersi mentre una connessione sta terminando ha molte meno probabilità di interrompere anche la nuova connessione",
-  "n_d5ebc1c0b5": "Correzione: L'offerta di estendere la sessione con un annuncio indica correttamente il premio comunicato dal server (tempo gratuito o premium), correggendo il precedente errore che offriva sempre minuti premium o 0 minuti per nessun limite",
-  "n_8e8ea9fe45": "Correzione: Una promozione viene ora mostrata per l'intera durata, anziché solo prima del suo inizio",
-  "n_c8501d4270": "Correzione: Nell'edizione Store su Windows, riaprire l'app mentre la finestra inattiva attende la disconnessione della VPN non provoca più la sua chiusura",
-  "n_cb02ea17b3": "Correzione: Un telefono associato all'app non può più attivare l'accesso remoto continuo per sviluppatori, che non richiede associazione",
-  "n_29635f00e9": "Correzione: Un telefono associato all'app non può più disattivare l'oscuramento degli indirizzi di rete nei log",
-  "n_ce3fc3f38c": "Funzionalità: Per l'assistenza, il comando di debug /log:show-ips mantiene visibili gli indirizzi di rete nei log dell'app, solitamente nascosti",
-  "n_1529fe59f2": "Correzione: Se la disconnessione fallisce o il sistema rifiuta le modifiche del kill switch, l'app ora lo segnala chiaramente invece di sembrare completata",
-  "n_9c35627b4b": "Correzione: Su un server premium con tutte le posizioni gratuite, l'app si connette alla posizione scelta dall'utente anziché sceglierne una casuale",
-  "n_de5b4fbf00": "Correzione: La schermata di associazione del telefono mostra l'indirizzo non appena la rete è disponibile, risolvendo i problemi di indirizzi non rispondenti o errori precedenti",
-  "n_ae88ff1fda": "Correzione: Uscire dalla schermata di associazione disattiva correttamente l'accesso remoto, evitando che un controllo automatico lo riattivi",
-  "n_79711c3739": "Correzione: Disconnettersi mentre la VPN è in fase di avvio la interrompe correttamente, impedendole di completare la connessione in seguito",
-  "n_7650b53c8c": "Correzione: Gestione corretta dei codici inseriti durante la sincronizzazione dell'account, evitando sostituzioni errate o disconnessioni impreviste",
-  "n_4958a545e9": "Correzione: Annullando la connessione mentre viene mostrato un annuncio dell'app, l'annuncio si chiude correttamente anziché lasciare la pagina aperta",
-  "n_15d5319da8": "Correzione: Premendo Indietro al termine di un annuncio dell'app questo si chiude correttamente, evitando che la connessione rimanga in attesa senza pagina",
-  "n_6cb2b92363": "Correzione: Una nuova promozione mostra subito la propria immagine, evitando di visualizzare quella precedente in attesa del caricamento"
+  "n_2ee66bf1ac": "Funzionalità: Il menu ha una pagina Riconoscimenti, che cita VpnHood! ENGINE, il motore open source su cui si basa l'app, e IP2Location, per i dati sui paesi",
+  "n_809dad6f2a": "Correzione: Indietro su una pagina che chiede conferma prima di chiudersi non viene più ignorato dopo aver lasciato un'altra pagina simile per la home mentre chiedeva",
+  "n_d2709b2e9e": "Correzione: Da disconnessi, una modifica che fa preparare di nuovo lo Split Tunneling non mostra più l'app in avvio, cosa che nascondeva il motivo dell'ultimo errore di connessione",
+  "n_2b74719e93": "Correzione: Se lo store non offre alcun piano Premium, la pagina Passa a Premium ora indica che l'acquisto online non è disponibile, con Riprova, invece di restare vuota"
 }

@@ -1,16 +1,4 @@
-* Actualización: La configuración de proxy ya no ofrece Sistema. Si lo elegiste, la app intentará conectar directamente; si tu red necesita un proxy, agrégalo en Manual
-* Corrección: Una solicitud que agota su tiempo, como iniciar sesión en una red lenta, lo indica claramente en lugar de finalizar sin avisar
-* Corrección: La oferta para ampliar una sesión viendo un anuncio indica correctamente lo que otorga según el servidor: más tiempo gratuito o prémium
-* Corrección: Una promoción se muestra desde su inicio hasta su finalización, en lugar de mostrarse solo antes de comenzar
-* Corrección: Un teléfono vinculado ya no puede activar el acceso remoto de desarrollador sin restricciones de emparejamiento
-* Corrección: Un teléfono vinculado ya no puede desactivar el ocultamiento de tus direcciones de red en el registro
-* Novedad: Para soporte, el comando de depuración /log:show-ips mantiene las direcciones de red visibles en el registro de la app
-* Corrección: Si falla la desconexión o el sistema rechaza el cambio del interruptor de corte (Kill Switch), la app ahora lo notifica
-* Corrección: En servidores prémium con ubicaciones gratuitas, la app se conecta a la ubicación elegida en lugar de asignar una propia
-* Corrección: La pantalla de vinculación del teléfono muestra su dirección una vez establecida la red, solucionando errores previos
-* Corrección: Salir de la pantalla de vinculación desactiva el acceso remoto, evitando que una comprobación posterior lo reactive
-* Corrección: Desconectarse mientras la VPN está iniciándose la detiene por completo, evitando que se conecte después
-* Corrección: Se mejoró la gestión de códigos y cuentas para evitar reemplazos accidentales de datos al iniciar sesión
-* Corrección: Al cancelar una conexión mientras se muestra un anuncio de la app, este se cierra correctamente
-* Corrección: Salir de un anuncio finalizado con el botón Atrás cierra la ventana publicitaria y evita bloqueos de conexión
-* Corrección: Una nueva promoción muestra exclusivamente su propia imagen en lugar de retener la de la campaña anterior
+* Novedad: El menú tiene una página de Créditos, que reconoce a VpnHood! ENGINE, el motor de código abierto de la app, y a IP2Location, por los datos de países que usa
+* Corrección: Atrás en una página que pregunta antes de cerrarse ya no se ignora después de dejar otra página así por la de inicio mientras preguntaba
+* Corrección: Sin conexión, un cambio que hace que la app vuelva a preparar el Túnel dividido ya no la muestra iniciándose, lo que ocultaba por qué falló la última conexión
+* Corrección: Si la tienda no ofrece ningún plan Premium, la página Ir a Premium ahora indica que la compra en línea no está disponible, con Reintentar, en lugar de quedar vacía

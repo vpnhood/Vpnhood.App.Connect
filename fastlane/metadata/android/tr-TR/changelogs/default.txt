@@ -1,3 +1,2 @@
-* Düzeltme: Android'de bağlantı biter bitmez yeniden bağlanmak, yeni bağlantının da kesilme ihtimalini büyük ölçüde azaltır
-* Düzeltme: Bir kampanya yalnızca başlamadan önce değil, başlangıcından bitişine kadar doğru şekilde gösterilir
-* Düzeltme: VPN hala başlatılırken bağlantıyı kesmek işlemi durdurur; siz kestikten sonra VPN'in bağlanmaya devam etmesi önlendi
+* Özellik: Menüde, uygulamanın üzerine kurulduğu açık kaynak motor VpnHood! ENGINE'i ve ülke verileri için IP2Location'ı anan bir Emeği Geçenler sayfası var
+* Düzeltme: Bağlı değilken Bölünmüş Tünelleme'yi yeniden hazırlatan bir değişiklik, uygulamayı artık başlıyor gibi göstermiyor; bu, son bağlantının neden başarısız olduğunu gizliyordu

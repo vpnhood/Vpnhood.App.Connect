@@ -1,20 +1,6 @@
 {
-  "n_35fd1bb50f": "Update: The proxy settings no longer offer System. If you chose it, the app now tries to connect directly; if your network needs a proxy, add it under Manual",
-  "n_35dfb6bf03": "Fix: A request that runs out of time, as a sign-in on a slow network, says so, where it ended with no word",
-  "n_15c506d007": "Fix: On Android, connecting again just as a connection ends is far less likely to end the new connection with it",
-  "n_d5ebc1c0b5": "Fix: The offer to extend a session by an ad says what the ad gives, as the server tells it: more free time in a free session, more premium in a premium one, with its minutes, where it always offered premium, with premium's minutes, and offered 0 minutes for no limit",
-  "n_8e8ea9fe45": "Fix: A promotion shows from its start until its end, where it showed only before it started",
-  "n_c8501d4270": "Fix: In the Store edition on Windows, opening the app again while its window waits, hidden, for the VPN to go off no longer closes it",
-  "n_cb02ea17b3": "Fix: A phone paired with the app can no longer turn on the developer's always-open remote access, which asks for no pairing",
-  "n_29635f00e9": "Fix: A phone paired with the app can no longer turn off the log's hiding of your network addresses",
-  "n_ce3fc3f38c": "Feature: For a support case, the /log:show-ips debug command keeps the network addresses in the app's log, which it otherwise hides",
-  "n_1529fe59f2": "Fix: When a disconnect fails, as where the VPN does not stop or the system refuses the kill switch's change, the app says so, where it looked done",
-  "n_9c35627b4b": "Fix: On a premium server whose locations are all free, the app connects to the location you chose, where it took one itself and forgot yours",
-  "n_de5b4fbf00": "Fix: The phone pairing screen shows its address once the network is there, also where it opened without one or lost it, where it kept an error or an address nothing answered",
-  "n_ae88ff1fda": "Fix: Leaving the phone pairing screen turns the remote access off, where a check the screen made at that moment could turn it on again",
-  "n_79711c3739": "Fix: Disconnecting while the VPN is still starting stops it, where it could come up and connect after you disconnected",
-  "n_7650b53c8c": "Fix: With an account, a code you type while the app hands another to your account still goes to your account, also where the account's answer comes meanwhile, where it could be replaced, or taken for the account's and leave at a sign-out",
-  "n_4958a545e9": "Fix: When a connect is canceled while the app's own ad shows, the ad closes, where its page stayed",
-  "n_15d5319da8": "Fix: Leaving the app's own ad with Back once its time has run closes the ad, where the connection kept waiting for it with no page",
-  "n_6cb2b92363": "Fix: A new promotion shows its own image only, where it could show the last promotion's until its own came"
+  "n_2ee66bf1ac": "Feature: The menu has a Credits page, which credits VpnHood! ENGINE, the open-source engine the app is built on, and IP2Location, for the country data the app uses",
+  "n_809dad6f2a": "Fix: Back on a page that asks before it closes is no longer ignored after another such page was left for the home page while it asked",
+  "n_d2709b2e9e": "Fix: While you are not connected, a change that makes the app prepare your split tunneling again no longer shows the app as starting, which hid why the last connection failed",
+  "n_2b74719e93": "Fix: When the store offers none of the Premium plans, the Go Premium page now says online purchase is not available, with Try again, instead of showing no plans and no word"
 }

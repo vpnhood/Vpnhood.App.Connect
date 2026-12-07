@@ -1,16 +1,4 @@
-* Mise à jour : Les paramètres de proxy ne proposent plus l'option Système. Si vous l'aviez choisie, l'application tente désormais de se connecter directement ; si votre réseau nécessite un proxy, ajoutez-le dans Manuel
-* Correctif : Une requête dont le délai est dépassé, comme une connexion sur un réseau lent, l'indique clairement au lieu de se terminer sans message
-* Correctif : L'offre d'extension de session via une publicité indique précisément ce qu'elle apporte, selon le serveur : plus de temps gratuit ou premium avec ses minutes, évitant d'afficher par erreur du contenu premium ou 0 minute pour un accès illimité
-* Correctif : Une promotion s'affiche correctement du début à la fin de sa période, au lieu de n'apparaître qu'avant son lancement
-* Correctif : Un téléphone appairé à l'application ne peut plus activer l'accès distant permanent pour développeurs, qui ne requiert aucun appairage
-* Correctif : Un téléphone appairé à l'application ne peut plus désactiver la mascarade des adresses réseau dans les journaux
-* Fonctionnalité : Pour le support, la commande de débogage /log:show-ips conserve les adresses réseau dans les journaux de l'application, qui sont normalement masquées
-* Correctif : En cas d'échec de la déconnexion, si le VPN ne s'arrête pas ou si le système refuse le changement du Kill Switch, l'application le signale au lieu de simuler un succès
-* Correctif : Sur un serveur premium dont tous les emplacements sont gratuits, l'application se connecte bien à l'emplacement choisi au lieu d'en sélectionner un autre d'elle-même
-* Correctif : L'écran d'appairage du téléphone affiche son adresse dès que le réseau est disponible, même s'il s'est ouvert sans adresse ou l'a perdue
-* Correctif : Quitter l'écran d'appairage désactive l'accès distant, évitant qu'une vérification de l'écran n'intervienne pour le réactiver
-* Correctif : Se déconnecter pendant le démarrage du VPN l'arrête correctement, évitant qu'il ne finisse par s'activer et se connecter après coup
-* Correctif : Avec un compte, un code saisi alors que l'application en attribue un autre est correctement pris en compte sans risque de remplacement ou de déconnexion imprévue
-* Correctif : Lorsqu'une connexion est annulée pendant l'affichage d'une publicité de l'application, celle-ci se ferme au lieu de laisser sa page ouverte
-* Correctif : Quitter la publicité avec Retour une fois son délai écoulé la ferme correctement, évitant que la connexion ne reste en attente sans page
-* Correctif : Une nouvelle promotion n'affiche que sa propre image, au lieu de conserver celle de la promotion précédente en attendant
+* Fonctionnalité : Le menu propose une page Crédits, qui mentionne VpnHood! ENGINE, le moteur open source de l'app, et IP2Location, pour les données de pays utilisées
+* Correctif : Retour sur une page qui demande avant de se fermer n'est plus ignoré après qu'une autre page de ce type a été quittée pour l'accueil pendant sa demande
+* Correctif : Hors connexion, un changement qui fait préparer à nouveau le Split tunneling n'affiche plus l'app en démarrage, ce qui masquait la cause du dernier échec de connexion
+* Correctif : Si la boutique ne propose aucune offre Premium, la page Premium indique désormais que l'achat en ligne est indisponible, avec Réessayer, au lieu de rester vide

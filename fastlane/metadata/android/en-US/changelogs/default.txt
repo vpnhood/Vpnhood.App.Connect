@@ -1,3 +1,2 @@
-* Fix: On Android, connecting again just as a connection ends is far less likely to end the new connection with it
-* Fix: A promotion shows from its start until its end, where it showed only before it started
-* Fix: Disconnecting while the VPN is still starting stops it, where it could come up and connect after you disconnected
+* Feature: The menu has a Credits page, which credits VpnHood! ENGINE, the open-source engine the app is built on, and IP2Location, for the country data the app uses
+* Fix: While you are not connected, a change that makes the app prepare your split tunneling again no longer shows the app as starting, which hid why the last connection failed

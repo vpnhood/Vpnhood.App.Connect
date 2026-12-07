@@ -1,3 +1,2 @@
-* Correzione: Su Android, riconnettersi mentre una connessione sta terminando ha molte meno probabilità di interrompere anche la nuova connessione
-* Correzione: Una promozione viene ora mostrata per l'intera durata, anziché solo prima del suo inizio
-* Correzione: Disconnettersi mentre la VPN è in fase di avvio la interrompe correttamente, impedendole di completare la connessione in seguito
+* Funzionalità: Il menu ha una pagina Riconoscimenti, che cita VpnHood! ENGINE, il motore open source su cui si basa l'app, e IP2Location, per i dati sui paesi
+* Correzione: Da disconnessi, una modifica che fa preparare di nuovo lo Split Tunneling non mostra più l'app in avvio, cosa che nascondeva il motivo dell'ultimo errore di connessione

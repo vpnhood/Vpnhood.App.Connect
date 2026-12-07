@@ -1,16 +1,4 @@
-* Update: The proxy settings no longer offer System. If you chose it, the app now tries to connect directly; if your network needs a proxy, add it under Manual
-* Fix: A request that runs out of time, as a sign-in on a slow network, says so, where it ended with no word
-* Fix: The offer to extend a session by an ad says what the ad gives, as the server tells it: more free time in a free session, more premium in a premium one, with its minutes, where it always offered premium, with premium's minutes, and offered 0 minutes for no limit
-* Fix: A promotion shows from its start until its end, where it showed only before it started
-* Fix: A phone paired with the app can no longer turn on the developer's always-open remote access, which asks for no pairing
-* Fix: A phone paired with the app can no longer turn off the log's hiding of your network addresses
-* Feature: For a support case, the /log:show-ips debug command keeps the network addresses in the app's log, which it otherwise hides
-* Fix: When a disconnect fails, as where the VPN does not stop or the system refuses the kill switch's change, the app says so, where it looked done
-* Fix: On a premium server whose locations are all free, the app connects to the location you chose, where it took one itself and forgot yours
-* Fix: The phone pairing screen shows its address once the network is there, also where it opened without one or lost it, where it kept an error or an address nothing answered
-* Fix: Leaving the phone pairing screen turns the remote access off, where a check the screen made at that moment could turn it on again
-* Fix: Disconnecting while the VPN is still starting stops it, where it could come up and connect after you disconnected
-* Fix: With an account, a code you type while the app hands another to your account still goes to your account, also where the account's answer comes meanwhile, where it could be replaced, or taken for the account's and leave at a sign-out
-* Fix: When a connect is canceled while the app's own ad shows, the ad closes, where its page stayed
-* Fix: Leaving the app's own ad with Back once its time has run closes the ad, where the connection kept waiting for it with no page
-* Fix: A new promotion shows its own image only, where it could show the last promotion's until its own came
+* Feature: The menu has a Credits page, which credits VpnHood! ENGINE, the open-source engine the app is built on, and IP2Location, for the country data the app uses
+* Fix: Back on a page that asks before it closes is no longer ignored after another such page was left for the home page while it asked
+* Fix: While you are not connected, a change that makes the app prepare your split tunneling again no longer shows the app as starting, which hid why the last connection failed
+* Fix: When the store offers none of the Premium plans, the Go Premium page now says online purchase is not available, with Try again, instead of showing no plans and no word

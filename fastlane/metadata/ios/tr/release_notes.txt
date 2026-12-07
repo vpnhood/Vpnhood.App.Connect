@@ -1,16 +1,4 @@
-* Güncelleme: Artık Sistem proxy ayarı sunulmuyor. Seçtiyseniz uygulama doğrudan bağlanmayı dener; ağınız proxy gerektiriyorsa Manuel altında ekleyin
-* Düzeltme: Yavaş ağda oturum açma gibi zaman aşımına uğrayan bir istek, sessizce bitmek yerine artık durumunu bildirir
-* Düzeltme: Reklam izleyerek oturum uzatma teklifi, sunucu ne bildiriyorsa onu gösterir: ücretsiz oturumda ekstra süre, premium oturumda premium süre
-* Düzeltme: Bir kampanya yalnızca başlamadan önce değil, başlangıcından bitişine kadar doğru şekilde gösterilir
-* Düzeltme: Uygulamayla eşleştirilmiş bir telefon, eşleşme istemeyen geliştirici uzaktan erişimini artık açamaz
-* Düzeltme: Uygulamayla eşleştirilmiş bir telefon, günlüklerin ağ adreslerinizi gizlemesini artık kapatamaz
-* Özellik: Destek talepleri için /log:show-ips hata ayıklama komutu, normalde gizlenen ağ adreslerini uygulama günlüğünde tutar
-* Düzeltme: VPN'in durmadığı veya sistemin Kill Switch değişikliklerini reddettiği durumlarda bağlantı kopması başarısız olursa uygulama bunu bildirir
-* Düzeltme: Konumları ücretsiz olan bir premium sunucuda, uygulamanın kendi başına rastgele bir konum seçmesi yerine seçtiğiniz konuma bağlanır
-* Düzeltme: Telefon eşleştirme ekranı, ağ hazır olduğunda adresini doğru şekilde gösterir; hata veya yanıtsız adres sorunları giderildi
-* Düzeltme: Telefon eşleştirme ekranından ayrılmak uzaktan erişimi kapatır; ekranın o an yaptığı kontrolün bunu tekrar açması engellendi
-* Düzeltme: VPN hala başlatılırken bağlantıyı kesmek işlemi durdurur; siz kestikten sonra VPN'in bağlanmaya devam etmesi önlendi
-* Düzeltme: Bir hesapla, uygulama hesabınıza başka bir kod iletirken girdiğiniz kod doğru şekilde hesabınıza işlenir
-* Düzeltme: Uygulamanın kendi reklamı gösterilirken bağlantı iptal edildiğinde reklam sayfası açık kalmak yerine kapanır
-* Düzeltme: Süresi dolan reklamdan Geri tuşuyla çıkıldığında reklam kapanır; bağlantının sayfasız şekilde beklemesi engellendi
-* Düzeltme: Yeni bir kampanya kendi görselini gösterir; kendi görseli yüklenene kadar önceki kampanyanın görselini göstermesi engellendi
+* Özellik: Menüde, uygulamanın üzerine kurulduğu açık kaynak motor VpnHood! ENGINE'i ve ülke verileri için IP2Location'ı anan bir Emeği Geçenler sayfası var
+* Düzeltme: Kapanmadan önce soran bir sayfada Geri, bu tür başka bir sayfa soru sırasında ana sayfa için bırakıldıktan sonra artık yok sayılmıyor
+* Düzeltme: Bağlı değilken Bölünmüş Tünelleme'yi yeniden hazırlatan bir değişiklik, uygulamayı artık başlıyor gibi göstermiyor; bu, son bağlantının neden başarısız olduğunu gizliyordu
+* Düzeltme: Mağaza hiçbir Premium plan sunmadığında Premium'a geç sayfası artık çevrimiçi satın almanın kullanılamadığını Tekrar dene ile birlikte söylüyor, boş kalmıyor

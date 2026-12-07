@@ -1,3 +1,2 @@
-* Correctif : Sur Android, se reconnecter juste au moment où une connexion se termine a beaucoup moins de risques de stopper la nouvelle connexion par la même occasion
-* Correctif : Une promotion s'affiche correctement du début à la fin de sa période, au lieu de n'apparaître qu'avant son lancement
-* Correctif : Se déconnecter pendant le démarrage du VPN l'arrête correctement, évitant qu'il ne finisse par s'activer et se connecter après coup
+* Fonctionnalité : Le menu propose une page Crédits, qui mentionne VpnHood! ENGINE, le moteur open source de l'app, et IP2Location, pour les données de pays utilisées
+* Correctif : Hors connexion, un changement qui fait préparer à nouveau le Split tunneling n'affiche plus l'app en démarrage, ce qui masquait la cause du dernier échec de connexion

@@ -1,16 +1,4 @@
-* Update: Proxy-Einstellungen bieten kein „System“ mehr. Die App verbindet nun direkt; bei Bedarf bitte unter „Manuell“ hinzufügen
-* Fix: Zeitüberschreitungen bei Anfragen (z. B. bei Anmeldung im langsamen Netz) werden nun klar angezeigt
-* Fix: Werbung zur Session-Verlängerung zeigt nun korrekt die vom Server genannte Belohnung an
-* Fix: Werbeaktionen werden nun vom Start bis zum Ende angezeigt
-* Fix: Gekoppelte Smartphones können den ungesicherten Entwickler-Fernzugriff nicht mehr aktivieren
-* Fix: Gekoppelte Smartphones können das Verbergen von Netzwerkadressen im Protokoll nicht mehr ausschalten
-* Feature: Der Debug-Befehl /log:show-ips behält Netzwerkadressen für Support-Fälle im Protokoll
-* Fix: Fehlgeschlagene Trennungen (z. B. wenn das VPN nicht stoppt) werden nun korrekt gemeldet
-* Fix: Auf Premium-Servern mit freien Standorten wird nun der gewählte Standort beibehalten
-* Fix: Der Kopplungsbildschirm zeigt die Adresse sofort bei verfügbarem Netzwerk an
-* Fix: Das Verlassen des Kopplungsbildschirms schaltet den Fernzugriff nun zuverlässig ab
-* Fix: Das Trennen während des Startvorgangs stoppt das VPN nun verlässlich
-* Fix: Eingegebene Codes werden bei Kontenabgleichen nun fehlerfrei verarbeitet
-* Fix: Wird die Verbindung während eigener Werbung abgebrochen, schließt sich das Werbefenster nun
-* Fix: Nach Ablauf der Zeit schließt sich die Werbung beim Drücken von Zurück nun korrekt
-* Fix: Neue Werbeaktionen zeigen nun direkt ihr eigenes Bild statt des vorherigen
+* Feature: Das Menü hat eine Seite „Danksagungen“, die VpnHood! ENGINE nennt, die Open-Source-Engine der App, und IP2Location für die Länderdaten der App
+* Fix: Zurück auf einer Seite, die vor dem Schließen nachfragt, wird nicht mehr ignoriert, nachdem eine andere solche Seite während ihrer Frage zur Startseite verlassen wurde
+* Fix: Ändert sich ohne Verbindung etwas, das Split-Tunneling neu vorbereitet, zeigt die App nicht mehr den Start an, der den Grund des letzten Verbindungsfehlers verbarg
+* Fix: Bietet der Store keinen Premium-Tarif an, sagt die Seite „Premium werden“ nun, dass der Online-Kauf nicht verfügbar ist, mit „Erneut versuchen“, statt leer zu bleiben

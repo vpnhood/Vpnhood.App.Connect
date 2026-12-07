@@ -1,20 +1,6 @@
 {
-  "n_35fd1bb50f": "Update: Proxy-Einstellungen bieten kein „System“ mehr. Die App verbindet nun direkt; bei Bedarf bitte unter „Manuell“ hinzufügen",
-  "n_35dfb6bf03": "Fix: Zeitüberschreitungen bei Anfragen (z. B. bei Anmeldung im langsamen Netz) werden nun klar angezeigt",
-  "n_15c506d007": "Fix: Unter Android bricht ein neuer Verbindungsaufbau kurz nach einem Abbruch nun seltener ab",
-  "n_d5ebc1c0b5": "Fix: Werbung zur Session-Verlängerung zeigt nun korrekt die vom Server genannte Belohnung an",
-  "n_8e8ea9fe45": "Fix: Werbeaktionen werden nun vom Start bis zum Ende angezeigt",
-  "n_c8501d4270": "Fix: In der Windows Store-Edition schließt sich die App beim erneuten Öffnen im Hintergrund nicht mehr",
-  "n_cb02ea17b3": "Fix: Gekoppelte Smartphones können den ungesicherten Entwickler-Fernzugriff nicht mehr aktivieren",
-  "n_29635f00e9": "Fix: Gekoppelte Smartphones können das Verbergen von Netzwerkadressen im Protokoll nicht mehr ausschalten",
-  "n_ce3fc3f38c": "Feature: Der Debug-Befehl /log:show-ips behält Netzwerkadressen für Support-Fälle im Protokoll",
-  "n_1529fe59f2": "Fix: Fehlgeschlagene Trennungen (z. B. wenn das VPN nicht stoppt) werden nun korrekt gemeldet",
-  "n_9c35627b4b": "Fix: Auf Premium-Servern mit freien Standorten wird nun der gewählte Standort beibehalten",
-  "n_de5b4fbf00": "Fix: Der Kopplungsbildschirm zeigt die Adresse sofort bei verfügbarem Netzwerk an",
-  "n_ae88ff1fda": "Fix: Das Verlassen des Kopplungsbildschirms schaltet den Fernzugriff nun zuverlässig ab",
-  "n_79711c3739": "Fix: Das Trennen während des Startvorgangs stoppt das VPN nun verlässlich",
-  "n_7650b53c8c": "Fix: Eingegebene Codes werden bei Kontenabgleichen nun fehlerfrei verarbeitet",
-  "n_4958a545e9": "Fix: Wird die Verbindung während eigener Werbung abgebrochen, schließt sich das Werbefenster nun",
-  "n_15d5319da8": "Fix: Nach Ablauf der Zeit schließt sich die Werbung beim Drücken von Zurück nun korrekt",
-  "n_6cb2b92363": "Fix: Neue Werbeaktionen zeigen nun direkt ihr eigenes Bild statt des vorherigen"
+  "n_2ee66bf1ac": "Feature: Das Menü hat eine Seite „Danksagungen“, die VpnHood! ENGINE nennt, die Open-Source-Engine der App, und IP2Location für die Länderdaten der App",
+  "n_809dad6f2a": "Fix: Zurück auf einer Seite, die vor dem Schließen nachfragt, wird nicht mehr ignoriert, nachdem eine andere solche Seite während ihrer Frage zur Startseite verlassen wurde",
+  "n_d2709b2e9e": "Fix: Ändert sich ohne Verbindung etwas, das Split-Tunneling neu vorbereitet, zeigt die App nicht mehr den Start an, der den Grund des letzten Verbindungsfehlers verbarg",
+  "n_2b74719e93": "Fix: Bietet der Store keinen Premium-Tarif an, sagt die Seite „Premium werden“ nun, dass der Online-Kauf nicht verfügbar ist, mit „Erneut versuchen“, statt leer zu bleiben"
 }

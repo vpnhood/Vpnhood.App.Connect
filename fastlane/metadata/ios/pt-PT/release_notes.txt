@@ -1,16 +1,4 @@
-* Atualização: As definições de proxy já não oferecem o Sistema. Se o escolheu, a aplicação tenta ligar-se diretamente; se a sua rede precisar de um proxy, adicione-o em Manual
-* Correção: Um pedido que esgota o tempo limite, como um início de sessão numa rede lenta, indica-o claramente, em vez de terminar sem qualquer aviso
-* Correção: A oferta para prolongar uma sessão através de um anúncio indica o que este oferece, conforme indicado pelo servidor: mais tempo gratuito numa sessão grátis ou mais premium numa sessão premium, com os respetivos minutos (anteriormente oferecia sempre premium e 0 minutos para sem limite)
-* Correção: Uma promoção é exibida desde o início até ao fim, em vez de aparecer apenas antes de começar
-* Correção: Um telemóvel emparelhado com a aplicação já não pode ativar o acesso remoto do programador sempre aberto, que não pede emparelhamento
-* Correção: Um telemóvel emparelhado com a aplicação já não pode desativar a ocultação dos endereços de rede no registo
-* Funcionalidade: Para casos de suporte, o comando de depuração /log:show-ips mantém os endereços de rede no registo da aplicação, que de outro modo seriam ocultados
-* Correção: Quando a desativação falha, como quando a VPN não pára ou o sistema recusa a alteração do kill switch, a aplicação indica-o, em vez de parecer concluída
-* Correção: Num servidor premium cujas localizações são todas gratuitas, a aplicação liga-se à localização escolhida, em vez de selecionar uma por si própria e ignorar a sua
-* Correção: O ecrã de emparelhamento do telemóvel mostra o endereço assim que a rede está disponível, mesmo quando abria sem ele ou o perdia, mantendo um erro ou um endereço sem resposta
-* Correção: Sair do ecrã de emparelhamento desativa o acesso remoto, evitando que uma verificação feita nesse momento voltasse a ativá-lo
-* Correção: Desligar enquanto a VPN ainda está a iniciar interrompe o processo, evitando que esta continuasse a iniciar e ligasse após ter desligado
-* Correção: Com uma conta, um código inserido enquanto a aplicação atribui outro continua a ir para a sua conta, mesmo com respostas intermédias que podiam substituir ou corromper os dados até a um terminar sessão
-* Correção: Quando uma ligação é cancelada enquanto é exibido um anúncio da própria aplicação, o anúncio fecha-se, em vez de deixar a página aberta
-* Correção: Sair do anúncio da aplicação com o botão Retroceder após o tempo limite fecha o anúncio, evitando que a ligação ficasse à espera sem página visível
-* Correção: Uma nova promoção mostra apenas a sua própria imagem, evitando que exibisse a da promoção anterior até a nova carregar
+* Funcionalidade: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto da app, e a IP2Location, pelos dados de países usados pela app
+* Correção: Retroceder numa página que pergunta antes de fechar já não é ignorado depois de outra página assim ter sido deixada pela inicial enquanto perguntava
+* Correção: Sem ligação, uma alteração que faz a app preparar de novo o Túnel dividido já não mostra a app a iniciar, o que escondia porque falhou a última ligação
+* Correção: Quando a loja não oferece nenhum plano Premium, a página Passar a Premium indica agora que a compra online não está disponível, com Tentar novamente, em vez de ficar vazia

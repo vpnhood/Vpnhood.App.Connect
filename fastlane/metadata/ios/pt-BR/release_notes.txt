@@ -1,16 +1,4 @@
-* Atualização: As configurações de proxy não oferecem mais Sistema. Se o escolheu, o app tentará se conectar diretamente; se sua rede precisar de um proxy, adicione-o em Manual
-* Correção: Uma solicitação que expira, como um login em rede lenta, agora avisa sobre o erro, em vez de terminar em silêncio
-* Correção: A oferta de extensão por anúncio agora exibe o bônus correto informado pelo servidor: mais tempo livre em sessões gratuitas e mais premium nas pagas
-* Correção: Uma promoção agora é exibida do início ao fim, em vez de aparecer apenas antes de começar
-* Correção: Um telefone pareado com o app não pode mais ativar o acesso remoto sem senha do desenvolvedor
-* Correção: Um telefone pareado com o app não pode mais desativar a ocultação de seus endereços de rede nos logs
-* Recurso: Para suporte, o comando de depuração /log:show-ips mantém os endereços de rede visíveis no log do app
-* Correção: Quando a desconexão falha ou o sistema recusa a alteração do Kill Switch, o app agora avisa em vez de parecer concluído
-* Correção: Em servidores premium com locais gratuitos, o app agora se conecta ao local escolhido em vez de selecionar outro
-* Correção: A tela de pareamento exibe seu endereço assim que a rede está disponível, corrigindo falhas anteriores
-* Correção: Sair da tela de pareamento desliga o acesso remoto, evitando que verificações tardias o reativem
-* Correção: Desconectar enquanto a VPN está iniciando agora a interrompe de vez, evitando conexões fantasmas posteriores
-* Correção: Garante que o código digitado seja corretamente vinculado à sua conta, evitando conflitos de autenticação
-* Correção: Ao cancelar a conexão enquanto um anúncio próprio do app é exibido, o anúncio agora é fechado corretamente
-* Correção: Pressionar Voltar para sair de um anúncio concluído agora o fecha, evitando que a conexão fique travada
-* Correção: Uma nova promoção exibe apenas sua própria imagem, corrigindo a exibição temporária da anterior
+* Recurso: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto do app, e a IP2Location, pelos dados de países usados no app
+* Correção: Voltar em uma página que pergunta antes de fechar não é mais ignorado depois que outra página assim foi deixada pela inicial enquanto perguntava
+* Correção: Desconectado, uma mudança que faz o app preparar o Túnel dividido de novo não mostra mais o app iniciando, o que escondia por que a última conexão falhou
+* Correção: Quando a loja não oferece nenhum plano Premium, a página Premium agora diz que a compra on-line não está disponível, com Tentar novamente, em vez de ficar vazia

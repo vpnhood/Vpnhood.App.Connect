@@ -1,20 +1,6 @@
 {
-  "n_35fd1bb50f": "Actualización: La configuración de proxy ya no ofrece Sistema. Si lo elegiste, la app intentará conectar directamente; si tu red necesita un proxy, agrégalo en Manual",
-  "n_35dfb6bf03": "Corrección: Una solicitud que agota su tiempo, como iniciar sesión en una red lenta, lo indica claramente en lugar de finalizar sin avisar",
-  "n_15c506d007": "Corrección: En Android, reconectar justo al finalizar una conexión ahora rara vez interrumpe la nueva conexión",
-  "n_d5ebc1c0b5": "Corrección: La oferta para ampliar una sesión viendo un anuncio indica correctamente lo que otorga según el servidor: más tiempo gratuito o prémium",
-  "n_8e8ea9fe45": "Corrección: Una promoción se muestra desde su inicio hasta su finalización, en lugar de mostrarse solo antes de comenzar",
-  "n_c8501d4270": "Corrección: En la edición de Windows Store, abrir la app mientras su ventana espera oculta a que la VPN se desactive ya no la cierra",
-  "n_cb02ea17b3": "Corrección: Un teléfono vinculado ya no puede activar el acceso remoto de desarrollador sin restricciones de emparejamiento",
-  "n_29635f00e9": "Corrección: Un teléfono vinculado ya no puede desactivar el ocultamiento de tus direcciones de red en el registro",
-  "n_ce3fc3f38c": "Novedad: Para soporte, el comando de depuración /log:show-ips mantiene las direcciones de red visibles en el registro de la app",
-  "n_1529fe59f2": "Corrección: Si falla la desconexión o el sistema rechaza el cambio del interruptor de corte (Kill Switch), la app ahora lo notifica",
-  "n_9c35627b4b": "Corrección: En servidores prémium con ubicaciones gratuitas, la app se conecta a la ubicación elegida en lugar de asignar una propia",
-  "n_de5b4fbf00": "Corrección: La pantalla de vinculación del teléfono muestra su dirección una vez establecida la red, solucionando errores previos",
-  "n_ae88ff1fda": "Corrección: Salir de la pantalla de vinculación desactiva el acceso remoto, evitando que una comprobación posterior lo reactive",
-  "n_79711c3739": "Corrección: Desconectarse mientras la VPN está iniciándose la detiene por completo, evitando que se conecte después",
-  "n_7650b53c8c": "Corrección: Se mejoró la gestión de códigos y cuentas para evitar reemplazos accidentales de datos al iniciar sesión",
-  "n_4958a545e9": "Corrección: Al cancelar una conexión mientras se muestra un anuncio de la app, este se cierra correctamente",
-  "n_15d5319da8": "Corrección: Salir de un anuncio finalizado con el botón Atrás cierra la ventana publicitaria y evita bloqueos de conexión",
-  "n_6cb2b92363": "Corrección: Una nueva promoción muestra exclusivamente su propia imagen en lugar de retener la de la campaña anterior"
+  "n_2ee66bf1ac": "Novedad: El menú tiene una página de Créditos, que reconoce a VpnHood! ENGINE, el motor de código abierto de la app, y a IP2Location, por los datos de países que usa",
+  "n_809dad6f2a": "Corrección: Atrás en una página que pregunta antes de cerrarse ya no se ignora después de dejar otra página así por la de inicio mientras preguntaba",
+  "n_d2709b2e9e": "Corrección: Sin conexión, un cambio que hace que la app vuelva a preparar el Túnel dividido ya no la muestra iniciándose, lo que ocultaba por qué falló la última conexión",
+  "n_2b74719e93": "Corrección: Si la tienda no ofrece ningún plan Premium, la página Ir a Premium ahora indica que la compra en línea no está disponible, con Reintentar, en lugar de quedar vacía"
 }

@@ -1,3 +1,2 @@
-* Correção: No Android, voltar a ligar logo após o término de uma ligação tem muito menos probabilidade de fechar também a nova ligação
-* Correção: Uma promoção é exibida desde o início até ao fim, em vez de aparecer apenas antes de começar
-* Correção: Desligar enquanto a VPN ainda está a iniciar interrompe o processo, evitando que esta continuasse a iniciar e ligasse após ter desligado
+* Funcionalidade: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto da app, e a IP2Location, pelos dados de países usados pela app
+* Correção: Sem ligação, uma alteração que faz a app preparar de novo o Túnel dividido já não mostra a app a iniciar, o que escondia porque falhou a última ligação

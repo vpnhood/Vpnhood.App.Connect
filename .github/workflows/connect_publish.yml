@@ -75,9 +75,34 @@ on:
         description: "Google Play audience ratio (%) for a PRODUCTION release (1-100; 100 = full). Ignored on prerelease/alpha."
         required: false
         default: "100"
+      publish_listing:
+        description: "A stable release: Play's listing before the app, the App Store's on the new version after it"
+        type: boolean
+        required: false
+        default: true
+      submit_appstore:
+        description: "A stable release: send the App Store versions (iPhone, Apple TV) to App Review"
+        type: boolean
+        required: false
+        default: true
 
+# A stable release in one dispatch: Play's listing first (an upload during Play's review of the listing would
+# restart it), the app to every store, then the App Store's listing on the version the upload made, then that
+# version to App Review. Each listing pass records what it sent, so an unchanged listing sends nothing.
 jobs:
+  listing-play:
+    if: ${{ inputs.release_type == 'release' && inputs.publish_listing && inputs.build_android && inputs.publish_play }}
+    uses: vpnhood/VpnHood/.github/workflows/publish_listing.yml@develop
+    permissions:
+      contents: write # records the published listing in this repo
+    with:
+      app_identifier: com.vpnhood.connect.ios
+      stores: play
+    secrets: inherit
+
   publish:
+    needs: [listing-play]
+    if: ${{ !cancelled() && needs.listing-play.result != 'failure' }}
     uses: vpnhood/VpnHood/.github/workflows/publish_app.yml@develop
     with:
       app: connect
@@ -91,6 +116,29 @@ jobs:
       publish_appstore: ${{ inputs.publish_appstore }}
       publish_appletv: ${{ inputs.publish_appletv }}
       rollout: ${{ inputs.rollout }}
+    secrets: inherit
+
+  # These follow the App Store upload itself (publish_app.yml's outputs), so another store's failure does not hold
+  # them back; a prerelease uploads to TestFlight and sets neither.
+  listing-appstore:
+    needs: [publish]
+    if: ${{ !cancelled() && needs.publish.outputs.appstore_uploaded == 'true' && inputs.publish_listing }}
+    uses: vpnhood/VpnHood/.github/workflows/publish_listing.yml@develop
+    permissions:
+      contents: write # records the published listing in this repo
+    with:
+      app_identifier: com.vpnhood.connect.ios
+      stores: appstore
+    secrets: inherit
+
+  appstore-review:
+    needs: [publish, listing-appstore]
+    if: ${{ !cancelled() && needs.publish.outputs.appstore_uploaded == 'true' && needs.listing-appstore.result != 'failure' && inputs.submit_appstore }}
+    uses: vpnhood/VpnHood/.github/workflows/publish_appstore_review.yml@develop
+    with:
+      app_identifier: com.vpnhood.connect.ios
+      code_ref: ${{ inputs.ref }}
+      platforms: ${{ needs.publish.outputs.appletv_uploaded == 'true' && 'IOS,TV_OS' || 'IOS' }}
     secrets: inherit
 
 # Workflow not appearing after a fresh fork/import? See the monorepo's docs/cicd/deployment.md.

@@ -1,3 +1,2 @@
-* Fix: Unter Android bricht ein neuer Verbindungsaufbau kurz nach einem Abbruch nun seltener ab
-* Fix: Werbeaktionen werden nun vom Start bis zum Ende angezeigt
-* Fix: Das Trennen während des Startvorgangs stoppt das VPN nun verlässlich
+* Feature: Das Menü hat eine Seite „Danksagungen“, die VpnHood! ENGINE nennt, die Open-Source-Engine der App, und IP2Location für die Länderdaten der App
+* Fix: Ändert sich ohne Verbindung etwas, das Split-Tunneling neu vorbereitet, zeigt die App nicht mehr den Start an, der den Grund des letzten Verbindungsfehlers verbarg

@@ -1,20 +1,6 @@
 {
-  "n_35fd1bb50f": "Güncelleme: Artık Sistem proxy ayarı sunulmuyor. Seçtiyseniz uygulama doğrudan bağlanmayı dener; ağınız proxy gerektiriyorsa Manuel altında ekleyin",
-  "n_35dfb6bf03": "Düzeltme: Yavaş ağda oturum açma gibi zaman aşımına uğrayan bir istek, sessizce bitmek yerine artık durumunu bildirir",
-  "n_15c506d007": "Düzeltme: Android'de bağlantı biter bitmez yeniden bağlanmak, yeni bağlantının da kesilme ihtimalini büyük ölçüde azaltır",
-  "n_d5ebc1c0b5": "Düzeltme: Reklam izleyerek oturum uzatma teklifi, sunucu ne bildiriyorsa onu gösterir: ücretsiz oturumda ekstra süre, premium oturumda premium süre",
-  "n_8e8ea9fe45": "Düzeltme: Bir kampanya yalnızca başlamadan önce değil, başlangıcından bitişine kadar doğru şekilde gösterilir",
-  "n_c8501d4270": "Düzeltme: Windows Store sürümünde, penceresi VPN'in kapanmasını gizli şekilde beklerken uygulamayı yeniden açmak artık onu kapatmaz",
-  "n_cb02ea17b3": "Düzeltme: Uygulamayla eşleştirilmiş bir telefon, eşleşme istemeyen geliştirici uzaktan erişimini artık açamaz",
-  "n_29635f00e9": "Düzeltme: Uygulamayla eşleştirilmiş bir telefon, günlüklerin ağ adreslerinizi gizlemesini artık kapatamaz",
-  "n_ce3fc3f38c": "Özellik: Destek talepleri için /log:show-ips hata ayıklama komutu, normalde gizlenen ağ adreslerini uygulama günlüğünde tutar",
-  "n_1529fe59f2": "Düzeltme: VPN'in durmadığı veya sistemin Kill Switch değişikliklerini reddettiği durumlarda bağlantı kopması başarısız olursa uygulama bunu bildirir",
-  "n_9c35627b4b": "Düzeltme: Konumları ücretsiz olan bir premium sunucuda, uygulamanın kendi başına rastgele bir konum seçmesi yerine seçtiğiniz konuma bağlanır",
-  "n_de5b4fbf00": "Düzeltme: Telefon eşleştirme ekranı, ağ hazır olduğunda adresini doğru şekilde gösterir; hata veya yanıtsız adres sorunları giderildi",
-  "n_ae88ff1fda": "Düzeltme: Telefon eşleştirme ekranından ayrılmak uzaktan erişimi kapatır; ekranın o an yaptığı kontrolün bunu tekrar açması engellendi",
-  "n_79711c3739": "Düzeltme: VPN hala başlatılırken bağlantıyı kesmek işlemi durdurur; siz kestikten sonra VPN'in bağlanmaya devam etmesi önlendi",
-  "n_7650b53c8c": "Düzeltme: Bir hesapla, uygulama hesabınıza başka bir kod iletirken girdiğiniz kod doğru şekilde hesabınıza işlenir",
-  "n_4958a545e9": "Düzeltme: Uygulamanın kendi reklamı gösterilirken bağlantı iptal edildiğinde reklam sayfası açık kalmak yerine kapanır",
-  "n_15d5319da8": "Düzeltme: Süresi dolan reklamdan Geri tuşuyla çıkıldığında reklam kapanır; bağlantının sayfasız şekilde beklemesi engellendi",
-  "n_6cb2b92363": "Düzeltme: Yeni bir kampanya kendi görselini gösterir; kendi görseli yüklenene kadar önceki kampanyanın görselini göstermesi engellendi"
+  "n_2ee66bf1ac": "Özellik: Menüde, uygulamanın üzerine kurulduğu açık kaynak motor VpnHood! ENGINE'i ve ülke verileri için IP2Location'ı anan bir Emeği Geçenler sayfası var",
+  "n_809dad6f2a": "Düzeltme: Kapanmadan önce soran bir sayfada Geri, bu tür başka bir sayfa soru sırasında ana sayfa için bırakıldıktan sonra artık yok sayılmıyor",
+  "n_d2709b2e9e": "Düzeltme: Bağlı değilken Bölünmüş Tünelleme'yi yeniden hazırlatan bir değişiklik, uygulamayı artık başlıyor gibi göstermiyor; bu, son bağlantının neden başarısız olduğunu gizliyordu",
+  "n_2b74719e93": "Düzeltme: Mağaza hiçbir Premium plan sunmadığında Premium'a geç sayfası artık çevrimiçi satın almanın kullanılamadığını Tekrar dene ile birlikte söylüyor, boş kalmıyor"
 }

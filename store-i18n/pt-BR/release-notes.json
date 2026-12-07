@@ -1,20 +1,6 @@
 {
-  "n_35fd1bb50f": "Atualização: As configurações de proxy não oferecem mais Sistema. Se o escolheu, o app tentará se conectar diretamente; se sua rede precisar de um proxy, adicione-o em Manual",
-  "n_35dfb6bf03": "Correção: Uma solicitação que expira, como um login em rede lenta, agora avisa sobre o erro, em vez de terminar em silêncio",
-  "n_15c506d007": "Correção: No Android, reconectar bem quando uma conexão termina tem muito menos chance de encerrar a nova conexão junto",
-  "n_d5ebc1c0b5": "Correção: A oferta de extensão por anúncio agora exibe o bônus correto informado pelo servidor: mais tempo livre em sessões gratuitas e mais premium nas pagas",
-  "n_8e8ea9fe45": "Correção: Uma promoção agora é exibida do início ao fim, em vez de aparecer apenas antes de começar",
-  "n_c8501d4270": "Correção: Na edição da Store para Windows, reabrir o app enquanto a janela aguarda a VPN desligar não o fecha mais",
-  "n_cb02ea17b3": "Correção: Um telefone pareado com o app não pode mais ativar o acesso remoto sem senha do desenvolvedor",
-  "n_29635f00e9": "Correção: Um telefone pareado com o app não pode mais desativar a ocultação de seus endereços de rede nos logs",
-  "n_ce3fc3f38c": "Recurso: Para suporte, o comando de depuração /log:show-ips mantém os endereços de rede visíveis no log do app",
-  "n_1529fe59f2": "Correção: Quando a desconexão falha ou o sistema recusa a alteração do Kill Switch, o app agora avisa em vez de parecer concluído",
-  "n_9c35627b4b": "Correção: Em servidores premium com locais gratuitos, o app agora se conecta ao local escolhido em vez de selecionar outro",
-  "n_de5b4fbf00": "Correção: A tela de pareamento exibe seu endereço assim que a rede está disponível, corrigindo falhas anteriores",
-  "n_ae88ff1fda": "Correção: Sair da tela de pareamento desliga o acesso remoto, evitando que verificações tardias o reativem",
-  "n_79711c3739": "Correção: Desconectar enquanto a VPN está iniciando agora a interrompe de vez, evitando conexões fantasmas posteriores",
-  "n_7650b53c8c": "Correção: Garante que o código digitado seja corretamente vinculado à sua conta, evitando conflitos de autenticação",
-  "n_4958a545e9": "Correção: Ao cancelar a conexão enquanto um anúncio próprio do app é exibido, o anúncio agora é fechado corretamente",
-  "n_15d5319da8": "Correção: Pressionar Voltar para sair de um anúncio concluído agora o fecha, evitando que a conexão fique travada",
-  "n_6cb2b92363": "Correção: Uma nova promoção exibe apenas sua própria imagem, corrigindo a exibição temporária da anterior"
+  "n_2ee66bf1ac": "Recurso: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto do app, e a IP2Location, pelos dados de países usados no app",
+  "n_809dad6f2a": "Correção: Voltar em uma página que pergunta antes de fechar não é mais ignorado depois que outra página assim foi deixada pela inicial enquanto perguntava",
+  "n_d2709b2e9e": "Correção: Desconectado, uma mudança que faz o app preparar o Túnel dividido de novo não mostra mais o app iniciando, o que escondia por que a última conexão falhou",
+  "n_2b74719e93": "Correção: Quando a loja não oferece nenhum plano Premium, a página Premium agora diz que a compra on-line não está disponível, com Tentar novamente, em vez de ficar vazia"
 }
