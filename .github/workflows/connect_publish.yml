@@ -76,7 +76,7 @@ on:
         required: false
         default: "100"
       publish_listing:
-        description: "A stable release: Play's listing before the app, the App Store's on the new version after it"
+        description: "A stable release: the App Store's listing on the new version the upload made (Play's goes after Play publishes the release)"
         type: boolean
         required: false
         default: true
@@ -101,23 +101,12 @@ on:
         required: false
         default: true
 
-# A stable release in one dispatch: Play's listing first (an upload during Play's review of the listing would
-# restart it), the app to every store, then the App Store's listing on the version the upload made, then that
-# version to App Review. Each listing pass records what it sent, so an unchanged listing sends nothing.
+# A stable release in one dispatch: the app to every store, then the App Store's listing on the version the upload
+# made, then that version to App Review. Each listing pass records what it sent, so an unchanged listing sends nothing.
+# Play's listing never goes with a release: Play reviews a listing change and the release as one submission and holds
+# both, for days (9.1.885, 2026-12-06). It goes by publish_listing.yml (stores: play) once Play has published the release.
 jobs:
-  listing-play:
-    if: ${{ inputs.release_type == 'release' && inputs.publish_listing && inputs.build_android && inputs.publish_play }}
-    uses: vpnhood/VpnHood/.github/workflows/publish_listing.yml@develop
-    permissions:
-      contents: write # records the published listing in this repo
-    with:
-      app_identifier: com.vpnhood.connect.ios
-      stores: play
-    secrets: inherit
-
   publish:
-    needs: [listing-play]
-    if: ${{ !cancelled() && needs.listing-play.result != 'failure' }}
     uses: vpnhood/VpnHood/.github/workflows/publish_app.yml@develop
     with:
       app: connect
