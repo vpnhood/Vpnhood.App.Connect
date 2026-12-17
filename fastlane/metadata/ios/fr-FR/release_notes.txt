@@ -4,3 +4,4 @@
 * Correctif : Vérifier les mises à jour n'indique plus un échec de vérification quand il n'existe pas de version plus récente
 * Correctif : Avec le protocole QUIC sur un réseau qui le bloque, l'app passe d'elle-même à TCP, puis revient à QUIC dès qu'il passe à nouveau, alors qu'elle restait connectée sans que rien ne passe ; entre-temps, la page Protocoles indique QUIC « Bloqué sur ce réseau »
 * Correctif : Quand quelqu'un d'autre se connecte sur le même appareil, par exemple depuis un téléphone associé à une TV, plus rien du compte de la personne précédente ne reste, son Premium et les prix dans sa devise compris
+* Correctif : Quand les serveurs changent leur offre, la page de connexion l'affiche aussitôt, alors que les anciens choix restaient jusqu'au redémarrage de l'app

@@ -4,3 +4,4 @@
 * Corrección: Comprobar actualizaciones ya no dice que no pudo comprobar cuando no hay una versión más reciente
 * Corrección: Con el protocolo QUIC en una red que lo bloquea, la app cambia sola a TCP y vuelve a QUIC cuando QUIC pasa de nuevo, donde antes seguía conectada sin que pasara nada; mientras tanto, la página Protocolos marca QUIC como «Bloqueado en esta red»
 * Corrección: Cuando otra persona inicia sesión en el mismo dispositivo, como desde un teléfono vinculado en un televisor, no queda nada de la cuenta de la persona anterior, incluidos su Premium y los precios en su moneda
+* Corrección: Cuando los servidores cambian lo que ofrecen, la página de conexión lo muestra al instante, donde antes las opciones antiguas seguían hasta reiniciar la app

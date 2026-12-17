@@ -5,5 +5,6 @@
   "n_70fc565b5c": "Fix: Check for update no longer says it could not check when there is no newer version",
   "n_eaaee696d3": "Fix: With the QUIC protocol on a network that blocks it, the app switches to TCP on its own, and back to QUIC once QUIC gets through again, where it stayed connected with nothing going through; meanwhile the Protocols page marks QUIC \"Blocked on this network\"",
   "n_98375ec8f8": "Fix: On Android, when the store did not answer, the next purchase tries again, where every try failed until the app was restarted; the plans and Restore stop waiting after 30 seconds",
-  "n_ef219e601b": "Fix: When someone else signs in on the same device, as from a paired phone on a TV, nothing of the earlier person's account stays, their premium and the prices in their currency included"
+  "n_ef219e601b": "Fix: When someone else signs in on the same device, as from a paired phone on a TV, nothing of the earlier person's account stays, their premium and the prices in their currency included",
+  "n_268904746c": "Fix: When the servers change what they offer, the connect page shows it at once, where the old choices stayed until the app was restarted"
 }

@@ -5,5 +5,6 @@
   "n_70fc565b5c": "Correção: Verificar atualização já não diz que não conseguiu verificar quando não há uma versão mais recente",
   "n_eaaee696d3": "Correção: Com o protocolo QUIC numa rede que o bloqueia, a app muda sozinha para TCP e volta ao QUIC quando este volta a passar, onde antes ficava ligada sem nada passar; entretanto, a página Protocolos marca o QUIC como «Bloqueado nesta rede»",
   "n_98375ec8f8": "Correção: No Android, quando a loja não responde, a compra seguinte tenta de novo, onde antes cada tentativa falhava até a app ser reiniciada; os planos e Restaurar compra deixam de esperar após 30 segundos",
-  "n_ef219e601b": "Correção: Quando outra pessoa inicia sessão no mesmo dispositivo, como a partir de um telemóvel emparelhado numa TV, nada da conta da pessoa anterior permanece, incluindo o Premium e os preços na moeda dela"
+  "n_ef219e601b": "Correção: Quando outra pessoa inicia sessão no mesmo dispositivo, como a partir de um telemóvel emparelhado numa TV, nada da conta da pessoa anterior permanece, incluindo o Premium e os preços na moeda dela",
+  "n_268904746c": "Correção: Quando os servidores mudam o que oferecem, a página de ligação mostra-o de imediato, onde antes as opções antigas ficavam até a app ser reiniciada"
 }

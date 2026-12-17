@@ -4,3 +4,4 @@
 * Düzeltme: Güncellemeyi kontrol et, daha yeni bir sürüm olmadığında artık kontrol edemediğini söylemiyor
 * Düzeltme: QUIC protokolünü engelleyen bir ağda uygulama kendiliğinden TCP'ye geçiyor ve QUIC yeniden geçebildiğinde QUIC'e dönüyor, önceden bağlı kalıyor ama hiçbir şey geçmiyordu; bu sırada Protokoller sayfası QUIC'i "Bu ağda engelleniyor" olarak işaretliyor
 * Düzeltme: Aynı cihazda başka biri oturum açtığında, örneğin bir TV'de eşlenmiş bir telefondan, önceki kişinin hesabından hiçbir şey kalmıyor, Premium'u ve kendi para birimindeki fiyatlar da dahil
+* Düzeltme: Sunucular sunduklarını değiştirdiğinde bağlantı sayfası bunu hemen gösteriyor; önceden eski seçenekler uygulama yeniden başlatılana kadar kalıyordu

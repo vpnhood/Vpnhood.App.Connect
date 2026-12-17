@@ -4,3 +4,4 @@
 * Correzione: Verifica aggiornamenti non dice più di non essere riuscita a verificare quando non c'è una versione più recente
 * Correzione: Con il protocollo QUIC su una rete che lo blocca, l'app passa da sola a TCP e torna a QUIC appena QUIC riesce di nuovo a passare, mentre prima restava connessa senza che passasse nulla; nel frattempo la pagina Protocolli segna QUIC come «Bloccato su questa rete»
 * Correzione: Quando un'altra persona accede sullo stesso dispositivo, ad esempio da un telefono associato su una TV, non resta nulla dell'account della persona precedente, compresi il suo Premium e i prezzi nella sua valuta
+* Correzione: Quando i server cambiano ciò che offrono, la pagina di connessione lo mostra subito, mentre prima le vecchie scelte restavano fino al riavvio dell'app
