@@ -1,2 +1,2 @@
-* Özellik: Menüde, uygulamanın üzerine kurulduğu açık kaynak motor VpnHood! ENGINE'i ve ülke verileri için IP2Location'ı anan bir Emeği Geçenler sayfası var
-* Düzeltme: Bağlı değilken Bölünmüş Tünelleme'yi yeniden hazırlatan bir değişiklik, uygulamayı artık başlıyor gibi göstermiyor; bu, son bağlantının neden başarısız olduğunu gizliyordu
+* Düzeltme: Güncellemeyi kontrol et, daha yeni bir sürüm olmadığında artık kontrol edemediğini söylemiyor
+* Düzeltme: Android'de mağaza yanıt vermediğinde sonraki satın alma yeniden deniyor, önceden uygulama yeniden başlatılana kadar her deneme başarısız oluyordu; planlar ve Satın Alımı Geri Yükle 30 saniye sonra beklemeyi bırakıyor

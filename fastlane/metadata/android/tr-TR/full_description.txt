@@ -1,9 +1,9 @@
-VpnHood! CONNECT, dijital gizliliğinizi ön planda tutan hızlı ve güvenli bir ağ çözümüdür. Açık kaynaklı VpnHood ENGINE ile güçlendirilmiş olup, sınırsız bant genişliği ve zaman kısıtlaması olmadan güvenilir bağlantı sunar.
+VpnHood! CONNECT, dijital gizliliğinizi ön planda tutan hızlı ve güvenli bir ağ çözümüdür. Açık kaynaklı VpnHood ENGINE ile güçlendirilmiş olup, sınırsız bant genişliğiyle güvenilir bağlantı sunar.
 
 🛡️ Temel Özellikler
 Ücretsiz Kullanım: Güvenli ağa açık erişim. Ücretsiz sunucularımızın Çin ve Rusya'da kullanılamadığını lütfen unutmayın.
 
-Reklamlı ücretsiz sürüm. İsteğe bağlı Premium: Reklamsız deneyim ve tüm premium sunucular ile özelliklere aylık veya yıllık erişim.
+Reklamlı ücretsiz sürüm: ücretsiz oturumlar süreyle sınırlıdır ve bir reklam size daha fazla süre kazandırır. İsteğe bağlı Premium: Reklamsız, süre sınırı olmadan ve tüm premium sunucular ile özelliklere aylık veya yıllık erişim.
 
 Kullanıcı Dostu: Tek dokunuşla bağlanın.
 

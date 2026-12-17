@@ -1,4 +1,6 @@
-* Özellik: Menüde, uygulamanın üzerine kurulduğu açık kaynak motor VpnHood! ENGINE'i ve ülke verileri için IP2Location'ı anan bir Emeği Geçenler sayfası var
-* Düzeltme: Kapanmadan önce soran bir sayfada Geri, bu tür başka bir sayfa soru sırasında ana sayfa için bırakıldıktan sonra artık yok sayılmıyor
-* Düzeltme: Bağlı değilken Bölünmüş Tünelleme'yi yeniden hazırlatan bir değişiklik, uygulamayı artık başlıyor gibi göstermiyor; bu, son bağlantının neden başarısız olduğunu gizliyordu
-* Düzeltme: Mağaza hiçbir Premium plan sunmadığında Premium'a geç sayfası artık çevrimiçi satın almanın kullanılamadığını Tekrar dene ile birlikte söylüyor, boş kalmıyor
+* Özellik: Apple TV'de uygulama, seçtiğinizde artık QUIC protokolüyle de bağlanıyor; önceden yalnızca TCP vardı
+* Güncelleme: Farsça Vazirmatn yazı tipiyle, Arapça ise Noto Sans Arabic ile gösteriliyor
+* Düzeltme: Bağlantı veya hesap değiştiğinde reklamlar, Her Zaman Açık, Google ile oturum açma ve kullanılan kodlarla ilgili çeşitli düzeltmeler
+* Düzeltme: Güncellemeyi kontrol et, daha yeni bir sürüm olmadığında artık kontrol edemediğini söylemiyor
+* Düzeltme: QUIC protokolünü engelleyen bir ağda uygulama kendiliğinden TCP'ye geçiyor ve QUIC yeniden geçebildiğinde QUIC'e dönüyor, önceden bağlı kalıyor ama hiçbir şey geçmiyordu; bu sırada Protokoller sayfası QUIC'i "Bu ağda engelleniyor" olarak işaretliyor
+* Düzeltme: Aynı cihazda başka biri oturum açtığında, örneğin bir TV'de eşlenmiş bir telefondan, önceki kişinin hesabından hiçbir şey kalmıyor, Premium'u ve kendi para birimindeki fiyatlar da dahil

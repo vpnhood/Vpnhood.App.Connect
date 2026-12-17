@@ -1,9 +1,9 @@
-VpnHood! CONNECT ist eine schnelle, sichere VPN-Lösung für deine Privatsphäre. Angetrieben von der Open-Source VpnHood ENGINE bietet sie unbegrenztes Datenvolumen ohne Zeitlimit.
+VpnHood! CONNECT ist eine schnelle, sichere VPN-Lösung für deine Privatsphäre. Angetrieben von der Open-Source VpnHood ENGINE bietet sie unbegrenztes Datenvolumen.
 
 🛡️ Hauptfunktionen
 Kostenlos: Freier Zugang zu sicherem Networking. Unsere kostenlosen Server sind in China und Russland nicht verfügbar.
 
-Kostenlos mit Werbung. Optional Premium: werbefrei, Zugang zu allen Premium-Servern (monatlich/jährlich).
+Kostenlos mit Werbung: Gratis-Sitzungen sind zeitlich begrenzt, und eine Werbung gibt dir mehr Zeit. Optional Premium: werbefrei, ohne Zeitlimit, Zugang zu allen Premium-Servern (monatlich/jährlich).
 
 Benutzerfreundlich: Mit nur einem Tipp verbinden.
 

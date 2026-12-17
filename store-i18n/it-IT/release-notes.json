@@ -1,6 +1,9 @@
 {
-  "n_2ee66bf1ac": "Funzionalità: Il menu ha una pagina Riconoscimenti, che cita VpnHood! ENGINE, il motore open source su cui si basa l'app, e IP2Location, per i dati sui paesi",
-  "n_809dad6f2a": "Correzione: Indietro su una pagina che chiede conferma prima di chiudersi non viene più ignorato dopo aver lasciato un'altra pagina simile per la home mentre chiedeva",
-  "n_d2709b2e9e": "Correzione: Da disconnessi, una modifica che fa preparare di nuovo lo Split Tunneling non mostra più l'app in avvio, cosa che nascondeva il motivo dell'ultimo errore di connessione",
-  "n_2b74719e93": "Correzione: Se lo store non offre alcun piano Premium, la pagina Passa a Premium ora indica che l'acquisto online non è disponibile, con Riprova, invece di restare vuota"
+  "n_75c61f5751": "Funzionalità: Su Apple TV, l'app si connette anche con il protocollo QUIC quando lo scegli, mentre prima usava solo TCP",
+  "n_2bc8d5ad16": "Aggiornamento: Il persiano usa il carattere Vazirmatn e l'arabo Noto Sans Arabic",
+  "n_97f0eac638": "Correzione: Diverse correzioni a pubblicità, Always On, accesso con Google e codici riscattati quando cambia la connessione o l'account",
+  "n_70fc565b5c": "Correzione: Verifica aggiornamenti non dice più di non essere riuscita a verificare quando non c'è una versione più recente",
+  "n_eaaee696d3": "Correzione: Con il protocollo QUIC su una rete che lo blocca, l'app passa da sola a TCP e torna a QUIC appena QUIC riesce di nuovo a passare, mentre prima restava connessa senza che passasse nulla; nel frattempo la pagina Protocolli segna QUIC come «Bloccato su questa rete»",
+  "n_98375ec8f8": "Correzione: Su Android, quando lo store non risponde, l'acquisto successivo riprova, mentre prima ogni tentativo falliva fino al riavvio dell'app; i piani e Ripristina acquisto smettono di attendere dopo 30 secondi",
+  "n_ef219e601b": "Correzione: Quando un'altra persona accede sullo stesso dispositivo, ad esempio da un telefono associato su una TV, non resta nulla dell'account della persona precedente, compresi il suo Premium e i prezzi nella sua valuta"
 }

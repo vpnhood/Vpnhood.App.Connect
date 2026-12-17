@@ -1,6 +1,9 @@
 {
-  "n_2ee66bf1ac": "Fonctionnalité : Le menu propose une page Crédits, qui mentionne VpnHood! ENGINE, le moteur open source de l'app, et IP2Location, pour les données de pays utilisées",
-  "n_809dad6f2a": "Correctif : Retour sur une page qui demande avant de se fermer n'est plus ignoré après qu'une autre page de ce type a été quittée pour l'accueil pendant sa demande",
-  "n_d2709b2e9e": "Correctif : Hors connexion, un changement qui fait préparer à nouveau le Split tunneling n'affiche plus l'app en démarrage, ce qui masquait la cause du dernier échec de connexion",
-  "n_2b74719e93": "Correctif : Si la boutique ne propose aucune offre Premium, la page Premium indique désormais que l'achat en ligne est indisponible, avec Réessayer, au lieu de rester vide"
+  "n_75c61f5751": "Fonctionnalité : Sur Apple TV, l'app se connecte aussi avec le protocole QUIC quand vous le choisissez, alors qu'elle n'utilisait que TCP",
+  "n_2bc8d5ad16": "Mise à jour : Le persan s'affiche avec la police Vazirmatn, et l'arabe avec Noto Sans Arabic",
+  "n_97f0eac638": "Correctif : Plusieurs corrections des publicités, de Toujours actif, de la connexion avec Google et des codes utilisés quand la connexion ou le compte change",
+  "n_70fc565b5c": "Correctif : Vérifier les mises à jour n'indique plus un échec de vérification quand il n'existe pas de version plus récente",
+  "n_eaaee696d3": "Correctif : Avec le protocole QUIC sur un réseau qui le bloque, l'app passe d'elle-même à TCP, puis revient à QUIC dès qu'il passe à nouveau, alors qu'elle restait connectée sans que rien ne passe ; entre-temps, la page Protocoles indique QUIC « Bloqué sur ce réseau »",
+  "n_98375ec8f8": "Correctif : Sur Android, quand la boutique ne répond pas, l'achat suivant réessaie, alors que chaque essai échouait jusqu'au redémarrage de l'app ; les offres et Restaurer l'achat cessent d'attendre après 30 secondes",
+  "n_ef219e601b": "Correctif : Quand quelqu'un d'autre se connecte sur le même appareil, par exemple depuis un téléphone associé à une TV, plus rien du compte de la personne précédente ne reste, son Premium et les prix dans sa devise compris"
 }

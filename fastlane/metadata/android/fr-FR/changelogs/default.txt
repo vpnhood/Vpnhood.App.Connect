@@ -1,2 +1,2 @@
-* Fonctionnalité : Le menu propose une page Crédits, qui mentionne VpnHood! ENGINE, le moteur open source de l'app, et IP2Location, pour les données de pays utilisées
-* Correctif : Hors connexion, un changement qui fait préparer à nouveau le Split tunneling n'affiche plus l'app en démarrage, ce qui masquait la cause du dernier échec de connexion
+* Correctif : Vérifier les mises à jour n'indique plus un échec de vérification quand il n'existe pas de version plus récente
+* Correctif : Sur Android, quand la boutique ne répond pas, l'achat suivant réessaie, alors que chaque essai échouait jusqu'au redémarrage de l'app ; les offres et Restaurer l'achat cessent d'attendre après 30 secondes

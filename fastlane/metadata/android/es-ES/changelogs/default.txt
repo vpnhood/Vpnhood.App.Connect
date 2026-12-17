@@ -1,2 +1,2 @@
-* Novedad: El menú tiene una página de Créditos, que reconoce a VpnHood! ENGINE, el motor de código abierto de la app, y a IP2Location, por los datos de países que usa
-* Corrección: Sin conexión, un cambio que hace que la app vuelva a preparar el Túnel dividido ya no la muestra iniciándose, lo que ocultaba por qué falló la última conexión
+* Corrección: Comprobar actualizaciones ya no dice que no pudo comprobar cuando no hay una versión más reciente
+* Corrección: En Android, cuando la tienda no responde, la siguiente compra lo vuelve a intentar, donde antes todo intento fallaba hasta reiniciar la app; los planes y Restaurar compra dejan de esperar tras 30 segundos

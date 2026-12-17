@@ -1,9 +1,9 @@
-VpnHood! CONNECT is a Fast, high-speed, and secure networking solution designed to prioritize your digital privacy. Powered by the open-source VpnHood ENGINE, it provides a reliable connection with unlimited bandwidth and no time restrictions.
+VpnHood! CONNECT is a Fast, high-speed, and secure networking solution designed to prioritize your digital privacy. Powered by the open-source VpnHood ENGINE, it provides a reliable connection with unlimited bandwidth.
 
 🛡️ Key Features
 Free to Use: Open access to secure networking. Please note that our free servers are not available in China or Russia.
 
-Free with ads. Premium (optional): no ads, and access to all premium servers and features, monthly or yearly.
+Free with ads: free sessions are timed, and an ad gives you more time. Premium (optional): no ads, no time limits, and access to all premium servers and features, monthly or yearly.
 
 User-Friendly: Connect with a single tap.
 

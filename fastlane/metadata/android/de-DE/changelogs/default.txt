@@ -1,2 +1,2 @@
-* Feature: Das Menü hat eine Seite „Danksagungen“, die VpnHood! ENGINE nennt, die Open-Source-Engine der App, und IP2Location für die Länderdaten der App
-* Fix: Ändert sich ohne Verbindung etwas, das Split-Tunneling neu vorbereitet, zeigt die App nicht mehr den Start an, der den Grund des letzten Verbindungsfehlers verbarg
+* Fix: „Auf Update prüfen“ meldet nicht mehr, dass nicht geprüft werden konnte, wenn es keine neuere Version gibt
+* Fix: Antwortet der Store unter Android nicht, versucht es der nächste Kauf erneut, statt dass jeder Versuch bis zum Neustart der App scheiterte; die Tarife und „Kauf wiederherstellen“ warten höchstens 30 Sekunden

@@ -1,2 +1,2 @@
-* Recurso: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto do app, e a IP2Location, pelos dados de países usados no app
-* Correção: Desconectado, uma mudança que faz o app preparar o Túnel dividido de novo não mostra mais o app iniciando, o que escondia por que a última conexão falhou
+* Correção: Verificar atualização não diz mais que não conseguiu verificar quando não há versão mais nova
+* Correção: No Android, quando a loja não responde, a próxima compra tenta de novo, onde antes toda tentativa falhava até o app ser reiniciado; os planos e Restaurar compra param de esperar após 30 segundos

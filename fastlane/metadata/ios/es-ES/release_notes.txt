@@ -1,4 +1,6 @@
-* Novedad: El menú tiene una página de Créditos, que reconoce a VpnHood! ENGINE, el motor de código abierto de la app, y a IP2Location, por los datos de países que usa
-* Corrección: Atrás en una página que pregunta antes de cerrarse ya no se ignora después de dejar otra página así por la de inicio mientras preguntaba
-* Corrección: Sin conexión, un cambio que hace que la app vuelva a preparar el Túnel dividido ya no la muestra iniciándose, lo que ocultaba por qué falló la última conexión
-* Corrección: Si la tienda no ofrece ningún plan Premium, la página Ir a Premium ahora indica que la compra en línea no está disponible, con Reintentar, en lugar de quedar vacía
+* Novedad: En Apple TV, la app también se conecta con el protocolo QUIC cuando lo eliges, donde antes solo usaba TCP
+* Actualización: El persa se muestra con la fuente Vazirmatn y el árabe con Noto Sans Arabic
+* Corrección: Varias correcciones en los anuncios, Siempre encendido, el inicio de sesión con Google y los códigos canjeados cuando cambia la conexión o la cuenta
+* Corrección: Comprobar actualizaciones ya no dice que no pudo comprobar cuando no hay una versión más reciente
+* Corrección: Con el protocolo QUIC en una red que lo bloquea, la app cambia sola a TCP y vuelve a QUIC cuando QUIC pasa de nuevo, donde antes seguía conectada sin que pasara nada; mientras tanto, la página Protocolos marca QUIC como «Bloqueado en esta red»
+* Corrección: Cuando otra persona inicia sesión en el mismo dispositivo, como desde un teléfono vinculado en un televisor, no queda nada de la cuenta de la persona anterior, incluidos su Premium y los precios en su moneda

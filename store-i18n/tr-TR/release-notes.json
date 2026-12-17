@@ -1,6 +1,9 @@
 {
-  "n_2ee66bf1ac": "Özellik: Menüde, uygulamanın üzerine kurulduğu açık kaynak motor VpnHood! ENGINE'i ve ülke verileri için IP2Location'ı anan bir Emeği Geçenler sayfası var",
-  "n_809dad6f2a": "Düzeltme: Kapanmadan önce soran bir sayfada Geri, bu tür başka bir sayfa soru sırasında ana sayfa için bırakıldıktan sonra artık yok sayılmıyor",
-  "n_d2709b2e9e": "Düzeltme: Bağlı değilken Bölünmüş Tünelleme'yi yeniden hazırlatan bir değişiklik, uygulamayı artık başlıyor gibi göstermiyor; bu, son bağlantının neden başarısız olduğunu gizliyordu",
-  "n_2b74719e93": "Düzeltme: Mağaza hiçbir Premium plan sunmadığında Premium'a geç sayfası artık çevrimiçi satın almanın kullanılamadığını Tekrar dene ile birlikte söylüyor, boş kalmıyor"
+  "n_75c61f5751": "Özellik: Apple TV'de uygulama, seçtiğinizde artık QUIC protokolüyle de bağlanıyor; önceden yalnızca TCP vardı",
+  "n_2bc8d5ad16": "Güncelleme: Farsça Vazirmatn yazı tipiyle, Arapça ise Noto Sans Arabic ile gösteriliyor",
+  "n_97f0eac638": "Düzeltme: Bağlantı veya hesap değiştiğinde reklamlar, Her Zaman Açık, Google ile oturum açma ve kullanılan kodlarla ilgili çeşitli düzeltmeler",
+  "n_70fc565b5c": "Düzeltme: Güncellemeyi kontrol et, daha yeni bir sürüm olmadığında artık kontrol edemediğini söylemiyor",
+  "n_eaaee696d3": "Düzeltme: QUIC protokolünü engelleyen bir ağda uygulama kendiliğinden TCP'ye geçiyor ve QUIC yeniden geçebildiğinde QUIC'e dönüyor, önceden bağlı kalıyor ama hiçbir şey geçmiyordu; bu sırada Protokoller sayfası QUIC'i \"Bu ağda engelleniyor\" olarak işaretliyor",
+  "n_98375ec8f8": "Düzeltme: Android'de mağaza yanıt vermediğinde sonraki satın alma yeniden deniyor, önceden uygulama yeniden başlatılana kadar her deneme başarısız oluyordu; planlar ve Satın Alımı Geri Yükle 30 saniye sonra beklemeyi bırakıyor",
+  "n_ef219e601b": "Düzeltme: Aynı cihazda başka biri oturum açtığında, örneğin bir TV'de eşlenmiş bir telefondan, önceki kişinin hesabından hiçbir şey kalmıyor, Premium'u ve kendi para birimindeki fiyatlar da dahil"
 }

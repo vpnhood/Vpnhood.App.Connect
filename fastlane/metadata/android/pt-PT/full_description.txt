@@ -1,9 +1,9 @@
-VpnHood! CONNECT é uma solução de rede rápida e segura concebida para proteger a sua privacidade digital. Com o motor de código aberto VpnHood ENGINE, oferece uma ligação fiável com largura de banda ilimitada e sem limites de tempo.
+VpnHood! CONNECT é uma solução de rede rápida e segura concebida para proteger a sua privacidade digital. Com o motor de código aberto VpnHood ENGINE, oferece uma ligação fiável com largura de banda ilimitada.
 
 🛡️ Principais Funcionalidades
 Gratuito: Acesso aberto a redes seguras. Os servidores gratuitos não estão disponíveis na China ou Rússia.
 
-Gratuito com anúncios. Premium (opcional): sem anúncios e com acesso a todos os servidores e recursos premium, mensal ou anual.
+Gratuito com anúncios: as sessões gratuitas têm tempo limitado, e um anúncio dá-lhe mais tempo. Premium (opcional): sem anúncios, sem limites de tempo e com acesso a todos os servidores e recursos premium, mensal ou anual.
 
 Fácil de Usar: Ligue-se com um único toque.
 
