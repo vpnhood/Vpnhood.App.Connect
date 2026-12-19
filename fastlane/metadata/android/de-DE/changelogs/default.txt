@@ -1,2 +1,2 @@
-* Fix: „Auf Update prüfen“ meldet nicht mehr, dass nicht geprüft werden konnte, wenn es keine neuere Version gibt
-* Fix: Antwortet der Store unter Android nicht, versucht es der nächste Kauf erneut, statt dass jeder Versuch bis zum Neustart der App scheiterte; die Tarife und „Kauf wiederherstellen“ warten höchstens 30 Sekunden
+* Fix: Die App schließt sich beim Öffnen nicht mehr von selbst, wie es auf manchen Handys vorkam
+* Fix: Wenn Sie Ihre Apps auf ein neues Handy kopieren, bleiben Sie angemeldet, auch wenn das alte keine Displaysperre oder kein Google-Backup hat

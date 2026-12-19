@@ -1,2 +1,2 @@
-* Correctif : Vérifier les mises à jour n'indique plus un échec de vérification quand il n'existe pas de version plus récente
-* Correctif : Sur Android, quand la boutique ne répond pas, l'achat suivant réessaie, alors que chaque essai échouait jusqu'au redémarrage de l'app ; les offres et Restaurer l'achat cessent d'attendre après 30 secondes
+* Correctif : L'app ne se ferme plus toute seule à l'ouverture, comme cela arrivait sur certains téléphones
+* Correctif : Quand vous copiez vos apps sur un nouveau téléphone, vous restez connecté à votre compte, même si l'ancien n'a pas de verrouillage d'écran ou de sauvegarde Google

@@ -1,10 +1,11 @@
 {
+  "n_c7c46823e6": "Fix: Die App schließt sich beim Öffnen nicht mehr von selbst, wie es auf manchen Handys vorkam",
+  "n_096916a850": "Fix: Wenn Sie Ihre Apps auf ein neues Handy kopieren, bleiben Sie angemeldet, auch wenn das alte keine Displaysperre oder kein Google-Backup hat",
   "n_75c61f5751": "Feature: Auf Apple TV verbindet sich die App jetzt auch über das QUIC-Protokoll, wenn Sie es wählen, statt nur über TCP",
   "n_2bc8d5ad16": "Update: Persisch erscheint in der Schrift Vazirmatn und Arabisch in Noto Sans Arabic",
   "n_97f0eac638": "Fix: Mehrere Korrekturen bei Werbung, „Immer an“, der Google-Anmeldung und eingelösten Codes, wenn sich die Verbindung oder das Konto ändert",
   "n_70fc565b5c": "Fix: „Auf Update prüfen“ meldet nicht mehr, dass nicht geprüft werden konnte, wenn es keine neuere Version gibt",
   "n_eaaee696d3": "Fix: Blockiert ein Netzwerk das QUIC-Protokoll, wechselt die App selbst zu TCP und zurück zu QUIC, sobald QUIC wieder durchkommt, statt verbunden zu bleiben, ohne dass etwas durchging; solange markiert die Seite „Protokolle“ QUIC mit „In diesem Netzwerk blockiert“",
-  "n_98375ec8f8": "Fix: Antwortet der Store unter Android nicht, versucht es der nächste Kauf erneut, statt dass jeder Versuch bis zum Neustart der App scheiterte; die Tarife und „Kauf wiederherstellen“ warten höchstens 30 Sekunden",
   "n_ef219e601b": "Fix: Meldet sich jemand anderes auf demselben Gerät an, etwa von einem gekoppelten Handy auf einem Fernseher, bleibt nichts vom Konto der vorherigen Person, auch nicht ihr Premium und die Preise in ihrer Währung",
   "n_268904746c": "Fix: Ändern die Server ihr Angebot, zeigt die Verbindungsseite es sofort an, statt der alten Auswahl bis zum Neustart der App"
 }

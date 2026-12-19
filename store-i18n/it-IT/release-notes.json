@@ -1,10 +1,11 @@
 {
+  "n_c7c46823e6": "Correzione: L'app non si chiude più da sola all'apertura, come succedeva su alcuni telefoni",
+  "n_096916a850": "Correzione: Quando copi le tue app su un nuovo telefono, resti connesso al tuo account, anche se il vecchio non ha un blocco schermo o un backup Google",
   "n_75c61f5751": "Funzionalità: Su Apple TV, l'app si connette anche con il protocollo QUIC quando lo scegli, mentre prima usava solo TCP",
   "n_2bc8d5ad16": "Aggiornamento: Il persiano usa il carattere Vazirmatn e l'arabo Noto Sans Arabic",
   "n_97f0eac638": "Correzione: Diverse correzioni a pubblicità, Always On, accesso con Google e codici riscattati quando cambia la connessione o l'account",
   "n_70fc565b5c": "Correzione: Verifica aggiornamenti non dice più di non essere riuscita a verificare quando non c'è una versione più recente",
   "n_eaaee696d3": "Correzione: Con il protocollo QUIC su una rete che lo blocca, l'app passa da sola a TCP e torna a QUIC appena QUIC riesce di nuovo a passare, mentre prima restava connessa senza che passasse nulla; nel frattempo la pagina Protocolli segna QUIC come «Bloccato su questa rete»",
-  "n_98375ec8f8": "Correzione: Su Android, quando lo store non risponde, l'acquisto successivo riprova, mentre prima ogni tentativo falliva fino al riavvio dell'app; i piani e Ripristina acquisto smettono di attendere dopo 30 secondi",
   "n_ef219e601b": "Correzione: Quando un'altra persona accede sullo stesso dispositivo, ad esempio da un telefono associato su una TV, non resta nulla dell'account della persona precedente, compresi il suo Premium e i prezzi nella sua valuta",
   "n_268904746c": "Correzione: Quando i server cambiano ciò che offrono, la pagina di connessione lo mostra subito, mentre prima le vecchie scelte restavano fino al riavvio dell'app"
 }

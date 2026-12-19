@@ -1,2 +1,2 @@
-* Correzione: Verifica aggiornamenti non dice più di non essere riuscita a verificare quando non c'è una versione più recente
-* Correzione: Su Android, quando lo store non risponde, l'acquisto successivo riprova, mentre prima ogni tentativo falliva fino al riavvio dell'app; i piani e Ripristina acquisto smettono di attendere dopo 30 secondi
+* Correzione: L'app non si chiude più da sola all'apertura, come succedeva su alcuni telefoni
+* Correzione: Quando copi le tue app su un nuovo telefono, resti connesso al tuo account, anche se il vecchio non ha un blocco schermo o un backup Google

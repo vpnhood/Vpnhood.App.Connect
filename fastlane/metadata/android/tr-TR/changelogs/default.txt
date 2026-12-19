@@ -1,2 +1,2 @@
-* Düzeltme: Güncellemeyi kontrol et, daha yeni bir sürüm olmadığında artık kontrol edemediğini söylemiyor
-* Düzeltme: Android'de mağaza yanıt vermediğinde sonraki satın alma yeniden deniyor, önceden uygulama yeniden başlatılana kadar her deneme başarısız oluyordu; planlar ve Satın Alımı Geri Yükle 30 saniye sonra beklemeyi bırakıyor
+* Düzeltme: Uygulamanın bazı telefonlarda açılırken kendiliğinden kapanması giderildi
+* Düzeltme: Uygulamalarınızı yeni bir telefona kopyaladığınızda, eskisinde ekran kilidi veya Google yedeklemesi olmasa bile oturumunuz açık kalıyor

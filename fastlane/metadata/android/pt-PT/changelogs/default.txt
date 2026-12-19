@@ -1,2 +1,2 @@
-* Correção: Verificar atualização já não diz que não conseguiu verificar quando não há uma versão mais recente
-* Correção: No Android, quando a loja não responde, a compra seguinte tenta de novo, onde antes cada tentativa falhava até a app ser reiniciada; os planos e Restaurar compra deixam de esperar após 30 segundos
+* Correção: A app já não se fecha sozinha ao abrir, como acontecia em alguns telemóveis
+* Correção: Ao copiar as suas apps para um telemóvel novo, continua com a sessão iniciada, mesmo que o antigo não tenha bloqueio de ecrã ou cópia de segurança da Google
