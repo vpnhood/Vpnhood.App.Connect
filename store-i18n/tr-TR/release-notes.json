@@ -1,11 +1,9 @@
 {
-  "n_c7c46823e6": "Düzeltme: Uygulamanın bazı telefonlarda açılırken kendiliğinden kapanması giderildi",
-  "n_096916a850": "Düzeltme: Uygulamalarınızı yeni bir telefona kopyaladığınızda, eskisinde ekran kilidi veya Google yedeklemesi olmasa bile oturumunuz açık kalıyor",
-  "n_75c61f5751": "Özellik: Apple TV'de uygulama, seçtiğinizde artık QUIC protokolüyle de bağlanıyor; önceden yalnızca TCP vardı",
-  "n_2bc8d5ad16": "Güncelleme: Farsça Vazirmatn yazı tipiyle, Arapça ise Noto Sans Arabic ile gösteriliyor",
-  "n_97f0eac638": "Düzeltme: Bağlantı veya hesap değiştiğinde reklamlar, Her Zaman Açık, Google ile oturum açma ve kullanılan kodlarla ilgili çeşitli düzeltmeler",
-  "n_70fc565b5c": "Düzeltme: Güncellemeyi kontrol et, daha yeni bir sürüm olmadığında artık kontrol edemediğini söylemiyor",
-  "n_eaaee696d3": "Düzeltme: QUIC protokolünü engelleyen bir ağda uygulama kendiliğinden TCP'ye geçiyor ve QUIC yeniden geçebildiğinde QUIC'e dönüyor, önceden bağlı kalıyor ama hiçbir şey geçmiyordu; bu sırada Protokoller sayfası QUIC'i \"Bu ağda engelleniyor\" olarak işaretliyor",
-  "n_ef219e601b": "Düzeltme: Aynı cihazda başka biri oturum açtığında, örneğin bir TV'de eşlenmiş bir telefondan, önceki kişinin hesabından hiçbir şey kalmıyor, Premium'u ve kendi para birimindeki fiyatlar da dahil",
-  "n_268904746c": "Düzeltme: Sunucular sunduklarını değiştirdiğinde bağlantı sayfası bunu hemen gösteriyor; önceden eski seçenekler uygulama yeniden başlatılana kadar kalıyordu"
+  "n_8279dff796": "Güncelleme: Uygulama daha hızlı açılıyor; logo ile ana sayfa arasında siyah ekran görünmüyor",
+  "n_b8b4a2c9f7": "Düzeltme: Yavaş telefonlarda VPN başlarken bağlantı artık başarısız olmuyor ve uygulama kapanmıyor",
+  "n_9132212b8f": "Düzeltme: Hızlı Ayarlar kutucuğu yavaş telefonlarda artık donmuyor",
+  "n_e3623ce72f": "Düzeltme: Google ile oturum açma Android 7 ve 8'de çalışıyor",
+  "n_8d3e39022c": "Düzeltme: Küçük bir telefonda veya alçak bir pencerede ana sayfada hiçbir şey üst üste binmiyor ya da kesilmiyor",
+  "n_b0f257828d": "Düzeltme: Yükselt düğmesinde Güncelle yazıyordu; birkaç başka etiket ve yardım adımında da yanlış kelimeler vardı",
+  "n_0351f48fd5": "Güncelleme: İstatistikler'deki trafik, ağın onu taşımak için eklediğini de içeriyor ve sunucuda yeni sürümü varsa mobil operatörünüzün saydığına yakın oluyor"
 }

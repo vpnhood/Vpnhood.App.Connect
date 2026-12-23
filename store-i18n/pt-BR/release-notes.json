@@ -1,11 +1,9 @@
 {
-  "n_c7c46823e6": "Correção: O app não fecha mais sozinho ao abrir, como acontecia em alguns celulares",
-  "n_096916a850": "Correção: Ao copiar seus apps para um celular novo, você continua conectado à sua conta, mesmo que o antigo não tenha bloqueio de tela ou backup do Google",
-  "n_75c61f5751": "Recurso: Na Apple TV, o app também se conecta com o protocolo QUIC quando você o escolhe, onde antes usava só TCP",
-  "n_2bc8d5ad16": "Atualização: O persa aparece na fonte Vazirmatn, e o árabe na Noto Sans Arabic",
-  "n_97f0eac638": "Correção: Várias correções em anúncios, Sempre Ativo, login com Google e códigos resgatados quando a conexão ou a conta muda",
-  "n_70fc565b5c": "Correção: Verificar atualização não diz mais que não conseguiu verificar quando não há versão mais nova",
-  "n_eaaee696d3": "Correção: Com o protocolo QUIC em uma rede que o bloqueia, o app muda sozinho para TCP e volta ao QUIC quando ele passa de novo, onde antes ficava conectado sem nada passar; enquanto isso, a página Protocolos marca o QUIC como \"Bloqueado nesta rede\"",
-  "n_ef219e601b": "Correção: Quando outra pessoa entra no mesmo dispositivo, como por um celular pareado em uma TV, nada da conta da pessoa anterior permanece, incluindo o Premium dela e os preços na moeda dela",
-  "n_268904746c": "Correção: Quando os servidores mudam o que oferecem, a página de conexão mostra isso na hora, onde antes as opções antigas ficavam até o app ser reiniciado"
+  "n_8279dff796": "Atualização: O app abre mais rápido, sem tela preta entre o logotipo e a página inicial",
+  "n_b8b4a2c9f7": "Correção: Em celulares lentos, a conexão não falha mais nem fecha o app enquanto a VPN inicia",
+  "n_9132212b8f": "Correção: O bloco das Configurações rápidas não trava mais em celulares lentos",
+  "n_e3623ce72f": "Correção: O login com Google funciona no Android 7 e 8",
+  "n_8d3e39022c": "Correção: Em um celular pequeno ou em uma janela baixa, nada na página inicial fica sobreposto ou cortado",
+  "n_b0f257828d": "Correção: O botão Fazer upgrade dizia Atualizar, e alguns outros rótulos e passos de ajuda tinham palavras erradas",
+  "n_0351f48fd5": "Atualização: O tráfego em Estatísticas inclui o que a rede acrescenta para transportá-lo, perto do que sua operadora conta, se o servidor tiver a nova versão dele"
 }

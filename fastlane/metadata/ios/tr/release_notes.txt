@@ -1,7 +1,3 @@
-* Özellik: Apple TV'de uygulama, seçtiğinizde artık QUIC protokolüyle de bağlanıyor; önceden yalnızca TCP vardı
-* Güncelleme: Farsça Vazirmatn yazı tipiyle, Arapça ise Noto Sans Arabic ile gösteriliyor
-* Düzeltme: Bağlantı veya hesap değiştiğinde reklamlar, Her Zaman Açık, Google ile oturum açma ve kullanılan kodlarla ilgili çeşitli düzeltmeler
-* Düzeltme: Güncellemeyi kontrol et, daha yeni bir sürüm olmadığında artık kontrol edemediğini söylemiyor
-* Düzeltme: QUIC protokolünü engelleyen bir ağda uygulama kendiliğinden TCP'ye geçiyor ve QUIC yeniden geçebildiğinde QUIC'e dönüyor, önceden bağlı kalıyor ama hiçbir şey geçmiyordu; bu sırada Protokoller sayfası QUIC'i "Bu ağda engelleniyor" olarak işaretliyor
-* Düzeltme: Aynı cihazda başka biri oturum açtığında, örneğin bir TV'de eşlenmiş bir telefondan, önceki kişinin hesabından hiçbir şey kalmıyor, Premium'u ve kendi para birimindeki fiyatlar da dahil
-* Düzeltme: Sunucular sunduklarını değiştirdiğinde bağlantı sayfası bunu hemen gösteriyor; önceden eski seçenekler uygulama yeniden başlatılana kadar kalıyordu
+* Düzeltme: Küçük bir telefonda veya alçak bir pencerede ana sayfada hiçbir şey üst üste binmiyor ya da kesilmiyor
+* Düzeltme: Yükselt düğmesinde Güncelle yazıyordu; birkaç başka etiket ve yardım adımında da yanlış kelimeler vardı
+* Güncelleme: İstatistikler'deki trafik, ağın onu taşımak için eklediğini de içeriyor ve sunucuda yeni sürümü varsa mobil operatörünüzün saydığına yakın oluyor

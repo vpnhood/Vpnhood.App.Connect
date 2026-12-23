@@ -1,2 +1,4 @@
-* Fix: The app no longer closes by itself as it opens, as it did on some phones
-* Fix: When you copy your apps to a new phone, you stay signed in, even if the old phone has no screen lock or Google backup
+* Update: The app opens faster, with no black screen between the logo and the home page
+* Fix: On slow phones, connecting no longer fails or closes the app while the VPN starts
+* Fix: The Quick Settings tile no longer freezes on slow phones
+* Fix: Sign in with Google works on Android 7 and 8

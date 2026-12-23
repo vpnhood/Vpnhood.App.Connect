@@ -1,7 +1,3 @@
-* Recurso: Na Apple TV, o app também se conecta com o protocolo QUIC quando você o escolhe, onde antes usava só TCP
-* Atualização: O persa aparece na fonte Vazirmatn, e o árabe na Noto Sans Arabic
-* Correção: Várias correções em anúncios, Sempre Ativo, login com Google e códigos resgatados quando a conexão ou a conta muda
-* Correção: Verificar atualização não diz mais que não conseguiu verificar quando não há versão mais nova
-* Correção: Com o protocolo QUIC em uma rede que o bloqueia, o app muda sozinho para TCP e volta ao QUIC quando ele passa de novo, onde antes ficava conectado sem nada passar; enquanto isso, a página Protocolos marca o QUIC como "Bloqueado nesta rede"
-* Correção: Quando outra pessoa entra no mesmo dispositivo, como por um celular pareado em uma TV, nada da conta da pessoa anterior permanece, incluindo o Premium dela e os preços na moeda dela
-* Correção: Quando os servidores mudam o que oferecem, a página de conexão mostra isso na hora, onde antes as opções antigas ficavam até o app ser reiniciado
+* Correção: Em um celular pequeno ou em uma janela baixa, nada na página inicial fica sobreposto ou cortado
+* Correção: O botão Fazer upgrade dizia Atualizar, e alguns outros rótulos e passos de ajuda tinham palavras erradas
+* Atualização: O tráfego em Estatísticas inclui o que a rede acrescenta para transportá-lo, perto do que sua operadora conta, se o servidor tiver a nova versão dele

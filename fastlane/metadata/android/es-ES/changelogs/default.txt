@@ -1,2 +1,4 @@
-* Corrección: La app ya no se cierra sola al abrirse, como ocurría en algunos teléfonos
-* Corrección: Al copiar tus apps a un teléfono nuevo, tu sesión sigue iniciada, aunque el antiguo no tenga bloqueo de pantalla o copia de seguridad de Google
+* Actualización: La app se abre más rápido, sin pantalla negra entre el logotipo y la página de inicio
+* Corrección: En teléfonos lentos, la conexión ya no falla ni cierra la app mientras se inicia la VPN
+* Corrección: El botón de la configuración rápida ya no se bloquea en teléfonos lentos
+* Corrección: El inicio de sesión con Google funciona en Android 7 y 8

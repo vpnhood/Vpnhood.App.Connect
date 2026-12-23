@@ -1,7 +1,3 @@
-* Funcionalidade: Na Apple TV, a app também se liga com o protocolo QUIC quando o escolhe, onde antes usava apenas TCP
-* Atualização: O persa é apresentado no tipo de letra Vazirmatn, e o árabe no Noto Sans Arabic
-* Correção: Várias correções nos anúncios, no Sempre ligado, no início de sessão com o Google e nos códigos resgatados quando a ligação ou a conta muda
-* Correção: Verificar atualização já não diz que não conseguiu verificar quando não há uma versão mais recente
-* Correção: Com o protocolo QUIC numa rede que o bloqueia, a app muda sozinha para TCP e volta ao QUIC quando este volta a passar, onde antes ficava ligada sem nada passar; entretanto, a página Protocolos marca o QUIC como «Bloqueado nesta rede»
-* Correção: Quando outra pessoa inicia sessão no mesmo dispositivo, como a partir de um telemóvel emparelhado numa TV, nada da conta da pessoa anterior permanece, incluindo o Premium e os preços na moeda dela
-* Correção: Quando os servidores mudam o que oferecem, a página de ligação mostra-o de imediato, onde antes as opções antigas ficavam até a app ser reiniciada
+* Correção: Num telemóvel pequeno ou numa janela baixa, nada na página inicial fica sobreposto ou cortado
+* Correção: O botão Fazer upgrade dizia Atualizar, e alguns outros rótulos e passos de ajuda tinham palavras erradas
+* Atualização: O tráfego em Estatísticas inclui o que a rede acrescenta para o transportar, perto do que a sua operadora móvel conta, se o servidor tiver a sua nova versão

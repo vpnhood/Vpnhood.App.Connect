@@ -1,11 +1,9 @@
 {
-  "n_c7c46823e6": "Correzione: L'app non si chiude più da sola all'apertura, come succedeva su alcuni telefoni",
-  "n_096916a850": "Correzione: Quando copi le tue app su un nuovo telefono, resti connesso al tuo account, anche se il vecchio non ha un blocco schermo o un backup Google",
-  "n_75c61f5751": "Funzionalità: Su Apple TV, l'app si connette anche con il protocollo QUIC quando lo scegli, mentre prima usava solo TCP",
-  "n_2bc8d5ad16": "Aggiornamento: Il persiano usa il carattere Vazirmatn e l'arabo Noto Sans Arabic",
-  "n_97f0eac638": "Correzione: Diverse correzioni a pubblicità, Always On, accesso con Google e codici riscattati quando cambia la connessione o l'account",
-  "n_70fc565b5c": "Correzione: Verifica aggiornamenti non dice più di non essere riuscita a verificare quando non c'è una versione più recente",
-  "n_eaaee696d3": "Correzione: Con il protocollo QUIC su una rete che lo blocca, l'app passa da sola a TCP e torna a QUIC appena QUIC riesce di nuovo a passare, mentre prima restava connessa senza che passasse nulla; nel frattempo la pagina Protocolli segna QUIC come «Bloccato su questa rete»",
-  "n_ef219e601b": "Correzione: Quando un'altra persona accede sullo stesso dispositivo, ad esempio da un telefono associato su una TV, non resta nulla dell'account della persona precedente, compresi il suo Premium e i prezzi nella sua valuta",
-  "n_268904746c": "Correzione: Quando i server cambiano ciò che offrono, la pagina di connessione lo mostra subito, mentre prima le vecchie scelte restavano fino al riavvio dell'app"
+  "n_8279dff796": "Aggiornamento: L'app si apre più velocemente, senza schermo nero tra il logo e la pagina iniziale",
+  "n_b8b4a2c9f7": "Correzione: Sui telefoni lenti, la connessione non fallisce più e non chiude più l'app mentre la VPN si avvia",
+  "n_9132212b8f": "Correzione: Il riquadro delle Impostazioni rapide non si blocca più sui telefoni lenti",
+  "n_e3623ce72f": "Correzione: L'accesso con Google funziona su Android 7 e 8",
+  "n_8d3e39022c": "Correzione: Su un telefono piccolo o in una finestra bassa, nella pagina iniziale nulla si sovrappone o viene tagliato",
+  "n_b0f257828d": "Correzione: Il pulsante Upgrade diceva Aggiorna, e alcune altre etichette e istruzioni avevano parole sbagliate",
+  "n_0351f48fd5": "Aggiornamento: Il traffico in Statistiche include ciò che la rete aggiunge per trasportarlo, vicino a quanto conta il tuo operatore mobile, se il server ha la sua nuova versione"
 }

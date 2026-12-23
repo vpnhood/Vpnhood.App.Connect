@@ -1,2 +1,4 @@
-* Fix: Die App schließt sich beim Öffnen nicht mehr von selbst, wie es auf manchen Handys vorkam
-* Fix: Wenn Sie Ihre Apps auf ein neues Handy kopieren, bleiben Sie angemeldet, auch wenn das alte keine Displaysperre oder kein Google-Backup hat
+* Update: Die App öffnet sich schneller, ohne schwarzen Bildschirm zwischen Logo und Startseite
+* Fix: Auf langsamen Handys schlägt das Verbinden nicht mehr fehl und schließt die App nicht mehr, während das VPN startet
+* Fix: Die Kachel in den Schnelleinstellungen friert auf langsamen Handys nicht mehr ein
+* Fix: Die Google-Anmeldung funktioniert auf Android 7 und 8

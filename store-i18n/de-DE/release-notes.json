@@ -1,11 +1,9 @@
 {
-  "n_c7c46823e6": "Fix: Die App schließt sich beim Öffnen nicht mehr von selbst, wie es auf manchen Handys vorkam",
-  "n_096916a850": "Fix: Wenn Sie Ihre Apps auf ein neues Handy kopieren, bleiben Sie angemeldet, auch wenn das alte keine Displaysperre oder kein Google-Backup hat",
-  "n_75c61f5751": "Feature: Auf Apple TV verbindet sich die App jetzt auch über das QUIC-Protokoll, wenn Sie es wählen, statt nur über TCP",
-  "n_2bc8d5ad16": "Update: Persisch erscheint in der Schrift Vazirmatn und Arabisch in Noto Sans Arabic",
-  "n_97f0eac638": "Fix: Mehrere Korrekturen bei Werbung, „Immer an“, der Google-Anmeldung und eingelösten Codes, wenn sich die Verbindung oder das Konto ändert",
-  "n_70fc565b5c": "Fix: „Auf Update prüfen“ meldet nicht mehr, dass nicht geprüft werden konnte, wenn es keine neuere Version gibt",
-  "n_eaaee696d3": "Fix: Blockiert ein Netzwerk das QUIC-Protokoll, wechselt die App selbst zu TCP und zurück zu QUIC, sobald QUIC wieder durchkommt, statt verbunden zu bleiben, ohne dass etwas durchging; solange markiert die Seite „Protokolle“ QUIC mit „In diesem Netzwerk blockiert“",
-  "n_ef219e601b": "Fix: Meldet sich jemand anderes auf demselben Gerät an, etwa von einem gekoppelten Handy auf einem Fernseher, bleibt nichts vom Konto der vorherigen Person, auch nicht ihr Premium und die Preise in ihrer Währung",
-  "n_268904746c": "Fix: Ändern die Server ihr Angebot, zeigt die Verbindungsseite es sofort an, statt der alten Auswahl bis zum Neustart der App"
+  "n_8279dff796": "Update: Die App öffnet sich schneller, ohne schwarzen Bildschirm zwischen Logo und Startseite",
+  "n_b8b4a2c9f7": "Fix: Auf langsamen Handys schlägt das Verbinden nicht mehr fehl und schließt die App nicht mehr, während das VPN startet",
+  "n_9132212b8f": "Fix: Die Kachel in den Schnelleinstellungen friert auf langsamen Handys nicht mehr ein",
+  "n_e3623ce72f": "Fix: Die Google-Anmeldung funktioniert auf Android 7 und 8",
+  "n_8d3e39022c": "Fix: Auf einem kleinen Handy oder in einem niedrigen Fenster überlappt auf der Startseite nichts mehr und nichts wird abgeschnitten",
+  "n_b0f257828d": "Fix: In einigen Sprachen stand auf der Schaltfläche „Upgrade“ das Wort für „Aktualisieren“, und einige andere Beschriftungen und Hilfeschritte hatten falsche Wörter",
+  "n_0351f48fd5": "Update: Das Datenvolumen in den Statistiken enthält auch, was das Netz zum Übertragen hinzufügt, nahe an der Zählung Ihres Mobilfunkanbieters, sofern der Server seine neue Version hat"
 }

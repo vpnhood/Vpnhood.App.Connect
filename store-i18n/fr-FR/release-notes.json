@@ -1,11 +1,9 @@
 {
-  "n_c7c46823e6": "Correctif : L'app ne se ferme plus toute seule à l'ouverture, comme cela arrivait sur certains téléphones",
-  "n_096916a850": "Correctif : Quand vous copiez vos apps sur un nouveau téléphone, vous restez connecté à votre compte, même si l'ancien n'a pas de verrouillage d'écran ou de sauvegarde Google",
-  "n_75c61f5751": "Fonctionnalité : Sur Apple TV, l'app se connecte aussi avec le protocole QUIC quand vous le choisissez, alors qu'elle n'utilisait que TCP",
-  "n_2bc8d5ad16": "Mise à jour : Le persan s'affiche avec la police Vazirmatn, et l'arabe avec Noto Sans Arabic",
-  "n_97f0eac638": "Correctif : Plusieurs corrections des publicités, de Toujours actif, de la connexion avec Google et des codes utilisés quand la connexion ou le compte change",
-  "n_70fc565b5c": "Correctif : Vérifier les mises à jour n'indique plus un échec de vérification quand il n'existe pas de version plus récente",
-  "n_eaaee696d3": "Correctif : Avec le protocole QUIC sur un réseau qui le bloque, l'app passe d'elle-même à TCP, puis revient à QUIC dès qu'il passe à nouveau, alors qu'elle restait connectée sans que rien ne passe ; entre-temps, la page Protocoles indique QUIC « Bloqué sur ce réseau »",
-  "n_ef219e601b": "Correctif : Quand quelqu'un d'autre se connecte sur le même appareil, par exemple depuis un téléphone associé à une TV, plus rien du compte de la personne précédente ne reste, son Premium et les prix dans sa devise compris",
-  "n_268904746c": "Correctif : Quand les serveurs changent leur offre, la page de connexion l'affiche aussitôt, alors que les anciens choix restaient jusqu'au redémarrage de l'app"
+  "n_8279dff796": "Mise à jour : L'app s'ouvre plus vite, sans écran noir entre le logo et la page d'accueil",
+  "n_b8b4a2c9f7": "Correctif : Sur les téléphones lents, la connexion n'échoue plus et ne ferme plus l'app au démarrage du VPN",
+  "n_9132212b8f": "Correctif : La tuile des Paramètres rapides ne se fige plus sur les téléphones lents",
+  "n_e3623ce72f": "Correctif : La connexion avec Google fonctionne sur Android 7 et 8",
+  "n_8d3e39022c": "Correctif : Sur un petit téléphone ou dans une fenêtre peu haute, plus rien ne se chevauche ni n'est coupé sur la page d'accueil",
+  "n_b0f257828d": "Correctif : Dans certaines langues, le bouton Mettre à niveau indiquait Mettre à jour, et quelques autres libellés et étapes d'aide étaient incorrects",
+  "n_0351f48fd5": "Mise à jour : Le trafic dans Statistiques comprend ce que le réseau ajoute pour le transporter, proche de ce que compte votre opérateur mobile, si le serveur a sa nouvelle version"
 }

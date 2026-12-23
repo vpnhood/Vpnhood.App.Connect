@@ -1,7 +1,3 @@
-* Feature: Auf Apple TV verbindet sich die App jetzt auch über das QUIC-Protokoll, wenn Sie es wählen, statt nur über TCP
-* Update: Persisch erscheint in der Schrift Vazirmatn und Arabisch in Noto Sans Arabic
-* Fix: Mehrere Korrekturen bei Werbung, „Immer an“, der Google-Anmeldung und eingelösten Codes, wenn sich die Verbindung oder das Konto ändert
-* Fix: „Auf Update prüfen“ meldet nicht mehr, dass nicht geprüft werden konnte, wenn es keine neuere Version gibt
-* Fix: Blockiert ein Netzwerk das QUIC-Protokoll, wechselt die App selbst zu TCP und zurück zu QUIC, sobald QUIC wieder durchkommt, statt verbunden zu bleiben, ohne dass etwas durchging; solange markiert die Seite „Protokolle“ QUIC mit „In diesem Netzwerk blockiert“
-* Fix: Meldet sich jemand anderes auf demselben Gerät an, etwa von einem gekoppelten Handy auf einem Fernseher, bleibt nichts vom Konto der vorherigen Person, auch nicht ihr Premium und die Preise in ihrer Währung
-* Fix: Ändern die Server ihr Angebot, zeigt die Verbindungsseite es sofort an, statt der alten Auswahl bis zum Neustart der App
+* Fix: Auf einem kleinen Handy oder in einem niedrigen Fenster überlappt auf der Startseite nichts mehr und nichts wird abgeschnitten
+* Fix: In einigen Sprachen stand auf der Schaltfläche „Upgrade“ das Wort für „Aktualisieren“, und einige andere Beschriftungen und Hilfeschritte hatten falsche Wörter
+* Update: Das Datenvolumen in den Statistiken enthält auch, was das Netz zum Übertragen hinzufügt, nahe an der Zählung Ihres Mobilfunkanbieters, sofern der Server seine neue Version hat

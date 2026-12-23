@@ -1,11 +1,9 @@
 {
-  "n_c7c46823e6": "Correção: A app já não se fecha sozinha ao abrir, como acontecia em alguns telemóveis",
-  "n_096916a850": "Correção: Ao copiar as suas apps para um telemóvel novo, continua com a sessão iniciada, mesmo que o antigo não tenha bloqueio de ecrã ou cópia de segurança da Google",
-  "n_75c61f5751": "Funcionalidade: Na Apple TV, a app também se liga com o protocolo QUIC quando o escolhe, onde antes usava apenas TCP",
-  "n_2bc8d5ad16": "Atualização: O persa é apresentado no tipo de letra Vazirmatn, e o árabe no Noto Sans Arabic",
-  "n_97f0eac638": "Correção: Várias correções nos anúncios, no Sempre ligado, no início de sessão com o Google e nos códigos resgatados quando a ligação ou a conta muda",
-  "n_70fc565b5c": "Correção: Verificar atualização já não diz que não conseguiu verificar quando não há uma versão mais recente",
-  "n_eaaee696d3": "Correção: Com o protocolo QUIC numa rede que o bloqueia, a app muda sozinha para TCP e volta ao QUIC quando este volta a passar, onde antes ficava ligada sem nada passar; entretanto, a página Protocolos marca o QUIC como «Bloqueado nesta rede»",
-  "n_ef219e601b": "Correção: Quando outra pessoa inicia sessão no mesmo dispositivo, como a partir de um telemóvel emparelhado numa TV, nada da conta da pessoa anterior permanece, incluindo o Premium e os preços na moeda dela",
-  "n_268904746c": "Correção: Quando os servidores mudam o que oferecem, a página de ligação mostra-o de imediato, onde antes as opções antigas ficavam até a app ser reiniciada"
+  "n_8279dff796": "Atualização: A app abre mais depressa, sem ecrã preto entre o logótipo e a página inicial",
+  "n_b8b4a2c9f7": "Correção: Em telemóveis lentos, a ligação já não falha nem fecha a app enquanto a VPN arranca",
+  "n_9132212b8f": "Correção: O mosaico das Definições rápidas já não bloqueia em telemóveis lentos",
+  "n_e3623ce72f": "Correção: O início de sessão com o Google funciona no Android 7 e 8",
+  "n_8d3e39022c": "Correção: Num telemóvel pequeno ou numa janela baixa, nada na página inicial fica sobreposto ou cortado",
+  "n_b0f257828d": "Correção: O botão Fazer upgrade dizia Atualizar, e alguns outros rótulos e passos de ajuda tinham palavras erradas",
+  "n_0351f48fd5": "Atualização: O tráfego em Estatísticas inclui o que a rede acrescenta para o transportar, perto do que a sua operadora móvel conta, se o servidor tiver a sua nova versão"
 }

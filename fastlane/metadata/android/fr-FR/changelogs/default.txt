@@ -1,2 +1,4 @@
-* Correctif : L'app ne se ferme plus toute seule à l'ouverture, comme cela arrivait sur certains téléphones
-* Correctif : Quand vous copiez vos apps sur un nouveau téléphone, vous restez connecté à votre compte, même si l'ancien n'a pas de verrouillage d'écran ou de sauvegarde Google
+* Mise à jour : L'app s'ouvre plus vite, sans écran noir entre le logo et la page d'accueil
+* Correctif : Sur les téléphones lents, la connexion n'échoue plus et ne ferme plus l'app au démarrage du VPN
+* Correctif : La tuile des Paramètres rapides ne se fige plus sur les téléphones lents
+* Correctif : La connexion avec Google fonctionne sur Android 7 et 8

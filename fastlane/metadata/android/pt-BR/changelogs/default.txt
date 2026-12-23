@@ -1,2 +1,4 @@
-* Correção: O app não fecha mais sozinho ao abrir, como acontecia em alguns celulares
-* Correção: Ao copiar seus apps para um celular novo, você continua conectado à sua conta, mesmo que o antigo não tenha bloqueio de tela ou backup do Google
+* Atualização: O app abre mais rápido, sem tela preta entre o logotipo e a página inicial
+* Correção: Em celulares lentos, a conexão não falha mais nem fecha o app enquanto a VPN inicia
+* Correção: O bloco das Configurações rápidas não trava mais em celulares lentos
+* Correção: O login com Google funciona no Android 7 e 8

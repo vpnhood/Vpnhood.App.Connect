@@ -1,11 +1,9 @@
 {
-  "n_c7c46823e6": "Corrección: La app ya no se cierra sola al abrirse, como ocurría en algunos teléfonos",
-  "n_096916a850": "Corrección: Al copiar tus apps a un teléfono nuevo, tu sesión sigue iniciada, aunque el antiguo no tenga bloqueo de pantalla o copia de seguridad de Google",
-  "n_75c61f5751": "Novedad: En Apple TV, la app también se conecta con el protocolo QUIC cuando lo eliges, donde antes solo usaba TCP",
-  "n_2bc8d5ad16": "Actualización: El persa se muestra con la fuente Vazirmatn y el árabe con Noto Sans Arabic",
-  "n_97f0eac638": "Corrección: Varias correcciones en los anuncios, Siempre encendido, el inicio de sesión con Google y los códigos canjeados cuando cambia la conexión o la cuenta",
-  "n_70fc565b5c": "Corrección: Comprobar actualizaciones ya no dice que no pudo comprobar cuando no hay una versión más reciente",
-  "n_eaaee696d3": "Corrección: Con el protocolo QUIC en una red que lo bloquea, la app cambia sola a TCP y vuelve a QUIC cuando QUIC pasa de nuevo, donde antes seguía conectada sin que pasara nada; mientras tanto, la página Protocolos marca QUIC como «Bloqueado en esta red»",
-  "n_ef219e601b": "Corrección: Cuando otra persona inicia sesión en el mismo dispositivo, como desde un teléfono vinculado en un televisor, no queda nada de la cuenta de la persona anterior, incluidos su Premium y los precios en su moneda",
-  "n_268904746c": "Corrección: Cuando los servidores cambian lo que ofrecen, la página de conexión lo muestra al instante, donde antes las opciones antiguas seguían hasta reiniciar la app"
+  "n_8279dff796": "Actualización: La app se abre más rápido, sin pantalla negra entre el logotipo y la página de inicio",
+  "n_b8b4a2c9f7": "Corrección: En teléfonos lentos, la conexión ya no falla ni cierra la app mientras se inicia la VPN",
+  "n_9132212b8f": "Corrección: El botón de la configuración rápida ya no se bloquea en teléfonos lentos",
+  "n_e3623ce72f": "Corrección: El inicio de sesión con Google funciona en Android 7 y 8",
+  "n_8d3e39022c": "Corrección: En un teléfono pequeño o en una ventana baja, nada en la página de inicio se superpone ni queda cortado",
+  "n_b0f257828d": "Corrección: El botón Mejorar decía Actualizar, y algunas otras etiquetas y pasos de ayuda tenían palabras incorrectas",
+  "n_0351f48fd5": "Actualización: El tráfico en Estadísticas incluye lo que la red añade para transportarlo, cerca de lo que cuenta tu operador móvil, si el servidor tiene su nueva versión"
 }

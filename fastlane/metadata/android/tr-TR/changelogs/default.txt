@@ -1,2 +1,4 @@
-* Düzeltme: Uygulamanın bazı telefonlarda açılırken kendiliğinden kapanması giderildi
-* Düzeltme: Uygulamalarınızı yeni bir telefona kopyaladığınızda, eskisinde ekran kilidi veya Google yedeklemesi olmasa bile oturumunuz açık kalıyor
+* Güncelleme: Uygulama daha hızlı açılıyor; logo ile ana sayfa arasında siyah ekran görünmüyor
+* Düzeltme: Yavaş telefonlarda VPN başlarken bağlantı artık başarısız olmuyor ve uygulama kapanmıyor
+* Düzeltme: Hızlı Ayarlar kutucuğu yavaş telefonlarda artık donmuyor
+* Düzeltme: Google ile oturum açma Android 7 ve 8'de çalışıyor
