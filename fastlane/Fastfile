@@ -117,6 +117,8 @@ platform :ios do
     begin
       upload_to_app_store(
         app_identifier: options[:app_identifier] || "com.vpnhood.connect.ios",
+        # "appletvos": the Apple TV's version of the same app record, from the same texts.
+        platform: options[:platform] || "ios",
         api_key_path: options[:api_key_path] || "asc/api_key.json",
         metadata_path: options[:metadata_path] || "./fastlane/metadata/ios",
         # NOTE: screenshots must live OUTSIDE metadata_path — deliver treats every metadata_path subdir as a locale.

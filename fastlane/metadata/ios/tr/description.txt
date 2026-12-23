@@ -4,9 +4,9 @@ Lütfen dikkat: Bağlantı kurmak için premium abonelik gereklidir. Bu uygulama
 
 Temel Özellikler
 
-Premium Sunucular: Tek dokunuşla yönetilen sunucu ağımıza bağlanın.
+Premium Sunucular: Tek düğmeyle yönetilen sunucu ağımıza bağlanın.
 
-Kullanıcı Dostu: Karmaşık ayarlar olmadan tek dokunuşla bağlanın.
+Kullanıcı Dostu: Karmaşık ayarlar olmadan tek düğmeyle bağlanın.
 
 Yüksek Performans: Sınırsız veri ile hız için optimize edilmiştir.
 
