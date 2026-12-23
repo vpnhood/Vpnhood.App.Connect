@@ -1,0 +1,17 @@
+name: Rerun jobs that got no machine
+
+# Starts again a release's jobs that GitHub gave no machine for 15 minutes, and nothing else: VpnHood's
+# rerun_unserved_jobs.yml says when.
+
+on:
+  workflow_run:
+    workflows: ["Publish Connect (All Platforms)", "Weekly build check"]
+    types: [completed]
+
+jobs:
+  rerun:
+    if: contains(fromJSON('["cancelled", "failure"]'), github.event.workflow_run.conclusion)
+    permissions:
+      actions: write
+      checks: read
+    uses: vpnhood/VpnHood/.github/workflows/rerun_unserved_jobs.yml@develop
