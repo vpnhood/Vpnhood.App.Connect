@@ -1,0 +1,32 @@
+name: Weekly build check
+
+# Builds VpnHood! CONNECT for every platform from VpnHood's develop, as a release does, and publishes nothing. The builds take the
+# newest tools (.NET's workloads, the runner images, Xcode), so one of them can break a build with no change of ours:
+# 9.1.908's iPhone build would have failed in the middle of the release, as the iOS workload had moved to a newer Xcode.
+# A failure here is emailed by GitHub to the account that set the schedule, days before a release needs the build.
+#
+# The two apps' checks run on different days, so a changed tool shows up within half a week. Every publish switch below
+# is off and must stay off: a store takes nothing from this run, whatever pub/PubVersion.json says.
+
+on:
+  schedule:
+    - cron: "41 4 * * 4"   # every Thursday, 04:41 UTC
+  workflow_dispatch:
+
+jobs:
+  build:
+    # a fork checks its own builds, if it wants to
+    if: github.repository_owner == 'vpnhood'
+    uses: vpnhood/VpnHood/.github/workflows/publish_app.yml@develop
+    with:
+      app: connect
+      publish_release: false
+      build_android: true
+      publish_play: false
+      build_ios: true
+      publish_appstore: false
+      publish_appletv: false
+      build_winstore: true
+      publish_msstore: false
+      publish_galaxystore: false
+    secrets: inherit
