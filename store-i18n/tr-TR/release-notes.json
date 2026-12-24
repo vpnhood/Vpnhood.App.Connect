@@ -1,9 +1,8 @@
 {
-  "n_8279dff796": "Güncelleme: Uygulama daha hızlı açılıyor; logo ile ana sayfa arasında siyah ekran görünmüyor",
-  "n_b8b4a2c9f7": "Düzeltme: Yavaş telefonlarda VPN başlarken bağlantı artık başarısız olmuyor ve uygulama kapanmıyor",
-  "n_9132212b8f": "Düzeltme: Hızlı Ayarlar kutucuğu yavaş telefonlarda artık donmuyor",
-  "n_e3623ce72f": "Düzeltme: Google ile oturum açma Android 7 ve 8'de çalışıyor",
-  "n_8d3e39022c": "Düzeltme: Küçük bir telefonda veya alçak bir pencerede ana sayfada hiçbir şey üst üste binmiyor ya da kesilmiyor",
-  "n_b0f257828d": "Düzeltme: Yükselt düğmesinde Güncelle yazıyordu; birkaç başka etiket ve yardım adımında da yanlış kelimeler vardı",
-  "n_0351f48fd5": "Güncelleme: İstatistikler'deki trafik, ağın onu taşımak için eklediğini de içeriyor ve sunucuda yeni sürümü varsa mobil operatörünüzün saydığına yakın oluyor"
+  "n_ba8041ba6f": "Güncelleme: Uygulama hangi verileri kullandığını söylüyor ve web sitemizdeki sürüm gibi bir kez onayınızı istiyor",
+  "n_274ba8e370": "Düzeltme: Menü açan bir düğme artık uygulamayı kapatmıyor ve metin kutusuna uzun basınca Yapıştır yeniden çıkıyor",
+  "n_65d4aeef9a": "Düzeltme: Teşhis son bağlantınızı aynı seçim ve konumla yineliyor; \"Premium'u dene\" sonrasında ücretsiz sunucuları değil, Premium'u sınıyor",
+  "n_8cef8d8e56": "Düzeltme: \"Premium'u dene\" bağlanamadığında ileti, yeniden denemeyi değil, teşhisi öneriyor",
+  "n_842a24a30b": "Düzeltme: Bağlantıyı kesmek, başlamak üzere olan bir bağlantıyı da durduruyor; örneğin konum değişirken VPN bundan sonra yine bağlanabiliyordu",
+  "n_f204af85ad": "Düzeltme: Windows'taki mağaza sürümünde, bilgisayar uykudan uyanır uyanmaz kestiğiniz bağlantı kesik kalıyor; uygulama VPN'e yeniden bağlanabiliyordu"
 }

@@ -1,9 +1,8 @@
 {
-  "n_8279dff796": "Actualización: La app se abre más rápido, sin pantalla negra entre el logotipo y la página de inicio",
-  "n_b8b4a2c9f7": "Corrección: En teléfonos lentos, la conexión ya no falla ni cierra la app mientras se inicia la VPN",
-  "n_9132212b8f": "Corrección: El botón de la configuración rápida ya no se bloquea en teléfonos lentos",
-  "n_e3623ce72f": "Corrección: El inicio de sesión con Google funciona en Android 7 y 8",
-  "n_8d3e39022c": "Corrección: En un teléfono pequeño o en una ventana baja, nada en la página de inicio se superpone ni queda cortado",
-  "n_b0f257828d": "Corrección: El botón Mejorar decía Actualizar, y algunas otras etiquetas y pasos de ayuda tenían palabras incorrectas",
-  "n_0351f48fd5": "Actualización: El tráfico en Estadísticas incluye lo que la red añade para transportarlo, cerca de lo que cuenta tu operador móvil, si el servidor tiene su nueva versión"
+  "n_ba8041ba6f": "Actualización: La app indica qué datos usa y pide tu aceptación, una sola vez, como la versión de nuestro sitio web",
+  "n_274ba8e370": "Corrección: Un botón que abre un menú ya no cierra la app, y al mantener pulsado un cuadro de texto vuelve a aparecer Pegar",
+  "n_65d4aeef9a": "Corrección: El diagnóstico repite tu última conexión, con la misma opción y ubicación; tras Probar Premium comprueba Premium, no los servidores gratuitos",
+  "n_8cef8d8e56": "Corrección: Si Probar Premium no logra conectar, el mensaje ofrece el diagnóstico, no Probar Premium otra vez",
+  "n_842a24a30b": "Corrección: Desconectar también detiene una conexión a punto de empezar, como al cambiar de ubicación, cuando la VPN aún podía conectarse después",
+  "n_f204af85ad": "Corrección: En la edición de la tienda para Windows, si desconectas justo después de que el equipo salga de la suspensión, sigue desconectada; antes la app podía volver a conectar la VPN"
 }

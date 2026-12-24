@@ -1,4 +1,2 @@
-* Güncelleme: Uygulama daha hızlı açılıyor; logo ile ana sayfa arasında siyah ekran görünmüyor
-* Düzeltme: Yavaş telefonlarda VPN başlarken bağlantı artık başarısız olmuyor ve uygulama kapanmıyor
-* Düzeltme: Hızlı Ayarlar kutucuğu yavaş telefonlarda artık donmuyor
-* Düzeltme: Google ile oturum açma Android 7 ve 8'de çalışıyor
+* Güncelleme: Uygulama hangi verileri kullandığını söylüyor ve web sitemizdeki sürüm gibi bir kez onayınızı istiyor
+* Düzeltme: Menü açan bir düğme artık uygulamayı kapatmıyor ve metin kutusuna uzun basınca Yapıştır yeniden çıkıyor

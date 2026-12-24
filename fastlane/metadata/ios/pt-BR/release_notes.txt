@@ -1,3 +1,3 @@
-* Correção: Em um celular pequeno ou em uma janela baixa, nada na página inicial fica sobreposto ou cortado
-* Correção: O botão Fazer upgrade dizia Atualizar, e alguns outros rótulos e passos de ajuda tinham palavras erradas
-* Atualização: O tráfego em Estatísticas inclui o que a rede acrescenta para transportá-lo, perto do que sua operadora conta, se o servidor tiver a nova versão dele
+* Correção: O diagnóstico repete sua última conexão, com a mesma escolha e o mesmo local; depois de Experimente o Premium, ele verifica o Premium, não os servidores gratuitos
+* Correção: Quando Experimente o Premium não consegue conectar, a mensagem oferece o diagnóstico, não o Premium de novo
+* Correção: Desconectar também interrompe uma conexão prestes a começar, como em uma troca de local, quando a VPN ainda podia se conectar depois

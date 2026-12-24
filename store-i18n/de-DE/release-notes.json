@@ -1,9 +1,8 @@
 {
-  "n_8279dff796": "Update: Die App öffnet sich schneller, ohne schwarzen Bildschirm zwischen Logo und Startseite",
-  "n_b8b4a2c9f7": "Fix: Auf langsamen Handys schlägt das Verbinden nicht mehr fehl und schließt die App nicht mehr, während das VPN startet",
-  "n_9132212b8f": "Fix: Die Kachel in den Schnelleinstellungen friert auf langsamen Handys nicht mehr ein",
-  "n_e3623ce72f": "Fix: Die Google-Anmeldung funktioniert auf Android 7 und 8",
-  "n_8d3e39022c": "Fix: Auf einem kleinen Handy oder in einem niedrigen Fenster überlappt auf der Startseite nichts mehr und nichts wird abgeschnitten",
-  "n_b0f257828d": "Fix: In einigen Sprachen stand auf der Schaltfläche „Upgrade“ das Wort für „Aktualisieren“, und einige andere Beschriftungen und Hilfeschritte hatten falsche Wörter",
-  "n_0351f48fd5": "Update: Das Datenvolumen in den Statistiken enthält auch, was das Netz zum Übertragen hinzufügt, nahe an der Zählung Ihres Mobilfunkanbieters, sofern der Server seine neue Version hat"
+  "n_ba8041ba6f": "Update: Die App sagt, welche Daten sie verwendet, und bittet einmal um Ihre Zustimmung, wie die Version von unserer Website",
+  "n_274ba8e370": "Fix: Eine Schaltfläche, die ein Menü öffnet, schließt die App nicht mehr, und langes Drücken in einem Textfeld bietet wieder Einfügen an",
+  "n_65d4aeef9a": "Fix: Die Diagnose wiederholt Ihre letzte Verbindung mit derselben Auswahl und demselben Standort; nach „Premium testen“ prüft sie also Premium, nicht die kostenlosen Server",
+  "n_8cef8d8e56": "Fix: Wenn „Premium testen“ keine Verbindung herstellt, bietet die Meldung die Diagnose an, nicht noch einmal „Premium testen“",
+  "n_842a24a30b": "Fix: Trennen beendet auch eine Verbindung, die gerade erst beginnt, etwa beim Wechsel des Standorts; bisher konnte sich das VPN danach noch verbinden",
+  "n_f204af85ad": "Fix: In der Store-Version unter Windows bleibt die Verbindung getrennt, wenn Sie sie direkt nach dem Aufwachen des Computers trennen; bisher konnte die App das VPN wieder verbinden"
 }

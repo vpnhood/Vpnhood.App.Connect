@@ -1,3 +1,3 @@
-* Fix: Auf einem kleinen Handy oder in einem niedrigen Fenster überlappt auf der Startseite nichts mehr und nichts wird abgeschnitten
-* Fix: In einigen Sprachen stand auf der Schaltfläche „Upgrade“ das Wort für „Aktualisieren“, und einige andere Beschriftungen und Hilfeschritte hatten falsche Wörter
-* Update: Das Datenvolumen in den Statistiken enthält auch, was das Netz zum Übertragen hinzufügt, nahe an der Zählung Ihres Mobilfunkanbieters, sofern der Server seine neue Version hat
+* Fix: Die Diagnose wiederholt Ihre letzte Verbindung mit derselben Auswahl und demselben Standort; nach „Premium testen“ prüft sie also Premium, nicht die kostenlosen Server
+* Fix: Wenn „Premium testen“ keine Verbindung herstellt, bietet die Meldung die Diagnose an, nicht noch einmal „Premium testen“
+* Fix: Trennen beendet auch eine Verbindung, die gerade erst beginnt, etwa beim Wechsel des Standorts; bisher konnte sich das VPN danach noch verbinden

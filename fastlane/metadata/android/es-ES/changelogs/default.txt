@@ -1,4 +1,2 @@
-* Actualización: La app se abre más rápido, sin pantalla negra entre el logotipo y la página de inicio
-* Corrección: En teléfonos lentos, la conexión ya no falla ni cierra la app mientras se inicia la VPN
-* Corrección: El botón de la configuración rápida ya no se bloquea en teléfonos lentos
-* Corrección: El inicio de sesión con Google funciona en Android 7 y 8
+* Actualización: La app indica qué datos usa y pide tu aceptación, una sola vez, como la versión de nuestro sitio web
+* Corrección: Un botón que abre un menú ya no cierra la app, y al mantener pulsado un cuadro de texto vuelve a aparecer Pegar

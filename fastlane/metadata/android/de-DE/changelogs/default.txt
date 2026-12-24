@@ -1,4 +1,2 @@
-* Update: Die App öffnet sich schneller, ohne schwarzen Bildschirm zwischen Logo und Startseite
-* Fix: Auf langsamen Handys schlägt das Verbinden nicht mehr fehl und schließt die App nicht mehr, während das VPN startet
-* Fix: Die Kachel in den Schnelleinstellungen friert auf langsamen Handys nicht mehr ein
-* Fix: Die Google-Anmeldung funktioniert auf Android 7 und 8
+* Update: Die App sagt, welche Daten sie verwendet, und bittet einmal um Ihre Zustimmung, wie die Version von unserer Website
+* Fix: Eine Schaltfläche, die ein Menü öffnet, schließt die App nicht mehr, und langes Drücken in einem Textfeld bietet wieder Einfügen an

@@ -1,3 +1,3 @@
-* Fix: On a small phone or in a low window, nothing on the home page overlaps or is cut off
-* Fix: In some languages, the Upgrade button said Update, and a few other labels and help steps had the wrong words
-* Update: The traffic in Statistics includes what the network adds to carry it, close to what your mobile carrier counts, where the server has its new version
+* Fix: Diagnose repeats your last connection, with the same choice and location, so after Try Premium it tests premium, not the free servers
+* Fix: When Try Premium can't connect, its message offers Diagnose, not Try Premium again
+* Fix: Disconnect also stops a connection that is just about to start, such as during a change of location, where the VPN could still connect after it

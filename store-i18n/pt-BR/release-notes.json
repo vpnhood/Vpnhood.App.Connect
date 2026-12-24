@@ -1,9 +1,8 @@
 {
-  "n_8279dff796": "Atualização: O app abre mais rápido, sem tela preta entre o logotipo e a página inicial",
-  "n_b8b4a2c9f7": "Correção: Em celulares lentos, a conexão não falha mais nem fecha o app enquanto a VPN inicia",
-  "n_9132212b8f": "Correção: O bloco das Configurações rápidas não trava mais em celulares lentos",
-  "n_e3623ce72f": "Correção: O login com Google funciona no Android 7 e 8",
-  "n_8d3e39022c": "Correção: Em um celular pequeno ou em uma janela baixa, nada na página inicial fica sobreposto ou cortado",
-  "n_b0f257828d": "Correção: O botão Fazer upgrade dizia Atualizar, e alguns outros rótulos e passos de ajuda tinham palavras erradas",
-  "n_0351f48fd5": "Atualização: O tráfego em Estatísticas inclui o que a rede acrescenta para transportá-lo, perto do que sua operadora conta, se o servidor tiver a nova versão dele"
+  "n_ba8041ba6f": "Atualização: O app diz quais dados usa e pede sua concordância, uma única vez, como a versão do nosso site",
+  "n_274ba8e370": "Correção: Um botão que abre um menu não fecha mais o app, e tocar e segurar em uma caixa de texto volta a oferecer Colar",
+  "n_65d4aeef9a": "Correção: O diagnóstico repete sua última conexão, com a mesma escolha e o mesmo local; depois de Experimente o Premium, ele verifica o Premium, não os servidores gratuitos",
+  "n_8cef8d8e56": "Correção: Quando Experimente o Premium não consegue conectar, a mensagem oferece o diagnóstico, não o Premium de novo",
+  "n_842a24a30b": "Correção: Desconectar também interrompe uma conexão prestes a começar, como em uma troca de local, quando a VPN ainda podia se conectar depois",
+  "n_f204af85ad": "Correção: Na edição da loja para Windows, uma desconexão logo depois que o computador sai da suspensão é mantida; antes o app podia conectar a VPN de novo"
 }

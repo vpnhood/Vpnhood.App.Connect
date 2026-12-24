@@ -1,9 +1,8 @@
 {
-  "n_8279dff796": "Aggiornamento: L'app si apre più velocemente, senza schermo nero tra il logo e la pagina iniziale",
-  "n_b8b4a2c9f7": "Correzione: Sui telefoni lenti, la connessione non fallisce più e non chiude più l'app mentre la VPN si avvia",
-  "n_9132212b8f": "Correzione: Il riquadro delle Impostazioni rapide non si blocca più sui telefoni lenti",
-  "n_e3623ce72f": "Correzione: L'accesso con Google funziona su Android 7 e 8",
-  "n_8d3e39022c": "Correzione: Su un telefono piccolo o in una finestra bassa, nella pagina iniziale nulla si sovrappone o viene tagliato",
-  "n_b0f257828d": "Correzione: Il pulsante Upgrade diceva Aggiorna, e alcune altre etichette e istruzioni avevano parole sbagliate",
-  "n_0351f48fd5": "Aggiornamento: Il traffico in Statistiche include ciò che la rete aggiunge per trasportarlo, vicino a quanto conta il tuo operatore mobile, se il server ha la sua nuova versione"
+  "n_ba8041ba6f": "Aggiornamento: L'app dice quali dati usa e chiede il tuo consenso, una sola volta, come la versione del nostro sito",
+  "n_274ba8e370": "Correzione: Un pulsante che apre un menu non chiude più l'app, e tenendo premuta una casella di testo torna Incolla",
+  "n_65d4aeef9a": "Correzione: La diagnosi ripete la tua ultima connessione, con la stessa scelta e la stessa posizione; dopo Prova Premium controlla quindi Premium, non i server gratuiti",
+  "n_8cef8d8e56": "Correzione: Quando Prova Premium non riesce a connettersi, il messaggio propone la diagnosi, non di nuovo Prova Premium",
+  "n_842a24a30b": "Correzione: Disconnetti ferma anche una connessione che sta per iniziare, come durante un cambio di posizione, quando la VPN poteva ancora connettersi dopo",
+  "n_f204af85ad": "Correzione: Nell'edizione dello Store per Windows, se ti disconnetti subito dopo la riattivazione del computer resti disconnesso; prima l'app poteva riconnettere la VPN"
 }

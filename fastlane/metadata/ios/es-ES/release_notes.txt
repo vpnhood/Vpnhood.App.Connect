@@ -1,3 +1,3 @@
-* Corrección: En un teléfono pequeño o en una ventana baja, nada en la página de inicio se superpone ni queda cortado
-* Corrección: El botón Mejorar decía Actualizar, y algunas otras etiquetas y pasos de ayuda tenían palabras incorrectas
-* Actualización: El tráfico en Estadísticas incluye lo que la red añade para transportarlo, cerca de lo que cuenta tu operador móvil, si el servidor tiene su nueva versión
+* Corrección: El diagnóstico repite tu última conexión, con la misma opción y ubicación; tras Probar Premium comprueba Premium, no los servidores gratuitos
+* Corrección: Si Probar Premium no logra conectar, el mensaje ofrece el diagnóstico, no Probar Premium otra vez
+* Corrección: Desconectar también detiene una conexión a punto de empezar, como al cambiar de ubicación, cuando la VPN aún podía conectarse después

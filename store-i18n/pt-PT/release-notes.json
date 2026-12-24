@@ -1,9 +1,8 @@
 {
-  "n_8279dff796": "Atualização: A app abre mais depressa, sem ecrã preto entre o logótipo e a página inicial",
-  "n_b8b4a2c9f7": "Correção: Em telemóveis lentos, a ligação já não falha nem fecha a app enquanto a VPN arranca",
-  "n_9132212b8f": "Correção: O mosaico das Definições rápidas já não bloqueia em telemóveis lentos",
-  "n_e3623ce72f": "Correção: O início de sessão com o Google funciona no Android 7 e 8",
-  "n_8d3e39022c": "Correção: Num telemóvel pequeno ou numa janela baixa, nada na página inicial fica sobreposto ou cortado",
-  "n_b0f257828d": "Correção: O botão Fazer upgrade dizia Atualizar, e alguns outros rótulos e passos de ajuda tinham palavras erradas",
-  "n_0351f48fd5": "Atualização: O tráfego em Estatísticas inclui o que a rede acrescenta para o transportar, perto do que a sua operadora móvel conta, se o servidor tiver a sua nova versão"
+  "n_ba8041ba6f": "Atualização: A app diz que dados usa e pede a sua concordância, uma única vez, como a versão do nosso site",
+  "n_274ba8e370": "Correção: Um botão que abre um menu já não fecha a app, e premir sem soltar numa caixa de texto volta a oferecer Colar",
+  "n_65d4aeef9a": "Correção: O diagnóstico repete a sua última ligação, com a mesma escolha e a mesma localização; depois de Experimentar o Premium, verifica o Premium, não os servidores gratuitos",
+  "n_8cef8d8e56": "Correção: Quando Experimentar o Premium não consegue ligar, a mensagem oferece o diagnóstico, não o Premium outra vez",
+  "n_842a24a30b": "Correção: Desligar também interrompe uma ligação prestes a começar, como numa mudança de localização, em que a VPN ainda podia ligar-se depois",
+  "n_f204af85ad": "Correção: Na edição da loja para Windows, se desligar logo depois de o computador sair da suspensão, continua desligada; antes a app podia voltar a ligar a VPN"
 }

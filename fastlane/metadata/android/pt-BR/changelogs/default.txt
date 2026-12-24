@@ -1,4 +1,2 @@
-* Atualização: O app abre mais rápido, sem tela preta entre o logotipo e a página inicial
-* Correção: Em celulares lentos, a conexão não falha mais nem fecha o app enquanto a VPN inicia
-* Correção: O bloco das Configurações rápidas não trava mais em celulares lentos
-* Correção: O login com Google funciona no Android 7 e 8
+* Atualização: O app diz quais dados usa e pede sua concordância, uma única vez, como a versão do nosso site
+* Correção: Um botão que abre um menu não fecha mais o app, e tocar e segurar em uma caixa de texto volta a oferecer Colar

@@ -1,3 +1,3 @@
-* Correzione: Su un telefono piccolo o in una finestra bassa, nella pagina iniziale nulla si sovrappone o viene tagliato
-* Correzione: Il pulsante Upgrade diceva Aggiorna, e alcune altre etichette e istruzioni avevano parole sbagliate
-* Aggiornamento: Il traffico in Statistiche include ciò che la rete aggiunge per trasportarlo, vicino a quanto conta il tuo operatore mobile, se il server ha la sua nuova versione
+* Correzione: La diagnosi ripete la tua ultima connessione, con la stessa scelta e la stessa posizione; dopo Prova Premium controlla quindi Premium, non i server gratuiti
+* Correzione: Quando Prova Premium non riesce a connettersi, il messaggio propone la diagnosi, non di nuovo Prova Premium
+* Correzione: Disconnetti ferma anche una connessione che sta per iniziare, come durante un cambio di posizione, quando la VPN poteva ancora connettersi dopo

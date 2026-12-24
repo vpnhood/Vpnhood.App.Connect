@@ -1,9 +1,8 @@
 {
-  "n_8279dff796": "Mise à jour : L'app s'ouvre plus vite, sans écran noir entre le logo et la page d'accueil",
-  "n_b8b4a2c9f7": "Correctif : Sur les téléphones lents, la connexion n'échoue plus et ne ferme plus l'app au démarrage du VPN",
-  "n_9132212b8f": "Correctif : La tuile des Paramètres rapides ne se fige plus sur les téléphones lents",
-  "n_e3623ce72f": "Correctif : La connexion avec Google fonctionne sur Android 7 et 8",
-  "n_8d3e39022c": "Correctif : Sur un petit téléphone ou dans une fenêtre peu haute, plus rien ne se chevauche ni n'est coupé sur la page d'accueil",
-  "n_b0f257828d": "Correctif : Dans certaines langues, le bouton Mettre à niveau indiquait Mettre à jour, et quelques autres libellés et étapes d'aide étaient incorrects",
-  "n_0351f48fd5": "Mise à jour : Le trafic dans Statistiques comprend ce que le réseau ajoute pour le transporter, proche de ce que compte votre opérateur mobile, si le serveur a sa nouvelle version"
+  "n_ba8041ba6f": "Mise à jour : L'app indique les données qu'elle utilise et demande votre accord, une seule fois, comme la version de notre site",
+  "n_274ba8e370": "Correctif : Un bouton qui ouvre un menu ne ferme plus l'app, et un appui long dans un champ de texte propose de nouveau Coller",
+  "n_65d4aeef9a": "Correctif : Le diagnostic répète votre dernière connexion, avec le même choix et le même emplacement ; après Essayer Premium, il teste donc Premium, pas les serveurs gratuits",
+  "n_8cef8d8e56": "Correctif : Quand Essayer Premium n'arrive pas à se connecter, le message propose le diagnostic, et non un nouvel essai de Premium",
+  "n_842a24a30b": "Correctif : Déconnecter arrête aussi une connexion sur le point de commencer, par exemple pendant un changement d'emplacement, où le VPN pouvait encore se connecter ensuite",
+  "n_f204af85ad": "Correctif : Dans l'édition du Store sous Windows, une déconnexion juste après la sortie de veille est conservée ; l'app pouvait reconnecter le VPN"
 }

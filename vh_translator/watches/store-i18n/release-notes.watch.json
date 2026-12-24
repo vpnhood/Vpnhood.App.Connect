@@ -1,12 +1,11 @@
 {
   "version": 1,
   "items": {
-    "n_8279dff796": "Update: The app opens faster, with no black screen between the logo and the home page",
-    "n_b8b4a2c9f7": "Fix: On slow phones, connecting no longer fails or closes the app while the VPN starts",
-    "n_9132212b8f": "Fix: The Quick Settings tile no longer freezes on slow phones",
-    "n_e3623ce72f": "Fix: Sign in with Google works on Android 7 and 8",
-    "n_8d3e39022c": "Fix: On a small phone or in a low window, nothing on the home page overlaps or is cut off",
-    "n_b0f257828d": "Fix: In some languages, the Upgrade button said Update, and a few other labels and help steps had the wrong words",
-    "n_0351f48fd5": "Update: The traffic in Statistics includes what the network adds to carry it, close to what your mobile carrier counts, where the server has its new version"
+    "n_ba8041ba6f": "Update: The app says what data it uses and asks you to agree, once, as our website's version does",
+    "n_274ba8e370": "Fix: A button that opens a menu no longer closes the app, and a long press in a text box offers Paste again",
+    "n_65d4aeef9a": "Fix: Diagnose repeats your last connection, with the same choice and location, so after Try Premium it tests premium, not the free servers",
+    "n_8cef8d8e56": "Fix: When Try Premium can't connect, its message offers Diagnose, not Try Premium again",
+    "n_842a24a30b": "Fix: Disconnect also stops a connection that is just about to start, such as during a change of location, where the VPN could still connect after it",
+    "n_f204af85ad": "Fix: In the Store edition on Windows, a disconnect just after the computer wakes from sleep stays, where the app could connect the VPN again"
   }
 }
